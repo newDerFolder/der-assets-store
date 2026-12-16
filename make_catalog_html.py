@@ -62,6 +62,22 @@ for o in rows:
     make_thumb(o)
 
 
+FOLDER_LABEL = {'ROOT': '根目录'}
+
+
+def source_text(o):
+    """来源说明：Pixel Studio 原目录 / 素材 子目录 / gsdanmu 根目录"""
+    if o.get('origin') == 'Pixel Studio':
+        f = o.get('old_folder', '')
+        return 'Pixel Studio · 原目录：' + FOLDER_LABEL.get(f, f)
+    sg = o.get('origin', '')
+    if sg == 'gsdanmu':
+        return 'gsdanmu · 根目录散图'
+    if sg:
+        return sg.replace('/', ' · ')
+    return '未知'
+
+
 def card(o):
     conf_cls = 'conf-' + o['conf']
     badge = {'high': '', 'medium': '<span class="b med">?</span>', 'low': '<span class="b low">!</span>'}[o['conf']]
@@ -70,11 +86,17 @@ def card(o):
     oldrel = html.escape(o['old_rel'])
     changed = o['old_rel'] != o['new_rel']
     origin = html.escape(o.get('origin', ''))
-    return f'''<div class="card {conf_cls}" data-s="{html.escape((o['new_fn'] + ' ' + o['old_rel'] + ' ' + o['desc'] + ' ' + origin).lower())}">
+    date = o.get('date_guess') or ''
+    src = source_text(o)
+    search = (o['new_fn'] + ' ' + o['old_rel'] + ' ' + o['desc'] + ' ' + origin + ' ' + date + ' ' + src).lower()
+    date_html = f'<div class="meta dt" title="推测日期（来自原文件名时间戳或文件修改时间）">时间：{html.escape(date)}</div>' if date else '<div class="meta dt">时间：—</div>'
+    return f'''<div class="card {conf_cls}" data-s="{html.escape(search)}">
 <div class="th"><img loading="lazy" src="thumbs/{o['id']}.png" width="112" height="112" alt=""></div>
 <div class="nm" title="{desc}">{html.escape(o['new_fn'])}{badge}</div>
 <div class="old" title="{oldrel}">{'↪ ' if changed else ''}{oldrel}</div>
-<div class="meta">{o['width']}×{o['height']}{' · GIF' + str(o['n_frames']) if o.get('is_animated') else ''} · {o['id']} · {origin}</div>
+<div class="meta">{o['width']}×{o['height']}{' · GIF' + str(o['n_frames']) if o.get('is_animated') else ''} · {o['id']}</div>
+{date_html}
+<div class="meta src" title="{html.escape(src)}">来源：{html.escape(src)}</div>
 <div class="desc">{desc}</div>
 <a class="orig" href="{ASSET_REL}/{newrel_raw}" target="_blank">原图</a>
 </div>'''
@@ -109,6 +131,8 @@ summary{cursor:pointer;padding:12px 16px;font-weight:700;font-size:16px;border-l
 .nm{font-weight:700;font-size:12.5px;margin-top:5px;word-break:break-all;line-height:1.35;color:#113}
 .old{color:#777;font-size:11px;word-break:break-all;margin-top:2px;line-height:1.3}
 .meta{color:#999;font-size:10.5px;margin-top:2px}
+.meta.dt{color:#567;margin-top:3px}
+.meta.src{color:#567}
 .desc{color:#446;font-size:11px;margin-top:3px;line-height:1.3}
 .b{display:inline-block;margin-left:4px;padding:0 4px;border-radius:6px;font-size:10px;color:#fff}
 .b.med{background:#e9a23b}.b.low{background:#e44}
@@ -116,8 +140,8 @@ a.orig{display:inline-block;margin-top:4px;font-size:11px;color:#48c;text-decora
 .hidden{display:none!important}
 </style></head><body>
 <header><h1>素材分类总览（共 %d 张）</h1>
-<p>按分类分组 · 卡片显示：新文件名（粗体）/ 原路径（灰）/ 尺寸 / 描述 / 来源 · 红框=低置信度，黄框=中置信度 · 点“原图”可看 assets/ 内原图</p></header>
-<div class="controls"><input id="q" placeholder="搜索：新名 / 原路径 / 描述 / 来源...">
+<p>按分类分组 · 卡片显示：新文件名（粗体）/ 原路径（灰）/ 尺寸 / 时间（推测日期）/ 来源（原目录或项目）/ 描述 · 红框=低置信度，黄框=中置信度 · 点“原图”可看 assets/ 内原图</p></header>
+<div class="controls"><input id="q" placeholder="搜索：新名 / 原路径 / 描述 / 来源 / 时间（如 2025-08）...">
 <div class="sum">''' % total)
 
 for c in CAT_ORDER:

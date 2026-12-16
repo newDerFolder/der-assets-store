@@ -16,6 +16,6 @@ with open(os.path.join(OUT, '整理映射表_追加.csv'), 'w', encoding='utf-8-
             e['id'], e['old_rel'], 'assets/' + e['new_rel'], e['cat'], e['new_fn'], e['name'], e['variant'], e['seq'],
             e['conf'], e['desc'], tags, old_folder, old_fn, '散图', '',
             e.get('width', ''), e.get('height', ''), e.get('is_animated', False), e.get('n_frames', 1),
-            e.get('size_bytes', ''), '', e['md5'],
+            e.get('size_bytes', ''), e.get('date_guess', ''), e['md5'],
         ])
 print('wrote 整理映射表_追加.csv', len(entries))

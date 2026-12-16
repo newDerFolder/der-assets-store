@@ -1,12 +1,39 @@
 # -*- coding: utf-8 -*-
 """搬迁已执行完成后，补写日志：ingest_moves.csv / ingest_deleted.csv / ingest_mapping.json / 回滚_收纳.py"""
-import os, json, csv, hashlib
+import os, json, csv, hashlib, re, datetime
 
 OUT = os.path.dirname(os.path.abspath(__file__))
 OLD = r"C:\asset\old"
 ASSETS = os.path.join(OUT, 'assets')
 PREFIX = {'角色': '角色', '武器装备': '武器', '杂项道具': '道具', '植物或建筑': '植物建筑', '特效或子弹': '特效', '界面': '界面'}
 CATS = list(PREFIX)
+
+
+def guess_date(src_rel, asset_abs):
+    """从原文件名提取时间：13 位毫秒时间戳 / MM-DD-YYYY HH-MM-SS / MMDDYYYY HHMMSS，回退文件 mtime"""
+    fn = os.path.basename(src_rel)
+    m = re.search(r'(1[5-9]\d{11})', fn)
+    if m:
+        try:
+            return datetime.datetime.fromtimestamp(int(m.group(1)) / 1000).strftime('%Y-%m-%d %H:%M:%S')
+        except Exception:
+            pass
+    m = re.search(r'(\d{2})-(\d{2})-(\d{4})[ _](\d{2})-(\d{2})-(\d{2})', fn)
+    if m:
+        mo, d, y, hh, mi, ss = m.groups()
+        return f'{y}-{mo}-{d} {hh}:{mi}:{ss}'
+    m = re.search(r'(\d{2})(\d{2})(\d{4})[ _](\d{2})(\d{2})(\d{2})', fn)
+    if m:
+        mo, d, y, hh, mi, ss = m.groups()
+        return f'{y}-{mo}-{d} {hh}:{mi}:{ss}'
+    m = re.search(r'(\d{4})(\d{2})(\d{2})', fn)
+    if m and m.group(1).startswith(('19', '20')):
+        y, mo, d = m.groups()
+        return f'{y}-{mo}-{d} 00:00:00'
+    try:
+        return datetime.datetime.fromtimestamp(os.path.getmtime(asset_abs)).strftime('%Y-%m-%d %H:%M:%S')
+    except Exception:
+        return ''
 
 
 def md5(p):
@@ -90,6 +117,8 @@ for c in inv['candidates']:
         'width': c.get('width'), 'height': c.get('height'), 'mode': c.get('mode'),
         'is_animated': c.get('is_animated', False), 'n_frames': c.get('n_frames', 1),
         'size_bytes': c.get('size'), 'md5': c['md5'],
+        'orig_filename': os.path.basename(c['src']),
+        'date_guess': guess_date(c['src'], os.path.join(OUT, dst_rel.replace('/', os.sep))),
     })
 
 # 校验所有目标存在、源相对路径符合预期
