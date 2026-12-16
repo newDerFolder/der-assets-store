@@ -1,8 +1,8 @@
 # -*- coding: utf-8 -*-
 """对 mapping_preview.json 做人名级修整（帧后缀/冲突/空白图/重名变体），输出最终映射"""
 import json, os, re, csv, collections
+from config import BASE, OUT
 
-OUT = r"C:\asset\old\_ps_organize"
 PREFIX = {'角色': '角色', '武器装备': '武器', '杂项道具': '道具', '植物或建筑': '植物建筑', '特效或子弹': '特效', '界面': '界面'}
 
 m = json.load(open(os.path.join(OUT, 'mapping_preview.json'), encoding='utf-8'))

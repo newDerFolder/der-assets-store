@@ -1,9 +1,8 @@
 # -*- coding: utf-8 -*-
 import os, re, json, hashlib, datetime
 from PIL import Image
+from config import BASE, OUT
 
-BASE = r"C:\asset\old\Pixel Studio"
-OUT = r"C:\asset\old\_ps_organize"
 FOLDERS = [
     ("ROOT", ".", "R"),
     ("角色", "角色", "CH"),

@@ -1,0 +1,5560 @@
+{
+ "candidates": [
+  {
+   "src": "素材/0808/Image_1754616367473.png",
+   "md5": "1ffd1fd157134dc9e1aa9bc2174e10a3",
+   "source_group": "素材/0808",
+   "orig_ts": "Image_1754616367473",
+   "id": "M001",
+   "ext": ".png",
+   "size": 72878,
+   "width": 4096,
+   "height": 4096,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "素材/0808/Image_1754616650992.png",
+   "md5": "97de05cf0c8c9e46d96536380ec2f47d",
+   "source_group": "素材/0808",
+   "orig_ts": "Image_1754616650992",
+   "id": "M002",
+   "ext": ".png",
+   "size": 72171,
+   "width": 4096,
+   "height": 4096,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "素材/0811/1754886351351.png",
+   "md5": "575f10828222e6966a944de54be3175f",
+   "source_group": "素材/0811",
+   "orig_ts": "1754886351351",
+   "id": "M003",
+   "ext": ".png",
+   "size": 72607,
+   "width": 4096,
+   "height": 4096,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "素材/0811/1754886351355.png",
+   "md5": "4c8e67dd8d1c4abcc3d446700fcf9f75",
+   "source_group": "素材/0811",
+   "orig_ts": "1754886351355",
+   "id": "M004",
+   "ext": ".png",
+   "size": 76938,
+   "width": 4096,
+   "height": 4096,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "素材/0811/1754886351358.jpg",
+   "md5": "6556d43a63bd29c3fc0cbb62b66ba9b7",
+   "source_group": "素材/0811",
+   "orig_ts": "1754886351358",
+   "id": "M005",
+   "ext": ".jpg",
+   "size": 27288,
+   "width": 1920,
+   "height": 1920,
+   "mode": "RGB",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "素材/0811/1754886351362.png",
+   "md5": "9dffbeb53d55918ec5898279a68f6dcb",
+   "source_group": "素材/0811",
+   "orig_ts": "1754886351362",
+   "id": "M006",
+   "ext": ".png",
+   "size": 205074,
+   "width": 1600,
+   "height": 1600,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "素材/0811/1754886351368.png",
+   "md5": "baf8e51c6c5ad409cc84052cef8fa982",
+   "source_group": "素材/0811",
+   "orig_ts": "1754886351368",
+   "id": "M007",
+   "ext": ".png",
+   "size": 73544,
+   "width": 4096,
+   "height": 4096,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "素材/0811/1754886351373.png",
+   "md5": "180aeb206e92e2d4d9284d1caa8f9b8c",
+   "source_group": "素材/0811",
+   "orig_ts": "1754886351373",
+   "id": "M008",
+   "ext": ".png",
+   "size": 74294,
+   "width": 4096,
+   "height": 4096,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "素材/0811/1754886351378.png",
+   "md5": "0892fcf2b3ff6f16f7a500b5036cf650",
+   "source_group": "素材/0811",
+   "orig_ts": "1754886351378",
+   "id": "M009",
+   "ext": ".png",
+   "size": 78897,
+   "width": 4096,
+   "height": 4096,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "素材/0811/1754886351382.png",
+   "md5": "7c7b980d90f2d291885accdf0194bb6b",
+   "source_group": "素材/0811",
+   "orig_ts": "1754886351382",
+   "id": "M010",
+   "ext": ".png",
+   "size": 72954,
+   "width": 4096,
+   "height": 4096,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "素材/0811/1754886351388.png",
+   "md5": "d65bf5c5615235c6e60e5ab1d1d5a891",
+   "source_group": "素材/0811",
+   "orig_ts": "1754886351388",
+   "id": "M011",
+   "ext": ".png",
+   "size": 77090,
+   "width": 4096,
+   "height": 4096,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "素材/0811/1754886351393.png",
+   "md5": "f4abdae563bb6839ca07f21a96ee22e0",
+   "source_group": "素材/0811",
+   "orig_ts": "1754886351393",
+   "id": "M012",
+   "ext": ".png",
+   "size": 72967,
+   "width": 4096,
+   "height": 4096,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "素材/0811/1754886351399.png",
+   "md5": "d30a7eb0b6a4e0b833d2726b92a4f671",
+   "source_group": "素材/0811",
+   "orig_ts": "1754886351399",
+   "id": "M013",
+   "ext": ".png",
+   "size": 77957,
+   "width": 4096,
+   "height": 4096,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "素材/0811/1754886351404.png",
+   "md5": "52a3f8f56bfe0d84ff79cbda6a9336fb",
+   "source_group": "素材/0811",
+   "orig_ts": "1754886351404",
+   "id": "M014",
+   "ext": ".png",
+   "size": 75524,
+   "width": 4096,
+   "height": 4096,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "素材/0811/1754886351409.png",
+   "md5": "2be49692d6124321bfe3d86257e1b5bd",
+   "source_group": "素材/0811",
+   "orig_ts": "1754886351409",
+   "id": "M015",
+   "ext": ".png",
+   "size": 77112,
+   "width": 4096,
+   "height": 4096,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "素材/0811/1754886351415.png",
+   "md5": "34f06187bfb86142c6cfcbae48952bbc",
+   "source_group": "素材/0811",
+   "orig_ts": "1754886351415",
+   "id": "M016",
+   "ext": ".png",
+   "size": 76656,
+   "width": 4096,
+   "height": 4096,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "素材/0811/1754886351421.png",
+   "md5": "36ef486bf098a506fe95740af0e2a0ad",
+   "source_group": "素材/0811",
+   "orig_ts": "1754886351421",
+   "id": "M017",
+   "ext": ".png",
+   "size": 75080,
+   "width": 4096,
+   "height": 4096,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "素材/0811/1754886351427.png",
+   "md5": "cc457f899cab9b9a63eb319c61164926",
+   "source_group": "素材/0811",
+   "orig_ts": "1754886351427",
+   "id": "M018",
+   "ext": ".png",
+   "size": 77887,
+   "width": 4096,
+   "height": 4096,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "素材/0811/1754886351432.png",
+   "md5": "e1a83d5752eff9e6ce00575d5a4cdab6",
+   "source_group": "素材/0811",
+   "orig_ts": "1754886351432",
+   "id": "M019",
+   "ext": ".png",
+   "size": 77277,
+   "width": 4096,
+   "height": 4096,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "素材/0811/1754886351437.png",
+   "md5": "c31e95ffaef8af26f3924c2f20b8dbce",
+   "source_group": "素材/0811",
+   "orig_ts": "1754886351437",
+   "id": "M020",
+   "ext": ".png",
+   "size": 72973,
+   "width": 4096,
+   "height": 4096,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "素材/0811/1754886351443.png",
+   "md5": "f9197246c31f54e7d3d6763aefa9da2c",
+   "source_group": "素材/0811",
+   "orig_ts": "1754886351443",
+   "id": "M021",
+   "ext": ".png",
+   "size": 78339,
+   "width": 4096,
+   "height": 4096,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "素材/0811/1754886351462.png",
+   "md5": "874aa45d5a09153c7ed7d7c11e382d0f",
+   "source_group": "素材/0811",
+   "orig_ts": "1754886351462",
+   "id": "M022",
+   "ext": ".png",
+   "size": 76883,
+   "width": 4096,
+   "height": 4096,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "素材/0811/1754886351471.png",
+   "md5": "68c5e47785db615d71979eb287a00350",
+   "source_group": "素材/0811",
+   "orig_ts": "1754886351471",
+   "id": "M023",
+   "ext": ".png",
+   "size": 67648,
+   "width": 4096,
+   "height": 4096,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "素材/0811/1754886351478.png",
+   "md5": "017f08bc743c81bd639cf2c8c83ae5dd",
+   "source_group": "素材/0811",
+   "orig_ts": "1754886351478",
+   "id": "M024",
+   "ext": ".png",
+   "size": 67438,
+   "width": 4096,
+   "height": 4096,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "素材/0811/1754886351488.png",
+   "md5": "f6328c9aa482538742d63ee22a057c9a",
+   "source_group": "素材/0811",
+   "orig_ts": "1754886351488",
+   "id": "M025",
+   "ext": ".png",
+   "size": 74669,
+   "width": 4096,
+   "height": 4096,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "素材/0811/1754886351502.png",
+   "md5": "831a3b600c427624f2a494771ca63939",
+   "source_group": "素材/0811",
+   "orig_ts": "1754886351502",
+   "id": "M026",
+   "ext": ".png",
+   "size": 72978,
+   "width": 4096,
+   "height": 4096,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "素材/0811/1754886351512.png",
+   "md5": "b9345a23653bd09a835ceaa8aa8f3aa1",
+   "source_group": "素材/0811",
+   "orig_ts": "1754886351512",
+   "id": "M027",
+   "ext": ".png",
+   "size": 74822,
+   "width": 4096,
+   "height": 4096,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "素材/0811/1754886351522.png",
+   "md5": "c1fad0b1ea54ebdd6dabd2e9c293c6c2",
+   "source_group": "素材/0811",
+   "orig_ts": "1754886351522",
+   "id": "M028",
+   "ext": ".png",
+   "size": 72333,
+   "width": 4096,
+   "height": 4096,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "素材/0811/1754886351530.png",
+   "md5": "cd69b334b6cd16d9ae4882c315d0f497",
+   "source_group": "素材/0811",
+   "orig_ts": "1754886351530",
+   "id": "M029",
+   "ext": ".png",
+   "size": 70798,
+   "width": 4096,
+   "height": 4096,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "素材/0811/1754886351534.png",
+   "md5": "2383e566d7de235158e4db3d592d5972",
+   "source_group": "素材/0811",
+   "orig_ts": "1754886351534",
+   "id": "M030",
+   "ext": ".png",
+   "size": 76843,
+   "width": 4096,
+   "height": 4096,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "素材/0811/1754886351540.png",
+   "md5": "1a2ec73f8099c37943d1561a478bcd21",
+   "source_group": "素材/0811",
+   "orig_ts": "1754886351540",
+   "id": "M031",
+   "ext": ".png",
+   "size": 75788,
+   "width": 4096,
+   "height": 4096,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "素材/0811/1754886351545.png",
+   "md5": "544132c0f581424f969951fe47b6b1cf",
+   "source_group": "素材/0811",
+   "orig_ts": "1754886351545",
+   "id": "M032",
+   "ext": ".png",
+   "size": 76173,
+   "width": 4096,
+   "height": 4096,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "素材/0811/1754886351550.png",
+   "md5": "852f9c27c81f98513905512f8c2b02bb",
+   "source_group": "素材/0811",
+   "orig_ts": "1754886351550",
+   "id": "M033",
+   "ext": ".png",
+   "size": 75590,
+   "width": 4096,
+   "height": 4096,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "素材/0820/1755681109415.png",
+   "md5": "ee7ed5652d62ae5b258a6d4af72cc092",
+   "source_group": "素材/0820",
+   "orig_ts": "1755681109415",
+   "id": "M034",
+   "ext": ".png",
+   "size": 101560,
+   "width": 4096,
+   "height": 4096,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "素材/0820/1755681109418.png",
+   "md5": "8ec60696aef8aa5a254d1964b1709c89",
+   "source_group": "素材/0820",
+   "orig_ts": "1755681109418",
+   "id": "M035",
+   "ext": ".png",
+   "size": 97708,
+   "width": 4096,
+   "height": 4096,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "素材/0820/1755681109421.png",
+   "md5": "0fb26c1f2c1fe5c6f283a3ad9f9fb242",
+   "source_group": "素材/0820",
+   "orig_ts": "1755681109421",
+   "id": "M036",
+   "ext": ".png",
+   "size": 75525,
+   "width": 4096,
+   "height": 4096,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "素材/0820/1755681109424.png",
+   "md5": "7e6335819633fb6086d4077ff3d62573",
+   "source_group": "素材/0820",
+   "orig_ts": "1755681109424",
+   "id": "M037",
+   "ext": ".png",
+   "size": 75304,
+   "width": 4096,
+   "height": 4096,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "素材/0820/1755681109426.png",
+   "md5": "9d9a74fbb7b9f359ca83d3b723aa794e",
+   "source_group": "素材/0820",
+   "orig_ts": "1755681109426",
+   "id": "M038",
+   "ext": ".png",
+   "size": 76378,
+   "width": 4096,
+   "height": 4096,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "素材/0820/1755681109428.png",
+   "md5": "e73a637de7184786358a699d236774b5",
+   "source_group": "素材/0820",
+   "orig_ts": "1755681109428",
+   "id": "M039",
+   "ext": ".png",
+   "size": 74089,
+   "width": 4096,
+   "height": 4096,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "素材/0820/1755681109431.png",
+   "md5": "a4ed9f71b564894a345f01b87292c8b7",
+   "source_group": "素材/0820",
+   "orig_ts": "1755681109431",
+   "id": "M040",
+   "ext": ".png",
+   "size": 76725,
+   "width": 4096,
+   "height": 4096,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "素材/0820/1755681109434.png",
+   "md5": "53081d73dce6f8be267bd35cb88a5864",
+   "source_group": "素材/0820",
+   "orig_ts": "1755681109434",
+   "id": "M041",
+   "ext": ".png",
+   "size": 78867,
+   "width": 4096,
+   "height": 4096,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "素材/0820/1755681109436.png",
+   "md5": "0676628c371909c3e24aeea2ccda519b",
+   "source_group": "素材/0820",
+   "orig_ts": "1755681109436",
+   "id": "M042",
+   "ext": ".png",
+   "size": 80019,
+   "width": 4096,
+   "height": 4096,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "素材/0820/1755681109439.png",
+   "md5": "0e8eabe7c5a55b8ad1c1065e1693bd12",
+   "source_group": "素材/0820",
+   "orig_ts": "1755681109439",
+   "id": "M043",
+   "ext": ".png",
+   "size": 78394,
+   "width": 4096,
+   "height": 4096,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "素材/0820/1755681109441.png",
+   "md5": "24ed49a112ab814ebf54f318c4f090a9",
+   "source_group": "素材/0820",
+   "orig_ts": "1755681109441",
+   "id": "M044",
+   "ext": ".png",
+   "size": 76907,
+   "width": 4096,
+   "height": 4096,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "素材/0820/1755681109445.png",
+   "md5": "c05716c8e605aef9c60b2f2ad4f91f06",
+   "source_group": "素材/0820",
+   "orig_ts": "1755681109445",
+   "id": "M045",
+   "ext": ".png",
+   "size": 77407,
+   "width": 4096,
+   "height": 4096,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "素材/0820/1755681109447.png",
+   "md5": "096e8531f2b02a5af778d5676c3739af",
+   "source_group": "素材/0820",
+   "orig_ts": "1755681109447",
+   "id": "M046",
+   "ext": ".png",
+   "size": 78131,
+   "width": 4096,
+   "height": 4096,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "素材/0820/1755681109450.png",
+   "md5": "4cb38f842b480d45173322bd01e7d26c",
+   "source_group": "素材/0820",
+   "orig_ts": "1755681109450",
+   "id": "M047",
+   "ext": ".png",
+   "size": 78139,
+   "width": 4096,
+   "height": 4096,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "素材/0820/1755681109453.png",
+   "md5": "4ebe15889ea07902794ddf98fc20cce7",
+   "source_group": "素材/0820",
+   "orig_ts": "1755681109453",
+   "id": "M048",
+   "ext": ".png",
+   "size": 78118,
+   "width": 4096,
+   "height": 4096,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "素材/0820/1755681109456.png",
+   "md5": "7e98efc7bfb135bc7d13de7e631e0495",
+   "source_group": "素材/0820",
+   "orig_ts": "1755681109456",
+   "id": "M049",
+   "ext": ".png",
+   "size": 78028,
+   "width": 4096,
+   "height": 4096,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "素材/0820/1755681109459.png",
+   "md5": "1b9e386f28592f3f83cd36a0fa4f648a",
+   "source_group": "素材/0820",
+   "orig_ts": "1755681109459",
+   "id": "M050",
+   "ext": ".png",
+   "size": 77956,
+   "width": 4096,
+   "height": 4096,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "素材/0820/1755681109474.png",
+   "md5": "8441f2f1c9a82e3a3b5f5b77ad6ff3b6",
+   "source_group": "素材/0820",
+   "orig_ts": "1755681109474",
+   "id": "M051",
+   "ext": ".png",
+   "size": 78111,
+   "width": 4096,
+   "height": 4096,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "素材/0820/1755681109478.png",
+   "md5": "39f6680b8947d5267496a40122437e50",
+   "source_group": "素材/0820",
+   "orig_ts": "1755681109478",
+   "id": "M052",
+   "ext": ".png",
+   "size": 79021,
+   "width": 4096,
+   "height": 4096,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "素材/0820/1755681109481.png",
+   "md5": "9495c3bbd00bab96fc4d27c986e07d7f",
+   "source_group": "素材/0820",
+   "orig_ts": "1755681109481",
+   "id": "M053",
+   "ext": ".png",
+   "size": 75604,
+   "width": 4096,
+   "height": 4096,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "素材/0820/1755681109484.png",
+   "md5": "62815a0be50b75f39e1e90de6f0a85ed",
+   "source_group": "素材/0820",
+   "orig_ts": "1755681109484",
+   "id": "M054",
+   "ext": ".png",
+   "size": 76977,
+   "width": 4096,
+   "height": 4096,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "素材/0820/1755681109486.png",
+   "md5": "d181113d6f6c4bd73ca4bb0b943f3ddf",
+   "source_group": "素材/0820",
+   "orig_ts": "1755681109486",
+   "id": "M055",
+   "ext": ".png",
+   "size": 76919,
+   "width": 4096,
+   "height": 4096,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "素材/0927/1758936425239.png",
+   "md5": "3da08bcb88912b04d8bdd6c7112f0058",
+   "source_group": "素材/0927",
+   "orig_ts": "1758936425239",
+   "id": "M056",
+   "ext": ".png",
+   "size": 75133,
+   "width": 4096,
+   "height": 4096,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "素材/0927/1758936425241.png",
+   "md5": "90d5b221aed7fa98721da5138f198aa9",
+   "source_group": "素材/0927",
+   "orig_ts": "1758936425241",
+   "id": "M057",
+   "ext": ".png",
+   "size": 75502,
+   "width": 4096,
+   "height": 4096,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "素材/0927/1758936425248.png",
+   "md5": "18087d41352bc0383ac08b8f2520fd5a",
+   "source_group": "素材/0927",
+   "orig_ts": "1758936425248",
+   "id": "M058",
+   "ext": ".png",
+   "size": 75926,
+   "width": 4096,
+   "height": 4096,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "素材/0927/1758936425253.png",
+   "md5": "763e41d738a83a065384a67ea87cfd3c",
+   "source_group": "素材/0927",
+   "orig_ts": "1758936425253",
+   "id": "M059",
+   "ext": ".png",
+   "size": 75276,
+   "width": 4096,
+   "height": 4096,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "素材/0927/1758936425258.png",
+   "md5": "4d67310f4a2db4fd562c230ccb7e9a87",
+   "source_group": "素材/0927",
+   "orig_ts": "1758936425258",
+   "id": "M060",
+   "ext": ".png",
+   "size": 83871,
+   "width": 4096,
+   "height": 4096,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "素材/0927/1758936425263.png",
+   "md5": "c4bd1783d4359a43de5cb24497c399f1",
+   "source_group": "素材/0927",
+   "orig_ts": "1758936425263",
+   "id": "M061",
+   "ext": ".png",
+   "size": 81932,
+   "width": 4096,
+   "height": 4096,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "素材/fireAtker/1738816287584.png",
+   "md5": "bfa763d981a9c2090d810655cb90fa1f",
+   "source_group": "素材/fireAtker",
+   "orig_ts": "1738816287584",
+   "id": "M062",
+   "ext": ".png",
+   "size": 3749,
+   "width": 256,
+   "height": 256,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "素材/fireAtker/Untitled 02-06-2025 12-10-59.png",
+   "md5": "d437a86d3f311397e71b7191f048e3ef",
+   "source_group": "素材/fireAtker",
+   "orig_ts": "Untitled 02-06-2025 12-10-59",
+   "id": "M063",
+   "ext": ".png",
+   "size": 2212,
+   "width": 256,
+   "height": 256,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "素材/other/1737194399147.png",
+   "md5": "da9ecee554c833d284e8175113cdddf6",
+   "source_group": "素材/other",
+   "orig_ts": "1737194399147",
+   "id": "M064",
+   "ext": ".png",
+   "size": 451,
+   "width": 32,
+   "height": 32,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "素材/other/1737194399149.png",
+   "md5": "8ab55445094c4c8562f88aac84b639c7",
+   "source_group": "素材/other",
+   "orig_ts": "1737194399149",
+   "id": "M065",
+   "ext": ".png",
+   "size": 307,
+   "width": 64,
+   "height": 64,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "素材/other/1737194399153.png",
+   "md5": "f74ec2eb6b10a0e083f8ce4c753f3f70",
+   "source_group": "素材/other",
+   "orig_ts": "1737194399153",
+   "id": "M066",
+   "ext": ".png",
+   "size": 302,
+   "width": 64,
+   "height": 64,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "素材/other/1737194399156.png",
+   "md5": "a600ba6be912b32b7a8a06465d83489a",
+   "source_group": "素材/other",
+   "orig_ts": "1737194399156",
+   "id": "M067",
+   "ext": ".png",
+   "size": 306,
+   "width": 64,
+   "height": 64,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "素材/other/1737194399158.png",
+   "md5": "6e52afdfee5ecd32686dad54b7b0f8f0",
+   "source_group": "素材/other",
+   "orig_ts": "1737194399158",
+   "id": "M068",
+   "ext": ".png",
+   "size": 309,
+   "width": 64,
+   "height": 64,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "素材/other/1737194399160.png",
+   "md5": "35aeef6a71fe3daef617a4500e38e042",
+   "source_group": "素材/other",
+   "orig_ts": "1737194399160",
+   "id": "M069",
+   "ext": ".png",
+   "size": 415,
+   "width": 32,
+   "height": 32,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "素材/other/1737194948079.png",
+   "md5": "a72002665178115867c2cd33f3bfa94f",
+   "source_group": "素材/other",
+   "orig_ts": "1737194948079",
+   "id": "M070",
+   "ext": ".png",
+   "size": 322,
+   "width": 32,
+   "height": 32,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "素材/other/1737194948081.png",
+   "md5": "d135c87bf568e54f696e75daf94aa77b",
+   "source_group": "素材/other",
+   "orig_ts": "1737194948081",
+   "id": "M071",
+   "ext": ".png",
+   "size": 260,
+   "width": 32,
+   "height": 32,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "素材/other/1737194948083.png",
+   "md5": "f3ce5c2b398d33444ca601c8798f8598",
+   "source_group": "素材/other",
+   "orig_ts": "1737194948083",
+   "id": "M072",
+   "ext": ".png",
+   "size": 396,
+   "width": 32,
+   "height": 32,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "素材/other/1737194948085.png",
+   "md5": "d9e154fbd0eb17ea8e8eb4979f07c04d",
+   "source_group": "素材/other",
+   "orig_ts": "1737194948085",
+   "id": "M073",
+   "ext": ".png",
+   "size": 326,
+   "width": 32,
+   "height": 32,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "素材/other/1737196843976.png",
+   "md5": "a82f49352e318554dc728761a19914f0",
+   "source_group": "素材/other",
+   "orig_ts": "1737196843976",
+   "id": "M074",
+   "ext": ".png",
+   "size": 50210,
+   "width": 1000,
+   "height": 600,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "素材/other/1737197356969.png",
+   "md5": "1a0efb86b5f8d68389639dac1ae0c470",
+   "source_group": "素材/other",
+   "orig_ts": "1737197356969",
+   "id": "M075",
+   "ext": ".png",
+   "size": 2544,
+   "width": 256,
+   "height": 256,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "素材/other/1737197356974.png",
+   "md5": "392da45d44eea2f45373057f7a5c534c",
+   "source_group": "素材/other",
+   "orig_ts": "1737197356974",
+   "id": "M076",
+   "ext": ".png",
+   "size": 2374,
+   "width": 256,
+   "height": 256,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "素材/other/1737266964533.png",
+   "md5": "56c6704287362cb0c740e2707acce9d3",
+   "source_group": "素材/other",
+   "orig_ts": "1737266964533",
+   "id": "M077",
+   "ext": ".png",
+   "size": 585,
+   "width": 64,
+   "height": 64,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "素材/other/1737281083299.png",
+   "md5": "c59cc840dc90c94df271cad56e0cc272",
+   "source_group": "素材/other",
+   "orig_ts": "1737281083299",
+   "id": "M078",
+   "ext": ".png",
+   "size": 772,
+   "width": 64,
+   "height": 64,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "素材/other/1737281915942.png",
+   "md5": "36efc449dceed0597e9914b30bf2cc7f",
+   "source_group": "素材/other",
+   "orig_ts": "1737281915942",
+   "id": "M079",
+   "ext": ".png",
+   "size": 270,
+   "width": 64,
+   "height": 64,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "素材/other/Untitled 01-18-2025 02-58-12.png",
+   "md5": "ee25f85abdc64299c13c13402f092d83",
+   "source_group": "素材/other",
+   "orig_ts": "Untitled 01-18-2025 02-58-12",
+   "id": "M080",
+   "ext": ".png",
+   "size": 11994,
+   "width": 1000,
+   "height": 600,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "gsdanmu/1754466238680.png",
+   "md5": "942d1db0f9db3c1849b38eaddcd74caa",
+   "source_group": "gsdanmu",
+   "orig_ts": "1754466238680",
+   "id": "G001",
+   "ext": ".png",
+   "size": 79417,
+   "width": 4096,
+   "height": 4096,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "gsdanmu/1754466238682.png",
+   "md5": "4ff676bb6f3accfe32cb0eef82d201d0",
+   "source_group": "gsdanmu",
+   "orig_ts": "1754466238682",
+   "id": "G002",
+   "ext": ".png",
+   "size": 70109,
+   "width": 4096,
+   "height": 4096,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "gsdanmu/1754466238699.png",
+   "md5": "bb4cac74f1cf9e2ee8cdb48858dc61ee",
+   "source_group": "gsdanmu",
+   "orig_ts": "1754466238699",
+   "id": "G003",
+   "ext": ".png",
+   "size": 71156,
+   "width": 4096,
+   "height": 4096,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "gsdanmu/1754466238704.png",
+   "md5": "6c58846b1cf569678c6ef13fb9197772",
+   "source_group": "gsdanmu",
+   "orig_ts": "1754466238704",
+   "id": "G004",
+   "ext": ".png",
+   "size": 71186,
+   "width": 4096,
+   "height": 4096,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "gsdanmu/1754466238708.png",
+   "md5": "34c4451884861db5240936cef4e61031",
+   "source_group": "gsdanmu",
+   "orig_ts": "1754466238708",
+   "id": "G005",
+   "ext": ".png",
+   "size": 70401,
+   "width": 4096,
+   "height": 4096,
+   "mode": "RGBA",
+   "is_animated": false,
+   "n_frames": 1
+  },
+  {
+   "src": "gsdanmu/1754466238716.jpg",
+   "md5": "d0aca6d8bf24b2d8b3ab2f141e994afd",
+   "source_group": "gsdanmu",
+   "orig_ts": "1754466238716",
+   "id": "G006",
+   "ext": ".jpg",
+   "size": 465235,
+   "width": 4096,
+   "height": 4096,
+   "mode": "RGB",
+   "is_animated": false,
+   "n_frames": 1
+  }
+ ],
+ "deletions": [
+  {
+   "path": "gsdanmu/1754466238613.png",
+   "reason": "duplicate",
+   "keep": "gsdanmu/素材传输/sc/player_bullet/bul_xrzc.png",
+   "md5": "d837d6587af3436cb2322e0b61d75481"
+  },
+  {
+   "path": "gsdanmu/1754466238615.png",
+   "reason": "duplicate",
+   "keep": "gsdanmu/素材传输/sc/enemy/e_xrzj.png",
+   "md5": "576b7511dffde4b1df1fcf0137108700"
+  },
+  {
+   "path": "gsdanmu/1754466238619.png",
+   "reason": "duplicate",
+   "keep": "gsdanmu/素材传输/sc/enemy/e_wb.png",
+   "md5": "66dc23835143aea614965dbb329e2381"
+  },
+  {
+   "path": "gsdanmu/1754466238623.png",
+   "reason": "duplicate",
+   "keep": "gsdanmu/素材传输/sc/player_bullet/bul_treeCo.png",
+   "md5": "9b9b73ee11fd0824648068dd78eb4963"
+  },
+  {
+   "path": "gsdanmu/1754466238626.png",
+   "reason": "duplicate",
+   "keep": "gsdanmu/素材传输/sc/tx/tx_quanRed.png",
+   "md5": "a3094bac41711af8e2b5d4bb4032bc50"
+  },
+  {
+   "path": "gsdanmu/1754466238630.png",
+   "reason": "duplicate",
+   "keep": "gsdanmu/素材传输/sc/player_bullet/bul_treeDan.png",
+   "md5": "1b8a2f031712b9d3e09d349f24d9ebdb"
+  },
+  {
+   "path": "gsdanmu/1754466238634.png",
+   "reason": "duplicate",
+   "keep": "gsdanmu/素材传输/sc/enemy/e_tank.png",
+   "md5": "c42a3c2d464aedc713bcbe3d5e95b9e2"
+  },
+  {
+   "path": "gsdanmu/1754466238638.png",
+   "reason": "duplicate",
+   "keep": "gsdanmu/素材传输/sc/objG/o_frybeef.png",
+   "md5": "ba0537297b76d90d60cd169dd6bacaf5"
+  },
+  {
+   "path": "gsdanmu/1754466238642.png",
+   "reason": "duplicate",
+   "keep": "gsdanmu/素材传输/sc/objG/o_superDrink.png",
+   "md5": "eeabb4bdfc018b1971b0abf86edc88c7"
+  },
+  {
+   "path": "gsdanmu/1754466238647.png",
+   "reason": "duplicate",
+   "keep": "gsdanmu/素材传输/sc/enemy/e_tank.png",
+   "md5": "c42a3c2d464aedc713bcbe3d5e95b9e2"
+  },
+  {
+   "path": "gsdanmu/1754466238650.png",
+   "reason": "duplicate",
+   "keep": "gsdanmu/素材传输/sc/player_bullet/bul_sqzd.png",
+   "md5": "7cb0b767eb85ba4cfe8083dfb500c81f"
+  },
+  {
+   "path": "gsdanmu/1754466238654.png",
+   "reason": "duplicate",
+   "keep": "gsdanmu/素材传输/sc/player_bullet/bul_redZd.png",
+   "md5": "fd1f7ff1f0827390b769760b5ea87fe3"
+  },
+  {
+   "path": "gsdanmu/1754466238657.png",
+   "reason": "duplicate",
+   "keep": "gsdanmu/素材传输/sc/player_wep/wep_cfqKh.png",
+   "md5": "8191d1423011a8b6ebbf24fa1101ec2d"
+  },
+  {
+   "path": "gsdanmu/1754466238659.png",
+   "reason": "duplicate",
+   "keep": "gsdanmu/素材传输/sc/player_wep/wep_cfqKhre.png",
+   "md5": "39402ee26fab16b6c30f526016ee2ab6"
+  },
+  {
+   "path": "gsdanmu/1754466238663.png",
+   "reason": "duplicate",
+   "keep": "gsdanmu/素材传输/sc/player_wep/wep_fuTou.png",
+   "md5": "03cb18ce3a098ac26e84c103b57c0236"
+  },
+  {
+   "path": "gsdanmu/1754466238666.png",
+   "reason": "duplicate",
+   "keep": "gsdanmu/素材传输/sc/objG/o_lie.png",
+   "md5": "45718b665028a6f6d82703d1b5ebb010"
+  },
+  {
+   "path": "gsdanmu/1754466238669.png",
+   "reason": "duplicate",
+   "keep": "gsdanmu/素材传输/sc/objG/o_sGold.png",
+   "md5": "91af8c01e1461fa3ef83599ac3b4cfeb"
+  },
+  {
+   "path": "gsdanmu/1754466238671.png",
+   "reason": "duplicate",
+   "keep": "gsdanmu/素材传输/sc/objG/o_xlLbs.png",
+   "md5": "134f57dd3be9eb0f87f53959c6e802b9"
+  },
+  {
+   "path": "gsdanmu/1754466238674.png",
+   "reason": "duplicate",
+   "keep": "gsdanmu/素材传输/sc/objG/o_fdyGreen.png",
+   "md5": "095b16a60f2737a333ed62ce563226fb"
+  },
+  {
+   "path": "gsdanmu/1754466238677.png",
+   "reason": "duplicate",
+   "keep": "gsdanmu/素材传输/sc/objG/o_headGreen.png",
+   "md5": "83ca0ec6906cc9dab6a0c372ab5505c8"
+  },
+  {
+   "path": "gsdanmu/1754466238685.png",
+   "reason": "duplicate",
+   "keep": "gsdanmu/素材传输/sc/tx/tx_boomLq.png",
+   "md5": "1b667013db8188b5ff00e55b65489bcc"
+  },
+  {
+   "path": "gsdanmu/1754466238689.png",
+   "reason": "duplicate",
+   "keep": "gsdanmu/素材传输/sc/tx/tx_smokeLq.png",
+   "md5": "c509937b78262c6628a2049582eada08"
+  },
+  {
+   "path": "gsdanmu/1754466238692.png",
+   "reason": "duplicate",
+   "keep": "gsdanmu/素材传输/sc/player_wep/wep_fireThe.png",
+   "md5": "12a5cd4e1d376c42a608923297bb06fe"
+  },
+  {
+   "path": "gsdanmu/1754466238697.png",
+   "reason": "duplicate",
+   "keep": "gsdanmu/素材传输/sc/player_wep/wep_smokeYY.png",
+   "md5": "e04fff224e12fb406ba57c975f916c4e"
+  },
+  {
+   "path": "gsdanmu/1754466238702.png",
+   "reason": "duplicate",
+   "keep": "gsdanmu/素材传输/sc/player_bullet/bul_slmGS.png",
+   "md5": "d41b00dfc247c2b1ea0e667ab6d61ed3"
+  },
+  {
+   "path": "gsdanmu/1754466238705.png",
+   "reason": "duplicate",
+   "keep": "gsdanmu/素材传输/sc/objG/o_foodReed.png",
+   "md5": "1601756619e94d0902952920ec96195e"
+  },
+  {
+   "path": "gsdanmu/1754466238710.png",
+   "reason": "duplicate",
+   "keep": "gsdanmu/素材传输/sc/objG/o_goldNuHow.png",
+   "md5": "c514ed6a2714bfbe5fc85b34bb95a4a1"
+  },
+  {
+   "path": "gsdanmu/1754466238712.png",
+   "reason": "duplicate",
+   "keep": "gsdanmu/素材传输/sc/player_wep/wep_daoLq.png",
+   "md5": "ce50be44b734518acbd7da91eb85357a"
+  },
+  {
+   "path": "gsdanmu/1754466238714.png",
+   "reason": "duplicate",
+   "keep": "gsdanmu/素材传输/sc/objG/o_zsjLq.png",
+   "md5": "1041931fa69b665aa6cb1351b52a47fa"
+  },
+  {
+   "path": "gsdanmu/1754466238718.png",
+   "reason": "duplicate",
+   "keep": "gsdanmu/素材传输/sc/objG/o_waterBool.png",
+   "md5": "a00291a8e0a29828f7d16c52a23f87ad"
+  },
+  {
+   "path": "gsdanmu/1754466238720.png",
+   "reason": "duplicate",
+   "keep": "gsdanmu/素材传输/sc/objG/o_hpRecover.png",
+   "md5": "f0deb021895ef8d8b1df418a38448ac7"
+  },
+  {
+   "path": "gsdanmu/1754466238723.png",
+   "reason": "duplicate",
+   "keep": "gsdanmu/素材传输/sc/objG/o_ccDrink.png",
+   "md5": "7207a60c0a6d9edb4bfc5c0f342f4288"
+  },
+  {
+   "path": "gsdanmu/1754466238724.png",
+   "reason": "duplicate",
+   "keep": "gsdanmu/素材传输/sc/tx/tx_jgRHit.png",
+   "md5": "4c16cddaa38e7c87115f29818ccbf9af"
+  },
+  {
+   "path": "gsdanmu/1754466238726.png",
+   "reason": "duplicate",
+   "keep": "gsdanmu/素材传输/sc/player_bullet/bul_jigRed.png",
+   "md5": "219f62b401c42490990cb3b7ca3102d1"
+  },
+  {
+   "path": "gsdanmu/1754466238728.png",
+   "reason": "duplicate",
+   "keep": "gsdanmu/素材传输/sc/player_wep/wep_redBlackPong.png",
+   "md5": "c535f779145f47fcd4f3966de0901628"
+  },
+  {
+   "path": "gsdanmu/1754466238731.png",
+   "reason": "duplicate",
+   "keep": "gsdanmu/素材传输/sc/player_bullet/bul_sqGl.png",
+   "md5": "0ca7215388ab2dd2de1828bf98f3d4ce"
+  },
+  {
+   "path": "gsdanmu/1754466238733.png",
+   "reason": "duplicate",
+   "keep": "gsdanmu/素材传输/sc/player_wep/wep_gl8.png",
+   "md5": "33878a95f548779fdc235e090489ada6"
+  },
+  {
+   "path": "gsdanmu/1754466238736.png",
+   "reason": "duplicate",
+   "keep": "gsdanmu/素材传输/sc/player_wep/wep_ax50.png",
+   "md5": "fdfd5e68db271414ed6c1ff7a2b0807a"
+  },
+  {
+   "path": "gsdanmu/1754466238738.png",
+   "reason": "duplicate",
+   "keep": "gsdanmu/素材传输/sc/objG/o_wepBox.png",
+   "md5": "305aaca09e7a738b986c60613a9efcb4"
+  },
+  {
+   "path": "素材/0820/1755681109496.png",
+   "reason": "duplicate",
+   "keep": "素材/0811/1754886351351.png",
+   "md5": "575f10828222e6966a944de54be3175f"
+  },
+  {
+   "path": "素材/0820/1755681109496(1).png",
+   "reason": "duplicate",
+   "keep": "素材/0811/1754886351351.png",
+   "md5": "575f10828222e6966a944de54be3175f"
+  },
+  {
+   "path": "素材/0820/1755681109493.png",
+   "reason": "duplicate",
+   "keep": "素材/0811/1754886351355.png",
+   "md5": "4c8e67dd8d1c4abcc3d446700fcf9f75"
+  },
+  {
+   "path": "素材/0820/1755681109493(1).png",
+   "reason": "duplicate",
+   "keep": "素材/0811/1754886351355.png",
+   "md5": "4c8e67dd8d1c4abcc3d446700fcf9f75"
+  },
+  {
+   "path": "素材/0820/1755681109498.png",
+   "reason": "duplicate",
+   "keep": "素材/0811/1754886351362.png",
+   "md5": "9dffbeb53d55918ec5898279a68f6dcb"
+  },
+  {
+   "path": "素材/0820/1755681109498(1).png",
+   "reason": "duplicate",
+   "keep": "素材/0811/1754886351362.png",
+   "md5": "9dffbeb53d55918ec5898279a68f6dcb"
+  },
+  {
+   "path": "素材/0820/1755681109500.png",
+   "reason": "duplicate",
+   "keep": "素材/0811/1754886351368.png",
+   "md5": "baf8e51c6c5ad409cc84052cef8fa982"
+  },
+  {
+   "path": "素材/0820/1755681109500(1).png",
+   "reason": "duplicate",
+   "keep": "素材/0811/1754886351368.png",
+   "md5": "baf8e51c6c5ad409cc84052cef8fa982"
+  },
+  {
+   "path": "素材/0820/1755681109503.png",
+   "reason": "duplicate",
+   "keep": "素材/0811/1754886351373.png",
+   "md5": "180aeb206e92e2d4d9284d1caa8f9b8c"
+  },
+  {
+   "path": "素材/0820/1755681109503(1).png",
+   "reason": "duplicate",
+   "keep": "素材/0811/1754886351373.png",
+   "md5": "180aeb206e92e2d4d9284d1caa8f9b8c"
+  },
+  {
+   "path": "素材/0820/1755681109489.png",
+   "reason": "duplicate",
+   "keep": "素材/0811/1754886351378.png",
+   "md5": "0892fcf2b3ff6f16f7a500b5036cf650"
+  },
+  {
+   "path": "素材/0820/1755681109489(1).png",
+   "reason": "duplicate",
+   "keep": "素材/0811/1754886351378.png",
+   "md5": "0892fcf2b3ff6f16f7a500b5036cf650"
+  },
+  {
+   "path": "素材/0820/1755681109506.png",
+   "reason": "duplicate",
+   "keep": "素材/0811/1754886351382.png",
+   "md5": "7c7b980d90f2d291885accdf0194bb6b"
+  },
+  {
+   "path": "素材/0820/1755681109506(1).png",
+   "reason": "duplicate",
+   "keep": "素材/0811/1754886351382.png",
+   "md5": "7c7b980d90f2d291885accdf0194bb6b"
+  },
+  {
+   "path": "素材/0820/1755681109509.png",
+   "reason": "duplicate",
+   "keep": "素材/0811/1754886351388.png",
+   "md5": "d65bf5c5615235c6e60e5ab1d1d5a891"
+  },
+  {
+   "path": "素材/0820/1755681109509(1).png",
+   "reason": "duplicate",
+   "keep": "素材/0811/1754886351388.png",
+   "md5": "d65bf5c5615235c6e60e5ab1d1d5a891"
+  },
+  {
+   "path": "素材/0820/1755681109515.png",
+   "reason": "duplicate",
+   "keep": "素材/0811/1754886351393.png",
+   "md5": "f4abdae563bb6839ca07f21a96ee22e0"
+  },
+  {
+   "path": "素材/0820/1755681109515(1).png",
+   "reason": "duplicate",
+   "keep": "素材/0811/1754886351393.png",
+   "md5": "f4abdae563bb6839ca07f21a96ee22e0"
+  },
+  {
+   "path": "素材/0820/1755681109520.png",
+   "reason": "duplicate",
+   "keep": "素材/0811/1754886351399.png",
+   "md5": "d30a7eb0b6a4e0b833d2726b92a4f671"
+  },
+  {
+   "path": "素材/0820/1755681109520(1).png",
+   "reason": "duplicate",
+   "keep": "素材/0811/1754886351399.png",
+   "md5": "d30a7eb0b6a4e0b833d2726b92a4f671"
+  },
+  {
+   "path": "素材/0820/1755681109528.png",
+   "reason": "duplicate",
+   "keep": "素材/0811/1754886351404.png",
+   "md5": "52a3f8f56bfe0d84ff79cbda6a9336fb"
+  },
+  {
+   "path": "素材/0820/1755681109528(1).png",
+   "reason": "duplicate",
+   "keep": "素材/0811/1754886351404.png",
+   "md5": "52a3f8f56bfe0d84ff79cbda6a9336fb"
+  },
+  {
+   "path": "素材/0820/1755681109534.png",
+   "reason": "duplicate",
+   "keep": "素材/0811/1754886351409.png",
+   "md5": "2be49692d6124321bfe3d86257e1b5bd"
+  },
+  {
+   "path": "素材/0820/1755681109534(1).png",
+   "reason": "duplicate",
+   "keep": "素材/0811/1754886351409.png",
+   "md5": "2be49692d6124321bfe3d86257e1b5bd"
+  },
+  {
+   "path": "素材/0820/1755681109538.png",
+   "reason": "duplicate",
+   "keep": "素材/0811/1754886351415.png",
+   "md5": "34f06187bfb86142c6cfcbae48952bbc"
+  },
+  {
+   "path": "素材/0820/1755681109538(1).png",
+   "reason": "duplicate",
+   "keep": "素材/0811/1754886351415.png",
+   "md5": "34f06187bfb86142c6cfcbae48952bbc"
+  },
+  {
+   "path": "素材/0820/1755681109542.png",
+   "reason": "duplicate",
+   "keep": "素材/0811/1754886351421.png",
+   "md5": "36ef486bf098a506fe95740af0e2a0ad"
+  },
+  {
+   "path": "素材/0820/1755681109542(1).png",
+   "reason": "duplicate",
+   "keep": "素材/0811/1754886351421.png",
+   "md5": "36ef486bf098a506fe95740af0e2a0ad"
+  },
+  {
+   "path": "素材/0820/1755681109547.png",
+   "reason": "duplicate",
+   "keep": "素材/0811/1754886351427.png",
+   "md5": "cc457f899cab9b9a63eb319c61164926"
+  },
+  {
+   "path": "素材/0820/1755681109547(1).png",
+   "reason": "duplicate",
+   "keep": "素材/0811/1754886351427.png",
+   "md5": "cc457f899cab9b9a63eb319c61164926"
+  },
+  {
+   "path": "素材/0820/1755681109551.png",
+   "reason": "duplicate",
+   "keep": "素材/0811/1754886351432.png",
+   "md5": "e1a83d5752eff9e6ce00575d5a4cdab6"
+  },
+  {
+   "path": "素材/0820/1755681109551(1).png",
+   "reason": "duplicate",
+   "keep": "素材/0811/1754886351432.png",
+   "md5": "e1a83d5752eff9e6ce00575d5a4cdab6"
+  },
+  {
+   "path": "素材/0820/1755681109555.png",
+   "reason": "duplicate",
+   "keep": "素材/0811/1754886351437.png",
+   "md5": "c31e95ffaef8af26f3924c2f20b8dbce"
+  },
+  {
+   "path": "素材/0820/1755681109555(1).png",
+   "reason": "duplicate",
+   "keep": "素材/0811/1754886351437.png",
+   "md5": "c31e95ffaef8af26f3924c2f20b8dbce"
+  },
+  {
+   "path": "素材/0820/1755681109563.png",
+   "reason": "duplicate",
+   "keep": "素材/0811/1754886351443.png",
+   "md5": "f9197246c31f54e7d3d6763aefa9da2c"
+  },
+  {
+   "path": "素材/0820/1755681109563(1).png",
+   "reason": "duplicate",
+   "keep": "素材/0811/1754886351443.png",
+   "md5": "f9197246c31f54e7d3d6763aefa9da2c"
+  },
+  {
+   "path": "素材/0820/1755681109567.png",
+   "reason": "duplicate",
+   "keep": "素材/0811/1754886351462.png",
+   "md5": "874aa45d5a09153c7ed7d7c11e382d0f"
+  },
+  {
+   "path": "素材/0820/1755681109567(1).png",
+   "reason": "duplicate",
+   "keep": "素材/0811/1754886351462.png",
+   "md5": "874aa45d5a09153c7ed7d7c11e382d0f"
+  },
+  {
+   "path": "素材/0820/1755681109571.png",
+   "reason": "duplicate",
+   "keep": "素材/0811/1754886351471.png",
+   "md5": "68c5e47785db615d71979eb287a00350"
+  },
+  {
+   "path": "素材/0820/1755681109571(1).png",
+   "reason": "duplicate",
+   "keep": "素材/0811/1754886351471.png",
+   "md5": "68c5e47785db615d71979eb287a00350"
+  },
+  {
+   "path": "素材/0820/1755681109575.png",
+   "reason": "duplicate",
+   "keep": "素材/0811/1754886351478.png",
+   "md5": "017f08bc743c81bd639cf2c8c83ae5dd"
+  },
+  {
+   "path": "素材/0820/1755681109575(1).png",
+   "reason": "duplicate",
+   "keep": "素材/0811/1754886351478.png",
+   "md5": "017f08bc743c81bd639cf2c8c83ae5dd"
+  },
+  {
+   "path": "素材/0820/1755681109580.png",
+   "reason": "duplicate",
+   "keep": "素材/0811/1754886351488.png",
+   "md5": "f6328c9aa482538742d63ee22a057c9a"
+  },
+  {
+   "path": "素材/0820/1755681109580(1).png",
+   "reason": "duplicate",
+   "keep": "素材/0811/1754886351488.png",
+   "md5": "f6328c9aa482538742d63ee22a057c9a"
+  },
+  {
+   "path": "素材/0820/1755681109584.png",
+   "reason": "duplicate",
+   "keep": "素材/0811/1754886351502.png",
+   "md5": "831a3b600c427624f2a494771ca63939"
+  },
+  {
+   "path": "素材/0820/1755681109584(1).png",
+   "reason": "duplicate",
+   "keep": "素材/0811/1754886351502.png",
+   "md5": "831a3b600c427624f2a494771ca63939"
+  },
+  {
+   "path": "素材/0820/1755681109588.png",
+   "reason": "duplicate",
+   "keep": "素材/0811/1754886351512.png",
+   "md5": "b9345a23653bd09a835ceaa8aa8f3aa1"
+  },
+  {
+   "path": "素材/0820/1755681109588(1).png",
+   "reason": "duplicate",
+   "keep": "素材/0811/1754886351512.png",
+   "md5": "b9345a23653bd09a835ceaa8aa8f3aa1"
+  },
+  {
+   "path": "素材/0820/1755681109595.png",
+   "reason": "duplicate",
+   "keep": "素材/0811/1754886351522.png",
+   "md5": "c1fad0b1ea54ebdd6dabd2e9c293c6c2"
+  },
+  {
+   "path": "素材/0820/1755681109595(1).png",
+   "reason": "duplicate",
+   "keep": "素材/0811/1754886351522.png",
+   "md5": "c1fad0b1ea54ebdd6dabd2e9c293c6c2"
+  },
+  {
+   "path": "素材/0820/1755681109600.png",
+   "reason": "duplicate",
+   "keep": "素材/0811/1754886351530.png",
+   "md5": "cd69b334b6cd16d9ae4882c315d0f497"
+  },
+  {
+   "path": "素材/0820/1755681109600(1).png",
+   "reason": "duplicate",
+   "keep": "素材/0811/1754886351530.png",
+   "md5": "cd69b334b6cd16d9ae4882c315d0f497"
+  },
+  {
+   "path": "素材/0820/1755681109605.png",
+   "reason": "duplicate",
+   "keep": "素材/0811/1754886351534.png",
+   "md5": "2383e566d7de235158e4db3d592d5972"
+  },
+  {
+   "path": "素材/0820/1755681109605(1).png",
+   "reason": "duplicate",
+   "keep": "素材/0811/1754886351534.png",
+   "md5": "2383e566d7de235158e4db3d592d5972"
+  },
+  {
+   "path": "素材/0820/1755681109609.png",
+   "reason": "duplicate",
+   "keep": "素材/0811/1754886351540.png",
+   "md5": "1a2ec73f8099c37943d1561a478bcd21"
+  },
+  {
+   "path": "素材/0820/1755681109609(1).png",
+   "reason": "duplicate",
+   "keep": "素材/0811/1754886351540.png",
+   "md5": "1a2ec73f8099c37943d1561a478bcd21"
+  },
+  {
+   "path": "素材/0820/1755681109614.png",
+   "reason": "duplicate",
+   "keep": "素材/0811/1754886351545.png",
+   "md5": "544132c0f581424f969951fe47b6b1cf"
+  },
+  {
+   "path": "素材/0820/1755681109614(1).png",
+   "reason": "duplicate",
+   "keep": "素材/0811/1754886351545.png",
+   "md5": "544132c0f581424f969951fe47b6b1cf"
+  },
+  {
+   "path": "素材/0820/1755681109619.png",
+   "reason": "duplicate",
+   "keep": "素材/0811/1754886351550.png",
+   "md5": "852f9c27c81f98513905512f8c2b02bb"
+  },
+  {
+   "path": "素材/0820/1755681109619(1).png",
+   "reason": "duplicate",
+   "keep": "素材/0811/1754886351550.png",
+   "md5": "852f9c27c81f98513905512f8c2b02bb"
+  },
+  {
+   "path": "素材/0820/1755681109415(1).png",
+   "reason": "duplicate",
+   "keep": "素材/0820/1755681109415.png",
+   "md5": "ee7ed5652d62ae5b258a6d4af72cc092"
+  },
+  {
+   "path": "素材/0820/1755681109418(1).png",
+   "reason": "duplicate",
+   "keep": "素材/0820/1755681109418.png",
+   "md5": "8ec60696aef8aa5a254d1964b1709c89"
+  },
+  {
+   "path": "素材/0820/1755681109421(1).png",
+   "reason": "duplicate",
+   "keep": "素材/0820/1755681109421.png",
+   "md5": "0fb26c1f2c1fe5c6f283a3ad9f9fb242"
+  },
+  {
+   "path": "素材/0820/1755681109424(1).png",
+   "reason": "duplicate",
+   "keep": "素材/0820/1755681109424.png",
+   "md5": "7e6335819633fb6086d4077ff3d62573"
+  },
+  {
+   "path": "素材/0820/1755681109426(1).png",
+   "reason": "duplicate",
+   "keep": "素材/0820/1755681109426.png",
+   "md5": "9d9a74fbb7b9f359ca83d3b723aa794e"
+  },
+  {
+   "path": "素材/0820/1755681109428(1).png",
+   "reason": "duplicate",
+   "keep": "素材/0820/1755681109428.png",
+   "md5": "e73a637de7184786358a699d236774b5"
+  },
+  {
+   "path": "素材/0820/1755681109431(1).png",
+   "reason": "duplicate",
+   "keep": "素材/0820/1755681109431.png",
+   "md5": "a4ed9f71b564894a345f01b87292c8b7"
+  },
+  {
+   "path": "素材/0820/1755681109434(1).png",
+   "reason": "duplicate",
+   "keep": "素材/0820/1755681109434.png",
+   "md5": "53081d73dce6f8be267bd35cb88a5864"
+  },
+  {
+   "path": "素材/0820/1755681109436(1).png",
+   "reason": "duplicate",
+   "keep": "素材/0820/1755681109436.png",
+   "md5": "0676628c371909c3e24aeea2ccda519b"
+  },
+  {
+   "path": "素材/0820/1755681109439(1).png",
+   "reason": "duplicate",
+   "keep": "素材/0820/1755681109439.png",
+   "md5": "0e8eabe7c5a55b8ad1c1065e1693bd12"
+  },
+  {
+   "path": "素材/0820/1755681109441(1).png",
+   "reason": "duplicate",
+   "keep": "素材/0820/1755681109441.png",
+   "md5": "24ed49a112ab814ebf54f318c4f090a9"
+  },
+  {
+   "path": "素材/0820/1755681109476.png",
+   "reason": "duplicate",
+   "keep": "素材/0820/1755681109445.png",
+   "md5": "c05716c8e605aef9c60b2f2ad4f91f06"
+  },
+  {
+   "path": "素材/0820/1755681109445(1).png",
+   "reason": "duplicate",
+   "keep": "素材/0820/1755681109445.png",
+   "md5": "c05716c8e605aef9c60b2f2ad4f91f06"
+  },
+  {
+   "path": "素材/0820/1755681109476(1).png",
+   "reason": "duplicate",
+   "keep": "素材/0820/1755681109445.png",
+   "md5": "c05716c8e605aef9c60b2f2ad4f91f06"
+  },
+  {
+   "path": "素材/0820/1755681109471.png",
+   "reason": "duplicate",
+   "keep": "素材/0820/1755681109447.png",
+   "md5": "096e8531f2b02a5af778d5676c3739af"
+  },
+  {
+   "path": "素材/0820/1755681109447(1).png",
+   "reason": "duplicate",
+   "keep": "素材/0820/1755681109447.png",
+   "md5": "096e8531f2b02a5af778d5676c3739af"
+  },
+  {
+   "path": "素材/0820/1755681109471(1).png",
+   "reason": "duplicate",
+   "keep": "素材/0820/1755681109447.png",
+   "md5": "096e8531f2b02a5af778d5676c3739af"
+  },
+  {
+   "path": "素材/0820/1755681109469.png",
+   "reason": "duplicate",
+   "keep": "素材/0820/1755681109450.png",
+   "md5": "4cb38f842b480d45173322bd01e7d26c"
+  },
+  {
+   "path": "素材/0820/1755681109450(1).png",
+   "reason": "duplicate",
+   "keep": "素材/0820/1755681109450.png",
+   "md5": "4cb38f842b480d45173322bd01e7d26c"
+  },
+  {
+   "path": "素材/0820/1755681109469(1).png",
+   "reason": "duplicate",
+   "keep": "素材/0820/1755681109450.png",
+   "md5": "4cb38f842b480d45173322bd01e7d26c"
+  },
+  {
+   "path": "素材/0820/1755681109466.png",
+   "reason": "duplicate",
+   "keep": "素材/0820/1755681109453.png",
+   "md5": "4ebe15889ea07902794ddf98fc20cce7"
+  },
+  {
+   "path": "素材/0820/1755681109453(1).png",
+   "reason": "duplicate",
+   "keep": "素材/0820/1755681109453.png",
+   "md5": "4ebe15889ea07902794ddf98fc20cce7"
+  },
+  {
+   "path": "素材/0820/1755681109466(1).png",
+   "reason": "duplicate",
+   "keep": "素材/0820/1755681109453.png",
+   "md5": "4ebe15889ea07902794ddf98fc20cce7"
+  },
+  {
+   "path": "素材/0820/1755681109463.png",
+   "reason": "duplicate",
+   "keep": "素材/0820/1755681109456.png",
+   "md5": "7e98efc7bfb135bc7d13de7e631e0495"
+  },
+  {
+   "path": "素材/0820/1755681109456(1).png",
+   "reason": "duplicate",
+   "keep": "素材/0820/1755681109456.png",
+   "md5": "7e98efc7bfb135bc7d13de7e631e0495"
+  },
+  {
+   "path": "素材/0820/1755681109463(1).png",
+   "reason": "duplicate",
+   "keep": "素材/0820/1755681109456.png",
+   "md5": "7e98efc7bfb135bc7d13de7e631e0495"
+  },
+  {
+   "path": "素材/0820/1755681109459(1).png",
+   "reason": "duplicate",
+   "keep": "素材/0820/1755681109459.png",
+   "md5": "1b9e386f28592f3f83cd36a0fa4f648a"
+  },
+  {
+   "path": "素材/0820/1755681109474(1).png",
+   "reason": "duplicate",
+   "keep": "素材/0820/1755681109474.png",
+   "md5": "8441f2f1c9a82e3a3b5f5b77ad6ff3b6"
+  },
+  {
+   "path": "素材/0820/1755681109478(1).png",
+   "reason": "duplicate",
+   "keep": "素材/0820/1755681109478.png",
+   "md5": "39f6680b8947d5267496a40122437e50"
+  },
+  {
+   "path": "素材/0820/1755681109481(1).png",
+   "reason": "duplicate",
+   "keep": "素材/0820/1755681109481.png",
+   "md5": "9495c3bbd00bab96fc4d27c986e07d7f"
+  },
+  {
+   "path": "素材/0820/1755681109484(1).png",
+   "reason": "duplicate",
+   "keep": "素材/0820/1755681109484.png",
+   "md5": "62815a0be50b75f39e1e90de6f0a85ed"
+  },
+  {
+   "path": "素材/0820/1755681109486(1).png",
+   "reason": "duplicate",
+   "keep": "素材/0820/1755681109486.png",
+   "md5": "d181113d6f6c4bd73ca4bb0b943f3ddf"
+  },
+  {
+   "path": "素材/other/Untitled 02-03-2024 10-51-311.png",
+   "reason": "duplicate_of_pixel_studio",
+   "keep": "Pixel Studio/杂项道具/道具_红色礼盒.png",
+   "md5": "88bac6ebf0f203c99e5fa0102f3aee06"
+  },
+  {
+   "path": "素材/other/Untitled 08-12-2023 08-12-415.png",
+   "reason": "duplicate_of_pixel_studio",
+   "keep": "Pixel Studio/杂项道具/道具_蓝色水晶_青色.png",
+   "md5": "2c9c31545bb8ddc8a120ce4b7196ee69"
+  },
+  {
+   "path": "素材/other/Untitled 10-22-2023 09-42-4740.png",
+   "reason": "duplicate_of_pixel_studio",
+   "keep": "Pixel Studio/角色/角色_章鱼_玫红.png",
+   "md5": "91dd62c24829498e06da5e4582c50ba3"
+  },
+  {
+   "path": "素材/other/sd币.png",
+   "reason": "duplicate_of_pixel_studio",
+   "keep": "Pixel Studio/杂项道具/道具_SD币_绿色.png",
+   "md5": "d9883ae091455ad4953385bbd8bf85b5"
+  },
+  {
+   "path": "素材/other/步枪子弹.png",
+   "reason": "duplicate_of_pixel_studio",
+   "keep": "Pixel Studio/特效或子弹/特效_步枪子弹.png",
+   "md5": "99338be5f97ced77e3121ced297d43d8"
+  },
+  {
+   "path": "素材/other/屏保/win11娘1/屏幕截图 2024-09-29 071114.png",
+   "reason": "duplicate",
+   "keep": "素材/other/屏保/win11娘/屏幕截图 2024-09-29 071114.png",
+   "md5": "b1b1e41ae6312d9914b95337d9a1420f"
+  },
+  {
+   "path": "素材/other/屏保/win11娘1/屏幕截图 2024-09-29 071114 - 副本.png",
+   "reason": "duplicate",
+   "keep": "素材/other/屏保/win11娘/屏幕截图 2024-09-29 071114.png",
+   "md5": "b1b1e41ae6312d9914b95337d9a1420f"
+  }
+ ],
+ "keep_project": {
+  "gsdanmu_sc": [
+   {
+    "src": "gsdanmu/素材传输/sc/enemy/boss_huoHe.png",
+    "rel": "gsdanmu/enemy/boss_huoHe.png",
+    "md5": "c4bd1783d4359a43de5cb24497c399f1",
+    "size": 81932
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/enemy/boss_huoHe.png.import",
+    "rel": "gsdanmu/enemy/boss_huoHe.png.import",
+    "md5": "dfaf7bc15c42703fe3803aa5ad19fe32",
+    "size": 942
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/enemy/boss_tiDaoBody.png",
+    "rel": "gsdanmu/enemy/boss_tiDaoBody.png",
+    "md5": "4d67310f4a2db4fd562c230ccb7e9a87",
+    "size": 83871
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/enemy/boss_tiDaoBody.png.import",
+    "rel": "gsdanmu/enemy/boss_tiDaoBody.png.import",
+    "md5": "0fa46b2e4c158ff09f3d6061fd6b8d52",
+    "size": 953
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/enemy/boss_tiDaoHead.png",
+    "rel": "gsdanmu/enemy/boss_tiDaoHead.png",
+    "md5": "763e41d738a83a065384a67ea87cfd3c",
+    "size": 75276
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/enemy/boss_tiDaoHead.png.import",
+    "rel": "gsdanmu/enemy/boss_tiDaoHead.png.import",
+    "md5": "b646c4d1992f4b1ffa4fd6295457848f",
+    "size": 955
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/enemy/bossslmKong_0.png",
+    "rel": "gsdanmu/enemy/bossslmKong_0.png",
+    "md5": "e7005afbf61c27c04116be371463919b",
+    "size": 489
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/enemy/bossslmKong_0.png.import",
+    "rel": "gsdanmu/enemy/bossslmKong_0.png.import",
+    "md5": "2500728e734360c1bdac4928ef6f5747",
+    "size": 781
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/enemy/bossslmKong_1.png",
+    "rel": "gsdanmu/enemy/bossslmKong_1.png",
+    "md5": "f51cc1ae6cf8b3138b310eda4808c642",
+    "size": 529
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/enemy/bossslmKong_1.png.import",
+    "rel": "gsdanmu/enemy/bossslmKong_1.png.import",
+    "md5": "d78bdba2984667efc43a92ccb55b2b57",
+    "size": 781
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/enemy/e_tank.png",
+    "rel": "gsdanmu/enemy/e_tank.png",
+    "md5": "c42a3c2d464aedc713bcbe3d5e95b9e2",
+    "size": 72090
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/enemy/e_tank.png.import",
+    "rel": "gsdanmu/enemy/e_tank.png.import",
+    "md5": "3663100ab0da2229ffa191f582c64e5d",
+    "size": 761
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/enemy/e_wb.png",
+    "rel": "gsdanmu/enemy/e_wb.png",
+    "md5": "66dc23835143aea614965dbb329e2381",
+    "size": 74992
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/enemy/e_wb.png.import",
+    "rel": "gsdanmu/enemy/e_wb.png.import",
+    "md5": "f3d3712f63387cdb3190957bdfbee34d",
+    "size": 755
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/enemy/e_xrzj.png",
+    "rel": "gsdanmu/enemy/e_xrzj.png",
+    "md5": "576b7511dffde4b1df1fcf0137108700",
+    "size": 75938
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/enemy/e_xrzj.png.import",
+    "rel": "gsdanmu/enemy/e_xrzj.png.import",
+    "md5": "c267955592f93a4093b311076e2f428f",
+    "size": 761
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/enemy/en_elLinhun.png",
+    "rel": "gsdanmu/enemy/en_elLinhun.png",
+    "md5": "b9345a23653bd09a835ceaa8aa8f3aa1",
+    "size": 74822
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/enemy/en_elLinhun.png.import",
+    "rel": "gsdanmu/enemy/en_elLinhun.png.import",
+    "md5": "cf2bf956db07ad61e9b6134f43f6a25a",
+    "size": 775
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/enemy/en_hzBSG.png",
+    "rel": "gsdanmu/enemy/en_hzBSG.png",
+    "md5": "0fb26c1f2c1fe5c6f283a3ad9f9fb242",
+    "size": 75525
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/enemy/en_hzBSG.png.import",
+    "rel": "gsdanmu/enemy/en_hzBSG.png.import",
+    "md5": "7e003ac0c86e51d3b06aeb9d2377da9b",
+    "size": 767
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/enemy/en_hzSH.png",
+    "rel": "gsdanmu/enemy/en_hzSH.png",
+    "md5": "7e6335819633fb6086d4077ff3d62573",
+    "size": 75304
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/enemy/en_hzSH.png.import",
+    "rel": "gsdanmu/enemy/en_hzSH.png.import",
+    "md5": "4ccf1222b17c790c486da0986ed4c88e",
+    "size": 764
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/enemy/en_hzSY.png",
+    "rel": "gsdanmu/enemy/en_hzSY.png",
+    "md5": "e73a637de7184786358a699d236774b5",
+    "size": 74089
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/enemy/en_hzSY.png.import",
+    "rel": "gsdanmu/enemy/en_hzSY.png.import",
+    "md5": "e876b11fadefd4d5f1629ecc0b0d630b",
+    "size": 764
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/enemy/en_hzZH.png",
+    "rel": "gsdanmu/enemy/en_hzZH.png",
+    "md5": "9d9a74fbb7b9f359ca83d3b723aa794e",
+    "size": 76378
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/enemy/en_hzZH.png.import",
+    "rel": "gsdanmu/enemy/en_hzZH.png.import",
+    "md5": "f17a53cb403017e7530c11a28ce57dc7",
+    "size": 763
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/enemy/en_stone.png",
+    "rel": "gsdanmu/enemy/en_stone.png",
+    "md5": "831a3b600c427624f2a494771ca63939",
+    "size": 72978
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/enemy/en_stone.png.import",
+    "rel": "gsdanmu/enemy/en_stone.png.import",
+    "md5": "d099a52f9fb3c78732438ab47934d96a",
+    "size": 767
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/enemy/en_stoneCu.png",
+    "rel": "gsdanmu/enemy/en_stoneCu.png",
+    "md5": "f6328c9aa482538742d63ee22a057c9a",
+    "size": 74669
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/enemy/en_stoneCu.png.import",
+    "rel": "gsdanmu/enemy/en_stoneCu.png.import",
+    "md5": "d704732117d8d86dc4c6eedf224dfc3a",
+    "size": 773
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/enemy/enemy_hz_jsxh.png",
+    "rel": "gsdanmu/enemy/enemy_hz_jsxh.png",
+    "md5": "fbeada7d615b4e2ba1f3b8c0c27fdae4",
+    "size": 370
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/enemy/enemy_hz_jsxh.png.import",
+    "rel": "gsdanmu/enemy/enemy_hz_jsxh.png.import",
+    "md5": "547ba616e3f699d91eee836880531568",
+    "size": 782
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/enemy/enemy_rubbish.png",
+    "rel": "gsdanmu/enemy/enemy_rubbish.png",
+    "md5": "3a1887c2ade0711111284f57f62bfbaf",
+    "size": 486
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/enemy/enemy_rubbish.png.import",
+    "rel": "gsdanmu/enemy/enemy_rubbish.png.import",
+    "md5": "dce63b78ca3f6de62311c44b842308c4",
+    "size": 782
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/enemy/enemy_slm.png",
+    "rel": "gsdanmu/enemy/enemy_slm.png",
+    "md5": "bfcda863f529d3ef9c85258ca0352ce9",
+    "size": 236
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/enemy/enemy_slm.png.import",
+    "rel": "gsdanmu/enemy/enemy_slm.png.import",
+    "md5": "e8a01b3883be9610e360857b8d38050b",
+    "size": 770
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/enemy/enemy_slmHome.png",
+    "rel": "gsdanmu/enemy/enemy_slmHome.png",
+    "md5": "5fca24082b5631b6c05d3220d5e2e560",
+    "size": 516
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/enemy/enemy_slmHome.png.import",
+    "rel": "gsdanmu/enemy/enemy_slmHome.png.import",
+    "md5": "274d2b77c53e32beebe9e05981d6bafc",
+    "size": 782
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/enemy_bullet/ebu_slm.png",
+    "rel": "gsdanmu/enemy_bullet/ebu_slm.png",
+    "md5": "25a6b31e1b4a12747c8e8e102ce67006",
+    "size": 158
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/enemy_bullet/ebu_slm.png.import",
+    "rel": "gsdanmu/enemy_bullet/ebu_slm.png.import",
+    "md5": "a887e3ee672181e3e7ea8838f63393b8",
+    "size": 771
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/enemy_bullet/emd_slmkJG.png",
+    "rel": "gsdanmu/enemy_bullet/emd_slmkJG.png",
+    "md5": "733d487b673bbbe75f63aa4091784c89",
+    "size": 250
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/enemy_bullet/emd_slmkJG.png.import",
+    "rel": "gsdanmu/enemy_bullet/emd_slmkJG.png.import",
+    "md5": "2ff03d07100b3fbf11900c20243ad3d0",
+    "size": 780
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/enemy_bullet/emd_slmksd.png",
+    "rel": "gsdanmu/enemy_bullet/emd_slmksd.png",
+    "md5": "a1ad8001ba733b982ad9fb5bf7fe91c0",
+    "size": 215
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/enemy_bullet/emd_slmksd.png.import",
+    "rel": "gsdanmu/enemy_bullet/emd_slmksd.png.import",
+    "md5": "984435703063bfdb95ba1daa15497c45",
+    "size": 779
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/gal_bg/black.png",
+    "rel": "gsdanmu/gal_bg/black.png",
+    "md5": "a5732d1962171afecec442c0d68ae5f0",
+    "size": 5859
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/gal_bg/black.png.import",
+    "rel": "gsdanmu/gal_bg/black.png.import",
+    "md5": "c117702c6476717253abbadeb400a58c",
+    "size": 929
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/gal_bg/white.png",
+    "rel": "gsdanmu/gal_bg/white.png",
+    "md5": "b13d53199b726375895e4b64db9a9f04",
+    "size": 5859
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/gal_bg/white.png.import",
+    "rel": "gsdanmu/gal_bg/white.png.import",
+    "md5": "e236ec59617eb1ccdcb2b3c3c664960a",
+    "size": 929
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/gal_bg/小树林.png",
+    "rel": "gsdanmu/gal_bg/小树林.png",
+    "md5": "8f2c509b4fb4d8a532b0ff8d65769bdd",
+    "size": 782519
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/gal_bg/小树林.png.import",
+    "rel": "gsdanmu/gal_bg/小树林.png.import",
+    "md5": "1d0f8b7dfd4307739d5e276d42b0859a",
+    "size": 941
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/gal_bg/操场.png",
+    "rel": "gsdanmu/gal_bg/操场.png",
+    "md5": "bc8a5dc888c6ac3adb2dccb577c6dd92",
+    "size": 871867
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/gal_bg/操场.png.import",
+    "rel": "gsdanmu/gal_bg/操场.png.import",
+    "md5": "bc26758748c9334e4543931d8ff5e29e",
+    "size": 932
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/gal_bg/机房旧日.png",
+    "rel": "gsdanmu/gal_bg/机房旧日.png",
+    "md5": "3526470adaf0a9a3148a3b46528df0da",
+    "size": 862642
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/gal_bg/机房旧日.png.import",
+    "rel": "gsdanmu/gal_bg/机房旧日.png.import",
+    "md5": "9c29191c0b4a78871b03a050d1003d6f",
+    "size": 950
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/gal_bg/机房现代.png",
+    "rel": "gsdanmu/gal_bg/机房现代.png",
+    "md5": "25bc286920243e03657b35410ef64904",
+    "size": 891970
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/gal_bg/机房现代.png.import",
+    "rel": "gsdanmu/gal_bg/机房现代.png.import",
+    "md5": "b45f32550c5a41884e014cb5d25fb593",
+    "size": 949
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/gal_bg/觉醒bg.png",
+    "rel": "gsdanmu/gal_bg/觉醒bg.png",
+    "md5": "11d7f29fb9c2779cff17acf53be49f9f",
+    "size": 196676
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/gal_bg/觉醒bg.png.import",
+    "rel": "gsdanmu/gal_bg/觉醒bg.png.import",
+    "md5": "6b21c1a88af62ad04362c1ee838b3427",
+    "size": 938
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/language/lan1.csv",
+    "rel": "gsdanmu/language/lan1.csv",
+    "md5": "ecec5ead9eba045a9ffd0cb0ce109921",
+    "size": 2773
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/language/lan1.csv.import",
+    "rel": "gsdanmu/language/lan1.csv.import",
+    "md5": "e6be37389f7c9605db1ec3bf8dc1e4ba",
+    "size": 679
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/language/lan1.de.translation",
+    "rel": "gsdanmu/language/lan1.de.translation",
+    "md5": "c07912abafca9632943fd4171029f257",
+    "size": 1293
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/language/lan1.en.translation",
+    "rel": "gsdanmu/language/lan1.en.translation",
+    "md5": "fec6b70f18572cdf6d724f4ed6beeffd",
+    "size": 1202
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/language/lan1.ja.translation",
+    "rel": "gsdanmu/language/lan1.ja.translation",
+    "md5": "b91289c481826677967a0f916776de41",
+    "size": 1377
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/language/lan1.ko.translation",
+    "rel": "gsdanmu/language/lan1.ko.translation",
+    "md5": "f2ad2fbde9cef3179bfcb51ba11b867a",
+    "size": 1357
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/language/lan1.ru.translation",
+    "rel": "gsdanmu/language/lan1.ru.translation",
+    "md5": "b2bac31e88550e80060e521a7aa5fc1a",
+    "size": 1541
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/language/lan1.zh.translation",
+    "rel": "gsdanmu/language/lan1.zh.translation",
+    "md5": "d277a5e272378603cab90e832bf8c5f6",
+    "size": 1269
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/language/lan2.csv",
+    "rel": "gsdanmu/language/lan2.csv",
+    "md5": "49cd4aa07a644d29914e7228cedff25e",
+    "size": 2910
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/language/lan2.csv.import",
+    "rel": "gsdanmu/language/lan2.csv.import",
+    "md5": "9592241197f54fb60396269744cc5384",
+    "size": 680
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/language/lan2.de.translation",
+    "rel": "gsdanmu/language/lan2.de.translation",
+    "md5": "cf0640a4f14d9b5adce77a5aaa21e46e",
+    "size": 1505
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/language/lan2.en.translation",
+    "rel": "gsdanmu/language/lan2.en.translation",
+    "md5": "8f8662986f109fb07ee0f5ea22496e69",
+    "size": 1450
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/language/lan2.ja.translation",
+    "rel": "gsdanmu/language/lan2.ja.translation",
+    "md5": "ec79484d844689360adb700d05acaf96",
+    "size": 1597
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/language/lan2.ko.translation",
+    "rel": "gsdanmu/language/lan2.ko.translation",
+    "md5": "55225e2c0d4743cb05c5316c6b319848",
+    "size": 1553
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/language/lan2.ru.translation",
+    "rel": "gsdanmu/language/lan2.ru.translation",
+    "md5": "c7987cc9dfdc0c11177026ce4cc22d8e",
+    "size": 1813
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/language/lan2.zh.translation",
+    "rel": "gsdanmu/language/lan2.zh.translation",
+    "md5": "199fcf923c90c0d608e7e56947466743",
+    "size": 1477
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/language/lan3.csv",
+    "rel": "gsdanmu/language/lan3.csv",
+    "md5": "a76c92ccc51908e8c0b623690b47a7f5",
+    "size": 3376
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/language/lan3.csv.import",
+    "rel": "gsdanmu/language/lan3.csv.import",
+    "md5": "925d444d42e2f82e7a4859bf8c0652fd",
+    "size": 680
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/language/lan3.de.translation",
+    "rel": "gsdanmu/language/lan3.de.translation",
+    "md5": "28f6d9f7b056a2a6e76aa38bbd55a4ac",
+    "size": 1285
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/language/lan3.en.translation",
+    "rel": "gsdanmu/language/lan3.en.translation",
+    "md5": "cbfa223e69192704946eaba0c60932be",
+    "size": 1218
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/language/lan3.ja.translation",
+    "rel": "gsdanmu/language/lan3.ja.translation",
+    "md5": "6c501001da01d1ca0154c4dd8a087fbd",
+    "size": 1361
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/language/lan3.ko.translation",
+    "rel": "gsdanmu/language/lan3.ko.translation",
+    "md5": "0cf10546808aed976ca05287170f0f69",
+    "size": 1365
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/language/lan3.ru.translation",
+    "rel": "gsdanmu/language/lan3.ru.translation",
+    "md5": "6127eec0b535d7539d6f2a042c83384c",
+    "size": 1605
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/language/lan3.zh.translation",
+    "rel": "gsdanmu/language/lan3.zh.translation",
+    "md5": "805b1bc24db27f2d172ef014c57607a1",
+    "size": 1237
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/lh/1.png",
+    "rel": "gsdanmu/lh/1.png",
+    "md5": "d01274d4d01ee979a3e6bbb09956f973",
+    "size": 895501
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/lh/1.png.import",
+    "rel": "gsdanmu/lh/1.png.import",
+    "md5": "36939a008f20147640487f93abaf1a4e",
+    "size": 743
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/lh/2.png",
+    "rel": "gsdanmu/lh/2.png",
+    "md5": "9fa5c19365a15239d9613dde279b9620",
+    "size": 878084
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/lh/2.png.import",
+    "rel": "gsdanmu/lh/2.png.import",
+    "md5": "07c3283f1099a4282ee0dabebf0abed1",
+    "size": 743
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/lh/3.png",
+    "rel": "gsdanmu/lh/3.png",
+    "md5": "73a1f6adb8f83642ae543f9c16bc42b1",
+    "size": 799943
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/lh/3.png.import",
+    "rel": "gsdanmu/lh/3.png.import",
+    "md5": "4e169e34ba9841c3701f2cd7976a6862",
+    "size": 743
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/lh/4.png",
+    "rel": "gsdanmu/lh/4.png",
+    "md5": "c1352a4acbed009a17ab0a64ef6ba50e",
+    "size": 834735
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/lh/4.png.import",
+    "rel": "gsdanmu/lh/4.png.import",
+    "md5": "0610705002a1242585f4438486ad012e",
+    "size": 743
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/lh/5.png",
+    "rel": "gsdanmu/lh/5.png",
+    "md5": "46d76466210785ab0aca1203160ecfcc",
+    "size": 795303
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/lh/5.png.import",
+    "rel": "gsdanmu/lh/5.png.import",
+    "md5": "0af5f6c70c001f146359142b9d974bba",
+    "size": 743
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/lh/Boss_HuoHe.png",
+    "rel": "gsdanmu/lh/Boss_HuoHe.png",
+    "md5": "0dc7675a7528c88d2e962c63955efa68",
+    "size": 72741
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/lh/Boss_HuoHe.png.import",
+    "rel": "gsdanmu/lh/Boss_HuoHe.png.import",
+    "md5": "1e144012c618287a68a6eb162f302a79",
+    "size": 939
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/lh/appIcon_gzc.png",
+    "rel": "gsdanmu/lh/appIcon_gzc.png",
+    "md5": "cfecba49109e56290028327b6015f68e",
+    "size": 81555
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/lh/appIcon_gzc.png.import",
+    "rel": "gsdanmu/lh/appIcon_gzc.png.import",
+    "md5": "f2f6d3d710a039282837dd590ab3c8c1",
+    "size": 773
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/lh/doorLh.png",
+    "rel": "gsdanmu/lh/doorLh.png",
+    "md5": "43ccab162c18f52943434abc45c61986",
+    "size": 895161
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/lh/doorLh.png.import",
+    "rel": "gsdanmu/lh/doorLh.png.import",
+    "md5": "85fe586e75c753eed19b89c462d5fd20",
+    "size": 757
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/lh/lh_gzc.png",
+    "rel": "gsdanmu/lh/lh_gzc.png",
+    "md5": "d1724492554f6184de0f7ee4b90dda18",
+    "size": 800136
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/lh/lh_gzc.png.import",
+    "rel": "gsdanmu/lh/lh_gzc.png.import",
+    "md5": "b5cf8a045ff9f0b0e1040a6ca4a8d5a2",
+    "size": 758
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/lh/lh_gzcQ.png",
+    "rel": "gsdanmu/lh/lh_gzcQ.png",
+    "md5": "8eef4281281c66430fbebd36bfe45217",
+    "size": 216210
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/lh/lh_gzcQ.png.import",
+    "rel": "gsdanmu/lh/lh_gzcQ.png.import",
+    "md5": "7dcfa6caf5a1ed5264e0dd9fd7a75539",
+    "size": 761
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/lh/lh_juce.png",
+    "rel": "gsdanmu/lh/lh_juce.png",
+    "md5": "e0bb3e107a3185abfd25aaa58fc86027",
+    "size": 503182
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/lh/lh_juce.png.import",
+    "rel": "gsdanmu/lh/lh_juce.png.import",
+    "md5": "3775a56628eeb877073d4f0182959d01",
+    "size": 931
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/lh/lh_jucieQ.png",
+    "rel": "gsdanmu/lh/lh_jucieQ.png",
+    "md5": "a40052f378f54187177d0addce0acbe9",
+    "size": 1003492
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/lh/lh_jucieQ.png.import",
+    "rel": "gsdanmu/lh/lh_jucieQ.png.import",
+    "md5": "cb17cd473575bc9ad5605f6214640be6",
+    "size": 936
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/lh/lh_lazZhu.png",
+    "rel": "gsdanmu/lh/lh_lazZhu.png",
+    "md5": "ea47d75c406e726c5aab29e8eabd8dc3",
+    "size": 832482
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/lh/lh_lazZhu.png.import",
+    "rel": "gsdanmu/lh/lh_lazZhu.png.import",
+    "md5": "6b3852eb05a2838e4c92fb02370d0efa",
+    "size": 767
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/lh/lh_lazhuQ.png",
+    "rel": "gsdanmu/lh/lh_lazhuQ.png",
+    "md5": "4bc00081a48a1c4f1dce7b9375895ccf",
+    "size": 241659
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/lh/lh_lazhuQ.png.import",
+    "rel": "gsdanmu/lh/lh_lazhuQ.png.import",
+    "md5": "4832500966827c8fca7170ca9851f961",
+    "size": 767
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/lh/lh_tiDaoQ.png",
+    "rel": "gsdanmu/lh/lh_tiDaoQ.png",
+    "md5": "60911fb65278c76d16b6ef9e4caf3031",
+    "size": 250937
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/lh/lh_tiDaoQ.png.import",
+    "rel": "gsdanmu/lh/lh_tiDaoQ.png.import",
+    "md5": "a0e56211b64c3b5c2c8cc00ae3129095",
+    "size": 937
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/lh/lh_wjj.png",
+    "rel": "gsdanmu/lh/lh_wjj.png",
+    "md5": "9cc76bbe3f6ce35dd1c04ba7d0b0b5de",
+    "size": 758995
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/lh/lh_wjj.png.import",
+    "rel": "gsdanmu/lh/lh_wjj.png.import",
+    "md5": "29e5beb53bfe16b37c2fa7aad198c871",
+    "size": 758
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/lh/lh_wjjQ.png",
+    "rel": "gsdanmu/lh/lh_wjjQ.png",
+    "md5": "d12c9496fe732c02d1ef96dc1412248c",
+    "size": 307316
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/lh/lh_wjjQ.png.import",
+    "rel": "gsdanmu/lh/lh_wjjQ.png.import",
+    "md5": "c44178678c03d46f0cc4ea4b80b22bb2",
+    "size": 760
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/lh/startLoadingPng.png",
+    "rel": "gsdanmu/lh/startLoadingPng.png",
+    "md5": "f899155cd7dfb06a887641f5356df690",
+    "size": 63435
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/lh/startLoadingPng.png.import",
+    "rel": "gsdanmu/lh/startLoadingPng.png.import",
+    "md5": "94a1b5c566fa3a5cc6b87dee11656dc5",
+    "size": 785
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/lh/uPan.png",
+    "rel": "gsdanmu/lh/uPan.png",
+    "md5": "bd7ec5d0ab248a0d753ada17752ea152",
+    "size": 42219
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/lh/uPan.png.import",
+    "rel": "gsdanmu/lh/uPan.png.import",
+    "md5": "eef8ef347a4b54d16c840a0f144f0f50",
+    "size": 921
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/lh/屏幕截图 2025-08-07 210631.png",
+    "rel": "gsdanmu/lh/屏幕截图 2025-08-07 210631.png",
+    "md5": "0565683fcf9e37332675678e43c9b25f",
+    "size": 874483
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/lh/屏幕截图 2025-08-07 210631.png.import",
+    "rel": "gsdanmu/lh/屏幕截图 2025-08-07 210631.png.import",
+    "md5": "bbc8fa796d4876f7a6fd5d80cae4beea",
+    "size": 830
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/lh/屏幕截图 2025-08-07 211147.png",
+    "rel": "gsdanmu/lh/屏幕截图 2025-08-07 211147.png",
+    "md5": "c47e5b9143becff3c5af3cc1340941d9",
+    "size": 863553
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/lh/屏幕截图 2025-08-07 211147.png.import",
+    "rel": "gsdanmu/lh/屏幕截图 2025-08-07 211147.png.import",
+    "md5": "40474ec04048a6106041eb5e86415850",
+    "size": 830
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/lh/屏幕截图 2025-08-07 222347.png.import",
+    "rel": "gsdanmu/lh/屏幕截图 2025-08-07 222347.png.import",
+    "md5": "e5f3c297c810700442751ef98895ca41",
+    "size": 829
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/lh/屏幕截图 2025-08-07 222859.png.import",
+    "rel": "gsdanmu/lh/屏幕截图 2025-08-07 222859.png.import",
+    "md5": "6fb2a8e3508fd473be2f132b82b4ebfb",
+    "size": 830
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/lh/屏幕截图 2025-08-07 223005.png",
+    "rel": "gsdanmu/lh/屏幕截图 2025-08-07 223005.png",
+    "md5": "b6723143885b83e9c24447111719e1a5",
+    "size": 721294
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/lh/屏幕截图 2025-08-07 223005.png.import",
+    "rel": "gsdanmu/lh/屏幕截图 2025-08-07 223005.png.import",
+    "md5": "f400679d80738bd27767284c47af9453",
+    "size": 830
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/lh/屏幕截图 2025-08-07 223041.png.import",
+    "rel": "gsdanmu/lh/屏幕截图 2025-08-07 223041.png.import",
+    "md5": "189338919aeb1b7b7318dcd818c421dc",
+    "size": 830
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/lh/屏幕截图 2025-08-07 223133.png.import",
+    "rel": "gsdanmu/lh/屏幕截图 2025-08-07 223133.png.import",
+    "md5": "cb7f173820d898994d09251b248f898c",
+    "size": 830
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/lh/屏幕截图 2025-08-08 122744.png",
+    "rel": "gsdanmu/lh/屏幕截图 2025-08-08 122744.png",
+    "md5": "3c0177beb09f7e8de2a6117288b5946e",
+    "size": 759426
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/lh/屏幕截图 2025-08-08 122744.png.import",
+    "rel": "gsdanmu/lh/屏幕截图 2025-08-08 122744.png.import",
+    "md5": "716078be3bed1152d7368332ab2cfd85",
+    "size": 830
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/lh/屏幕截图 2025-08-08 124108.png.import",
+    "rel": "gsdanmu/lh/屏幕截图 2025-08-08 124108.png.import",
+    "md5": "9c64163057b26d71df244b4a4338ed2e",
+    "size": 829
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/npc/role_shop.png",
+    "rel": "gsdanmu/npc/role_shop.png",
+    "md5": "a35b42e71cb33aeac5c4d8c3f77d0cb6",
+    "size": 326
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/npc/role_shop.png.import",
+    "rel": "gsdanmu/npc/role_shop.png.import",
+    "md5": "bb7ef069e24c56b9327acd032257604c",
+    "size": 768
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/objG/blueUpan.png",
+    "rel": "gsdanmu/objG/blueUpan.png",
+    "md5": "381977f3fd13bce028c71677f9f18260",
+    "size": 353
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/objG/blueUpan.png.import",
+    "rel": "gsdanmu/objG/blueUpan.png.import",
+    "md5": "ec7c81f6cca4d6d4038bc603eda685f4",
+    "size": 934
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/objG/finallUpan.png",
+    "rel": "gsdanmu/objG/finallUpan.png",
+    "md5": "caac35990c65bef3d7813bcc23cc9b6a",
+    "size": 337
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/objG/finallUpan.png.import",
+    "rel": "gsdanmu/objG/finallUpan.png.import",
+    "md5": "2899907b0f080b946a9dba8ced43754c",
+    "size": 941
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/objG/o_blueFace.png",
+    "rel": "gsdanmu/objG/o_blueFace.png",
+    "md5": "0e8eabe7c5a55b8ad1c1065e1693bd12",
+    "size": 78394
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/objG/o_blueFace.png.import",
+    "rel": "gsdanmu/objG/o_blueFace.png.import",
+    "md5": "7cfc631e42124125d9b0fce48e12aaee",
+    "size": 772
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/objG/o_ccDrink.png",
+    "rel": "gsdanmu/objG/o_ccDrink.png",
+    "md5": "7207a60c0a6d9edb4bfc5c0f342f4288",
+    "size": 73248
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/objG/o_ccDrink.png.import",
+    "rel": "gsdanmu/objG/o_ccDrink.png.import",
+    "md5": "fcd4777abbdb1474a3da5351f443b674",
+    "size": 769
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/objG/o_fdyGreen.png",
+    "rel": "gsdanmu/objG/o_fdyGreen.png",
+    "md5": "095b16a60f2737a333ed62ce563226fb",
+    "size": 72435
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/objG/o_fdyGreen.png.import",
+    "rel": "gsdanmu/objG/o_fdyGreen.png.import",
+    "md5": "66ac1012a2a736c343ba4a900bd091b9",
+    "size": 772
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/objG/o_foodReed.png",
+    "rel": "gsdanmu/objG/o_foodReed.png",
+    "md5": "1601756619e94d0902952920ec96195e",
+    "size": 74467
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/objG/o_foodReed.png.import",
+    "rel": "gsdanmu/objG/o_foodReed.png.import",
+    "md5": "eae4c2336f1f77ed2537184fdc75f1bf",
+    "size": 771
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/objG/o_frybeef.png",
+    "rel": "gsdanmu/objG/o_frybeef.png",
+    "md5": "ba0537297b76d90d60cd169dd6bacaf5",
+    "size": 73712
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/objG/o_frybeef.png.import",
+    "rel": "gsdanmu/objG/o_frybeef.png.import",
+    "md5": "7022cb043535e2b2d78ab28995ad0086",
+    "size": 769
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/objG/o_goldFace.png",
+    "rel": "gsdanmu/objG/o_goldFace.png",
+    "md5": "24ed49a112ab814ebf54f318c4f090a9",
+    "size": 76907
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/objG/o_goldFace.png.import",
+    "rel": "gsdanmu/objG/o_goldFace.png.import",
+    "md5": "5b46b531b5afc3361c25075391479628",
+    "size": 772
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/objG/o_goldNuHow.png",
+    "rel": "gsdanmu/objG/o_goldNuHow.png",
+    "md5": "c514ed6a2714bfbe5fc85b34bb95a4a1",
+    "size": 73242
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/objG/o_goldNuHow.png.import",
+    "rel": "gsdanmu/objG/o_goldNuHow.png.import",
+    "md5": "92dc2f1baca96f81d79898ce033af0c0",
+    "size": 775
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/objG/o_greenFace.png",
+    "rel": "gsdanmu/objG/o_greenFace.png",
+    "md5": "53081d73dce6f8be267bd35cb88a5864",
+    "size": 78867
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/objG/o_greenFace.png.import",
+    "rel": "gsdanmu/objG/o_greenFace.png.import",
+    "md5": "2ea7e28ef02c1a37a8dbd8ee05e63c41",
+    "size": 775
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/objG/o_headGreen.png",
+    "rel": "gsdanmu/objG/o_headGreen.png",
+    "md5": "83ca0ec6906cc9dab6a0c372ab5505c8",
+    "size": 69792
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/objG/o_headGreen.png.import",
+    "rel": "gsdanmu/objG/o_headGreen.png.import",
+    "md5": "ff840e91bcb7e5d58987fdea9dbcd39a",
+    "size": 774
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/objG/o_hpRecover.png",
+    "rel": "gsdanmu/objG/o_hpRecover.png",
+    "md5": "f0deb021895ef8d8b1df418a38448ac7",
+    "size": 71093
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/objG/o_hpRecover.png.import",
+    "rel": "gsdanmu/objG/o_hpRecover.png.import",
+    "md5": "9d1aad7103f7fd360927fb7f7c3d930d",
+    "size": 775
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/objG/o_lie.png",
+    "rel": "gsdanmu/objG/o_lie.png",
+    "md5": "45718b665028a6f6d82703d1b5ebb010",
+    "size": 73665
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/objG/o_lie.png.import",
+    "rel": "gsdanmu/objG/o_lie.png.import",
+    "md5": "64d19fa26db2a11b338dbc495d2320ec",
+    "size": 757
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/objG/o_meetCan.jpg.import",
+    "rel": "gsdanmu/objG/o_meetCan.jpg.import",
+    "md5": "4c7b7e7bdea5fce8e5561cb1c4181af2",
+    "size": 769
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/objG/o_purpleFace.png",
+    "rel": "gsdanmu/objG/o_purpleFace.png",
+    "md5": "0676628c371909c3e24aeea2ccda519b",
+    "size": 80019
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/objG/o_purpleFace.png.import",
+    "rel": "gsdanmu/objG/o_purpleFace.png.import",
+    "md5": "59c8b2f03592c5cd7af2b16a3006d95e",
+    "size": 778
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/objG/o_redFace.png",
+    "rel": "gsdanmu/objG/o_redFace.png",
+    "md5": "a4ed9f71b564894a345f01b87292c8b7",
+    "size": 76725
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/objG/o_redFace.png.import",
+    "rel": "gsdanmu/objG/o_redFace.png.import",
+    "md5": "a5b610a34c74c92840a68a0695ca1b55",
+    "size": 769
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/objG/o_sGold.png",
+    "rel": "gsdanmu/objG/o_sGold.png",
+    "md5": "91af8c01e1461fa3ef83599ac3b4cfeb",
+    "size": 67907
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/objG/o_sGold.png.import",
+    "rel": "gsdanmu/objG/o_sGold.png.import",
+    "md5": "e5705f373467a27150abf03e4d2fb72b",
+    "size": 763
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/objG/o_superDrink.png",
+    "rel": "gsdanmu/objG/o_superDrink.png",
+    "md5": "eeabb4bdfc018b1971b0abf86edc88c7",
+    "size": 76479
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/objG/o_superDrink.png.import",
+    "rel": "gsdanmu/objG/o_superDrink.png.import",
+    "md5": "a63cb3979e5ec7d1b112e3ed76e72ab8",
+    "size": 778
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/objG/o_waterBool.png",
+    "rel": "gsdanmu/objG/o_waterBool.png",
+    "md5": "a00291a8e0a29828f7d16c52a23f87ad",
+    "size": 73422
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/objG/o_waterBool.png.import",
+    "rel": "gsdanmu/objG/o_waterBool.png.import",
+    "md5": "5b5f35eda013e23b4e555e82263acecb",
+    "size": 775
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/objG/o_wbj.png",
+    "rel": "gsdanmu/objG/o_wbj.png",
+    "md5": "97de05cf0c8c9e46d96536380ec2f47d",
+    "size": 72171
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/objG/o_wbj.png.import",
+    "rel": "gsdanmu/objG/o_wbj.png.import",
+    "md5": "fc38b5e16cfe8a652d62a8451d00efce",
+    "size": 757
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/objG/o_wbp.png",
+    "rel": "gsdanmu/objG/o_wbp.png",
+    "md5": "1ffd1fd157134dc9e1aa9bc2174e10a3",
+    "size": 72878
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/objG/o_wbp.png.import",
+    "rel": "gsdanmu/objG/o_wbp.png.import",
+    "md5": "031692f493d1407dca59776054fbbfbc",
+    "size": 756
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/objG/o_wepBox.png",
+    "rel": "gsdanmu/objG/o_wepBox.png",
+    "md5": "305aaca09e7a738b986c60613a9efcb4",
+    "size": 2434
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/objG/o_wepBox.png.import",
+    "rel": "gsdanmu/objG/o_wepBox.png.import",
+    "md5": "0f3f4d137254a3718a67852f68a4e9c7",
+    "size": 766
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/objG/o_xlLbs.png",
+    "rel": "gsdanmu/objG/o_xlLbs.png",
+    "md5": "134f57dd3be9eb0f87f53959c6e802b9",
+    "size": 74278
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/objG/o_xlLbs.png.import",
+    "rel": "gsdanmu/objG/o_xlLbs.png.import",
+    "md5": "c387b2ac5b1d16768ce5af49ef779310",
+    "size": 763
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/objG/o_zsjLq.png",
+    "rel": "gsdanmu/objG/o_zsjLq.png",
+    "md5": "1041931fa69b665aa6cb1351b52a47fa",
+    "size": 72386
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/objG/o_zsjLq.png.import",
+    "rel": "gsdanmu/objG/o_zsjLq.png.import",
+    "md5": "b68aa9bbc39584f7f36a680759f329ed",
+    "size": 763
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/objG/pinkUpan.png",
+    "rel": "gsdanmu/objG/pinkUpan.png",
+    "md5": "c9886fd51ffc573c8c1848b33b4ed4fd",
+    "size": 333
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/objG/pinkUpan.png.import",
+    "rel": "gsdanmu/objG/pinkUpan.png.import",
+    "md5": "f2386b4996abe8d5ca31e92f8b9cf239",
+    "size": 936
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/objG/yellowUpan.png",
+    "rel": "gsdanmu/objG/yellowUpan.png",
+    "md5": "a60bede30fb7732d7a5c337cb85f0d04",
+    "size": 347
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/objG/yellowUpan.png.import",
+    "rel": "gsdanmu/objG/yellowUpan.png.import",
+    "md5": "20fd10649ba45f0a4155dc79ec4a5e29",
+    "size": 942
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_bullet/b_hz.png",
+    "rel": "gsdanmu/player_bullet/b_hz.png",
+    "md5": "3da08bcb88912b04d8bdd6c7112f0058",
+    "size": 75133
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_bullet/b_hz.png.import",
+    "rel": "gsdanmu/player_bullet/b_hz.png.import",
+    "md5": "2ecb189d8bf1b3b37110c07f1d02f9d4",
+    "size": 932
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_bullet/b_juceE.png",
+    "rel": "gsdanmu/player_bullet/b_juceE.png",
+    "md5": "1a28bb3442872ce6da2274e0d0f3a696",
+    "size": 214
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_bullet/b_juceE.png.import",
+    "rel": "gsdanmu/player_bullet/b_juceE.png.import",
+    "md5": "109e99c5fe6387df0a30f1ae0d8a5424",
+    "size": 941
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_bullet/b_juceEPo.png",
+    "rel": "gsdanmu/player_bullet/b_juceEPo.png",
+    "md5": "d0b2256d3e07b6c3f17e95aa25bf7922",
+    "size": 126
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_bullet/b_juceEPo.png.import",
+    "rel": "gsdanmu/player_bullet/b_juceEPo.png.import",
+    "md5": "634b5f535022ca3723a1c5bc31c809d2",
+    "size": 948
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_bullet/b_juceQ.png",
+    "rel": "gsdanmu/player_bullet/b_juceQ.png",
+    "md5": "4f6a53b9d2d498b3ce68a7461bfd0434",
+    "size": 281
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_bullet/b_juceQ.png.import",
+    "rel": "gsdanmu/player_bullet/b_juceQ.png.import",
+    "md5": "da7e3572939016b688558f52db0b9018",
+    "size": 942
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_bullet/b_kan.png",
+    "rel": "gsdanmu/player_bullet/b_kan.png",
+    "md5": "90d5b221aed7fa98721da5138f198aa9",
+    "size": 75502
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_bullet/b_kan.png.import",
+    "rel": "gsdanmu/player_bullet/b_kan.png.import",
+    "md5": "7acf29ab59635964ae44f586921146a3",
+    "size": 936
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_bullet/bul_folder.png",
+    "rel": "gsdanmu/player_bullet/bul_folder.png",
+    "md5": "e7795e88f3d13c6f8aa0c1ff61197116",
+    "size": 213
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_bullet/bul_folder.png.import",
+    "rel": "gsdanmu/player_bullet/bul_folder.png.import",
+    "md5": "ace3404ebcb01501a46866ab71dd9109",
+    "size": 780
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_bullet/bul_gzc.png",
+    "rel": "gsdanmu/player_bullet/bul_gzc.png",
+    "md5": "fb7703d029b3cf799492fd31a591a643",
+    "size": 266
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_bullet/bul_gzc.png.import",
+    "rel": "gsdanmu/player_bullet/bul_gzc.png.import",
+    "md5": "ef276d412fe5987ec78d1704e0f2b6c8",
+    "size": 770
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_bullet/bul_gzcE.png",
+    "rel": "gsdanmu/player_bullet/bul_gzcE.png",
+    "md5": "527e8aacd50680e80bb2c8261903bf37",
+    "size": 358
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_bullet/bul_gzcE.png.import",
+    "rel": "gsdanmu/player_bullet/bul_gzcE.png.import",
+    "md5": "c31ee77f533a00b09e7a8736ade5d5b4",
+    "size": 775
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_bullet/bul_gzcGeDang.png",
+    "rel": "gsdanmu/player_bullet/bul_gzcGeDang.png",
+    "md5": "6f53291428c7ef9bf584a9a5e21d44db",
+    "size": 486
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_bullet/bul_gzcGeDang.png.import",
+    "rel": "gsdanmu/player_bullet/bul_gzcGeDang.png.import",
+    "md5": "a9c349b4bcab2166a523b52699022e18",
+    "size": 790
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_bullet/bul_gzcQ.png",
+    "rel": "gsdanmu/player_bullet/bul_gzcQ.png",
+    "md5": "69a68085544d1740db6f938ed90fd975",
+    "size": 291
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_bullet/bul_gzcQ.png.import",
+    "rel": "gsdanmu/player_bullet/bul_gzcQ.png.import",
+    "md5": "2dc44037cc1d7562ffc8318f8d3165a9",
+    "size": 775
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_bullet/bul_jigRed.png",
+    "rel": "gsdanmu/player_bullet/bul_jigRed.png",
+    "md5": "219f62b401c42490990cb3b7ca3102d1",
+    "size": 66467
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_bullet/bul_jigRed.png.import",
+    "rel": "gsdanmu/player_bullet/bul_jigRed.png.import",
+    "md5": "450adfc2426ba633733dadbb23b5d818",
+    "size": 781
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_bullet/bul_lanhuoEb.png",
+    "rel": "gsdanmu/player_bullet/bul_lanhuoEb.png",
+    "md5": "54cfc5ad489ce3e1978e1c452c48ca0c",
+    "size": 265
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_bullet/bul_lanhuoEb.png.import",
+    "rel": "gsdanmu/player_bullet/bul_lanhuoEb.png.import",
+    "md5": "4b555eab868a0efaae1672b0b2d25602",
+    "size": 787
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_bullet/bul_redZd.png",
+    "rel": "gsdanmu/player_bullet/bul_redZd.png",
+    "md5": "fd1f7ff1f0827390b769760b5ea87fe3",
+    "size": 66493
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_bullet/bul_redZd.png.import",
+    "rel": "gsdanmu/player_bullet/bul_redZd.png.import",
+    "md5": "f267b313485d2c2b626a747612449418",
+    "size": 778
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_bullet/bul_sdxl.png",
+    "rel": "gsdanmu/player_bullet/bul_sdxl.png",
+    "md5": "0bcf1d0de1e5b26fe6df41fe3f5bb287",
+    "size": 182
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_bullet/bul_sdxl.png.import",
+    "rel": "gsdanmu/player_bullet/bul_sdxl.png.import",
+    "md5": "738b174bc0870d685ca2f0b07fdc9081",
+    "size": 775
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_bullet/bul_sheDing_gun.png",
+    "rel": "gsdanmu/player_bullet/bul_sheDing_gun.png",
+    "md5": "9950bb10abc5a303ae069ffee2176403",
+    "size": 160
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_bullet/bul_sheDing_gun.png.import",
+    "rel": "gsdanmu/player_bullet/bul_sheDing_gun.png.import",
+    "md5": "639f3c4bd4ed1b8367733549297448d1",
+    "size": 795
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_bullet/bul_slmGS.png",
+    "rel": "gsdanmu/player_bullet/bul_slmGS.png",
+    "md5": "d41b00dfc247c2b1ea0e667ab6d61ed3",
+    "size": 70329
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_bullet/bul_slmGS.png.import",
+    "rel": "gsdanmu/player_bullet/bul_slmGS.png.import",
+    "md5": "28f5e9cd91c8148bf2b00bfdf876210a",
+    "size": 778
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_bullet/bul_smoke.png",
+    "rel": "gsdanmu/player_bullet/bul_smoke.png",
+    "md5": "e6eda8233ade0769868e7f66d3300970",
+    "size": 201
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_bullet/bul_smoke.png.import",
+    "rel": "gsdanmu/player_bullet/bul_smoke.png.import",
+    "md5": "d4695c0680e9d819ca933a5ea0c3cddd",
+    "size": 777
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_bullet/bul_sqGl.png",
+    "rel": "gsdanmu/player_bullet/bul_sqGl.png",
+    "md5": "0ca7215388ab2dd2de1828bf98f3d4ce",
+    "size": 67544
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_bullet/bul_sqGl.png.import",
+    "rel": "gsdanmu/player_bullet/bul_sqGl.png.import",
+    "md5": "5c0dffa275ec76649a5bb30b1fd03989",
+    "size": 775
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_bullet/bul_sqzd.png",
+    "rel": "gsdanmu/player_bullet/bul_sqzd.png",
+    "md5": "7cb0b767eb85ba4cfe8083dfb500c81f",
+    "size": 73245
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_bullet/bul_sqzd.png.import",
+    "rel": "gsdanmu/player_bullet/bul_sqzd.png.import",
+    "md5": "2e18eb3f42d784d1b2ef045b83ea4b4a",
+    "size": 775
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_bullet/bul_treeCo.png",
+    "rel": "gsdanmu/player_bullet/bul_treeCo.png",
+    "md5": "9b9b73ee11fd0824648068dd78eb4963",
+    "size": 73150
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_bullet/bul_treeCo.png.import",
+    "rel": "gsdanmu/player_bullet/bul_treeCo.png.import",
+    "md5": "efaee15c21ee4709a69b118bda2789bb",
+    "size": 781
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_bullet/bul_treeDan.png",
+    "rel": "gsdanmu/player_bullet/bul_treeDan.png",
+    "md5": "1b8a2f031712b9d3e09d349f24d9ebdb",
+    "size": 69544
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_bullet/bul_treeDan.png.import",
+    "rel": "gsdanmu/player_bullet/bul_treeDan.png.import",
+    "md5": "218731ea1dde1c7f915587cf60361ad0",
+    "size": 784
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_bullet/bul_usp.png",
+    "rel": "gsdanmu/player_bullet/bul_usp.png",
+    "md5": "f912431adfd3f861801913222ff07a2a",
+    "size": 138
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_bullet/bul_usp.png.import",
+    "rel": "gsdanmu/player_bullet/bul_usp.png.import",
+    "md5": "6a532669b7a30feb524f40d2a07075dc",
+    "size": 772
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_bullet/bul_uzi__gun.png",
+    "rel": "gsdanmu/player_bullet/bul_uzi__gun.png",
+    "md5": "66e1613104143f3e570d8401cff711bb",
+    "size": 169
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_bullet/bul_uzi__gun.png.import",
+    "rel": "gsdanmu/player_bullet/bul_uzi__gun.png.import",
+    "md5": "87db2d4fa6a693e81d94a401a6f8d516",
+    "size": 787
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_bullet/bul_xaiodao.png",
+    "rel": "gsdanmu/player_bullet/bul_xaiodao.png",
+    "md5": "ce0f799861abe5b0f5c13eaa4c859b37",
+    "size": 237
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_bullet/bul_xaiodao.png.import",
+    "rel": "gsdanmu/player_bullet/bul_xaiodao.png.import",
+    "md5": "6e318061ee1acfe80962360771727710",
+    "size": 783
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_bullet/bul_xrzc.png",
+    "rel": "gsdanmu/player_bullet/bul_xrzc.png",
+    "md5": "d837d6587af3436cb2322e0b61d75481",
+    "size": 68666
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_bullet/bul_xrzc.png.import",
+    "rel": "gsdanmu/player_bullet/bul_xrzc.png.import",
+    "md5": "f66717fc4f2e4362fd6855ce3df17d51",
+    "size": 774
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_bullet/fireRed.png",
+    "rel": "gsdanmu/player_bullet/fireRed.png",
+    "md5": "4b277038ae51e4a7cf2fddf16c9b6dd6",
+    "size": 372
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_bullet/fireRed.png.import",
+    "rel": "gsdanmu/player_bullet/fireRed.png.import",
+    "md5": "c2e58e558e6d9a171a40130889fc6e54",
+    "size": 772
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_role/juiceFire.png",
+    "rel": "gsdanmu/player_role/juiceFire.png",
+    "md5": "4c0afa3bbb1c34420e450073a57b78c2",
+    "size": 466
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_role/juiceFire.png.import",
+    "rel": "gsdanmu/player_role/juiceFire.png.import",
+    "md5": "f8a3d1866a76f878f16019939bb9a9df",
+    "size": 946
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_role/lh_枪火.png",
+    "rel": "gsdanmu/player_role/lh_枪火.png",
+    "md5": "ccb1f5a93dd442b0ca203f6a39dace2f",
+    "size": 75557
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_role/lh_枪火.png.import",
+    "rel": "gsdanmu/player_role/lh_枪火.png.import",
+    "md5": "d649e0bbb814e12497f0a27f447ad90a",
+    "size": 946
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_role/ny枪火剧场.jpg",
+    "rel": "gsdanmu/player_role/ny枪火剧场.jpg",
+    "md5": "26f073da42773d3044d877d0ac225822",
+    "size": 90298
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_role/ny枪火剧场.jpg.import",
+    "rel": "gsdanmu/player_role/ny枪火剧场.jpg.import",
+    "md5": "81a27796a57d58df57f3a813694fe620",
+    "size": 961
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_role/ny枪火剧场.rjpg.png",
+    "rel": "gsdanmu/player_role/ny枪火剧场.rjpg.png",
+    "md5": "7509933506e43897348f37531959cac7",
+    "size": 1642
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_role/ny枪火剧场.rjpg.png.import",
+    "rel": "gsdanmu/player_role/ny枪火剧场.rjpg.png.import",
+    "md5": "99deaaa4bb02b8071c15f8572900eee8",
+    "size": 975
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_role/playe_folder.png",
+    "rel": "gsdanmu/player_role/playe_folder.png",
+    "md5": "6a0ae42cf8290d6d58c6a84113400ba0",
+    "size": 291
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_role/playe_folder.png.import",
+    "rel": "gsdanmu/player_role/playe_folder.png.import",
+    "md5": "cf66ff16f016ce1d69a6d9b3fb05f971",
+    "size": 785
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_role/playe_laZhu.png",
+    "rel": "gsdanmu/player_role/playe_laZhu.png",
+    "md5": "dcddae669fdf5056c3615da69a56decc",
+    "size": 322
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_role/playe_laZhu.png.import",
+    "rel": "gsdanmu/player_role/playe_laZhu.png.import",
+    "md5": "2fd00621ef68b3373774e8a8ab8609b4",
+    "size": 781
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_role/playe_naiYou.png",
+    "rel": "gsdanmu/player_role/playe_naiYou.png",
+    "md5": "808a5c961e02525a10db648393aa616e",
+    "size": 410
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_role/playe_naiYou.png.import",
+    "rel": "gsdanmu/player_role/playe_naiYou.png.import",
+    "md5": "27e0351ffe2a6710f7bd881dbd4d353f",
+    "size": 785
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_role/playe_naiYouPro.png",
+    "rel": "gsdanmu/player_role/playe_naiYouPro.png",
+    "md5": "7f78f57930ae2662123776dc009d9a65",
+    "size": 377
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_role/playe_naiYouPro.png.import",
+    "rel": "gsdanmu/player_role/playe_naiYouPro.png.import",
+    "md5": "39a50e198734bb1c198c9151852e8d9f",
+    "size": 794
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_role/role_folderMac.png",
+    "rel": "gsdanmu/player_role/role_folderMac.png",
+    "md5": "9a677fae7bdcb57cf138645c8ccd4038",
+    "size": 478
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_role/role_folderMac.png.import",
+    "rel": "gsdanmu/player_role/role_folderMac.png.import",
+    "md5": "47019218d77079e369923e12bb2faaed",
+    "size": 791
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_role/role_gzcBllm.png",
+    "rel": "gsdanmu/player_role/role_gzcBllm.png",
+    "md5": "bbf392b68e71f4f9d7fb1361a485e969",
+    "size": 542
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_role/role_gzcBllm.png.import",
+    "rel": "gsdanmu/player_role/role_gzcBllm.png.import",
+    "md5": "150cc9ca18fda8151759c0546c630403",
+    "size": 785
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_role/role_gzcYb.png",
+    "rel": "gsdanmu/player_role/role_gzcYb.png",
+    "md5": "6e62235b661ca1fb6d902db3c1c9200a",
+    "size": 442
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_role/role_gzcYb.png.import",
+    "rel": "gsdanmu/player_role/role_gzcYb.png.import",
+    "md5": "f5e02c4da1b743fcd18ddba5c1ebc1e2",
+    "size": 779
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_role/role_juce.png",
+    "rel": "gsdanmu/player_role/role_juce.png",
+    "md5": "1b2829456faeff50d96775e1c9e99199",
+    "size": 378
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_role/role_juce.png.import",
+    "rel": "gsdanmu/player_role/role_juce.png.import",
+    "md5": "cf36de8d757877f65dc30c5c8561568f",
+    "size": 945
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_role/role_nyMoon.png",
+    "rel": "gsdanmu/player_role/role_nyMoon.png",
+    "md5": "8af2bf6f7bd30a8a41f02a74bb6de04d",
+    "size": 982
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_role/role_nyMoon.png.import",
+    "rel": "gsdanmu/player_role/role_nyMoon.png.import",
+    "md5": "1bc0ec6eb2da571257a6bcb74cb86f50",
+    "size": 952
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_awp.png",
+    "rel": "gsdanmu/player_wep/wep_awp.png",
+    "md5": "017f08bc743c81bd639cf2c8c83ae5dd",
+    "size": 67438
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_awp.png.import",
+    "rel": "gsdanmu/player_wep/wep_awp.png.import",
+    "md5": "9acba013225795123fa6bde9c42f6b3c",
+    "size": 769
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_ax50.png",
+    "rel": "gsdanmu/player_wep/wep_ax50.png",
+    "md5": "fdfd5e68db271414ed6c1ff7a2b0807a",
+    "size": 56158
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_ax50.png.import",
+    "rel": "gsdanmu/player_wep/wep_ax50.png.import",
+    "md5": "99b34b077c0d57be776974b6aca8ef72",
+    "size": 772
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_blueF.png",
+    "rel": "gsdanmu/player_wep/wep_blueF.png",
+    "md5": "39f6680b8947d5267496a40122437e50",
+    "size": 79021
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_blueF.png.import",
+    "rel": "gsdanmu/player_wep/wep_blueF.png.import",
+    "md5": "3cfd95a68d0e92bca63d42d79f0ac855",
+    "size": 775
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_cfqKh.png",
+    "rel": "gsdanmu/player_wep/wep_cfqKh.png",
+    "md5": "8191d1423011a8b6ebbf24fa1101ec2d",
+    "size": 70445
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_cfqKh.png.import",
+    "rel": "gsdanmu/player_wep/wep_cfqKh.png.import",
+    "md5": "a1c9c404bbe39cb7b3dca9637c38d75c",
+    "size": 775
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_cfqKhre.png",
+    "rel": "gsdanmu/player_wep/wep_cfqKhre.png",
+    "md5": "39402ee26fab16b6c30f526016ee2ab6",
+    "size": 70456
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_cfqKhre.png.import",
+    "rel": "gsdanmu/player_wep/wep_cfqKhre.png.import",
+    "md5": "3cd4567ff3d0e20195a2b5e10846fae4",
+    "size": 781
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_daoLq.png",
+    "rel": "gsdanmu/player_wep/wep_daoLq.png",
+    "md5": "ce50be44b734518acbd7da91eb85357a",
+    "size": 73420
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_daoLq.png.import",
+    "rel": "gsdanmu/player_wep/wep_daoLq.png.import",
+    "md5": "1c208a1b9cd2f62d42b3d5b401056a0b",
+    "size": 775
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_dhj.png",
+    "rel": "gsdanmu/player_wep/wep_dhj.png",
+    "md5": "bae2e53a3f5db694f5fe92d560e295ee",
+    "size": 326
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_dhj.png.import",
+    "rel": "gsdanmu/player_wep/wep_dhj.png.import",
+    "md5": "5366cef25e92d89732d19a97f7d6d568",
+    "size": 768
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_djqSDXL.png",
+    "rel": "gsdanmu/player_wep/wep_djqSDXL.png",
+    "md5": "9e13fb1579cf0d0ffc132cd8afd2d54a",
+    "size": 320
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_djqSDXL.png.import",
+    "rel": "gsdanmu/player_wep/wep_djqSDXL.png.import",
+    "md5": "ad39e114174df62eeb9cf6d2bfd5b62a",
+    "size": 781
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_fireThe.png",
+    "rel": "gsdanmu/player_wep/wep_fireThe.png",
+    "md5": "12a5cd4e1d376c42a608923297bb06fe",
+    "size": 74100
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_fireThe.png.import",
+    "rel": "gsdanmu/player_wep/wep_fireThe.png.import",
+    "md5": "db6306b34d7b974be1dcfad300f50c64",
+    "size": 781
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_folder.png",
+    "rel": "gsdanmu/player_wep/wep_folder.png",
+    "md5": "f8e2c90941bf200bb260a924b81ec2f0",
+    "size": 181
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_folder.png.import",
+    "rel": "gsdanmu/player_wep/wep_folder.png.import",
+    "md5": "c8d7d5daf13f61c0d369f74841d16d09",
+    "size": 777
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_fuTou.png",
+    "rel": "gsdanmu/player_wep/wep_fuTou.png",
+    "md5": "03cb18ce3a098ac26e84c103b57c0236",
+    "size": 74892
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_fuTou.png.import",
+    "rel": "gsdanmu/player_wep/wep_fuTou.png.import",
+    "md5": "148d2bc4566e7b2e83a4ef31164a1317",
+    "size": 775
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_gl8.png",
+    "rel": "gsdanmu/player_wep/wep_gl8.png",
+    "md5": "33878a95f548779fdc235e090489ada6",
+    "size": 4209
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_gl8.png.import",
+    "rel": "gsdanmu/player_wep/wep_gl8.png.import",
+    "md5": "c47895ed3557de2eb7304fbcb427114e",
+    "size": 769
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_goldF.png",
+    "rel": "gsdanmu/player_wep/wep_goldF.png",
+    "md5": "9495c3bbd00bab96fc4d27c986e07d7f",
+    "size": 75604
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_goldF.png.import",
+    "rel": "gsdanmu/player_wep/wep_goldF.png.import",
+    "md5": "2125fd80b254cf6c8e31856baec3827b",
+    "size": 775
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_greenF.png",
+    "rel": "gsdanmu/player_wep/wep_greenF.png",
+    "md5": "62815a0be50b75f39e1e90de6f0a85ed",
+    "size": 76977
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_greenF.png.import",
+    "rel": "gsdanmu/player_wep/wep_greenF.png.import",
+    "md5": "6999046b02ec74895fd55b66c5344f92",
+    "size": 778
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_gzcd.png",
+    "rel": "gsdanmu/player_wep/wep_gzcd.png",
+    "md5": "f986408031a21b7cc0f17a8f68b55531",
+    "size": 321
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_gzcd.png.import",
+    "rel": "gsdanmu/player_wep/wep_gzcd.png.import",
+    "md5": "5cbd8f6155ea628a8f8834226c3a05aa",
+    "size": 772
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_gzcdp.png",
+    "rel": "gsdanmu/player_wep/wep_gzcdp.png",
+    "md5": "cd94662a5440d16fd316f229c4d9de6d",
+    "size": 237
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_gzcdp.png.import",
+    "rel": "gsdanmu/player_wep/wep_gzcdp.png.import",
+    "md5": "922f0aecafbda374b7aa268c2a2b587a",
+    "size": 775
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_purleGog (1).png",
+    "rel": "gsdanmu/player_wep/wep_purleGog (1).png",
+    "md5": "c05716c8e605aef9c60b2f2ad4f91f06",
+    "size": 77407
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_purleGog (1).png.import",
+    "rel": "gsdanmu/player_wep/wep_purleGog (1).png.import",
+    "md5": "f115f3d1a0bc204c619c1365d60dfa42",
+    "size": 796
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_purleGog (10).png",
+    "rel": "gsdanmu/player_wep/wep_purleGog (10).png",
+    "md5": "096e8531f2b02a5af778d5676c3739af",
+    "size": 78131
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_purleGog (10).png.import",
+    "rel": "gsdanmu/player_wep/wep_purleGog (10).png.import",
+    "md5": "838a92f52fc798b3fc5958da9e6dacfa",
+    "size": 798
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_purleGog (11).png",
+    "rel": "gsdanmu/player_wep/wep_purleGog (11).png",
+    "md5": "8441f2f1c9a82e3a3b5f5b77ad6ff3b6",
+    "size": 78111
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_purleGog (11).png.import",
+    "rel": "gsdanmu/player_wep/wep_purleGog (11).png.import",
+    "md5": "676d1b21350a4da36b5d87f9c7e82802",
+    "size": 799
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_purleGog (12).png",
+    "rel": "gsdanmu/player_wep/wep_purleGog (12).png",
+    "md5": "c05716c8e605aef9c60b2f2ad4f91f06",
+    "size": 77407
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_purleGog (12).png.import",
+    "rel": "gsdanmu/player_wep/wep_purleGog (12).png.import",
+    "md5": "9bd64f274e90f076bf5d713a1eec1846",
+    "size": 798
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_purleGog (2).png",
+    "rel": "gsdanmu/player_wep/wep_purleGog (2).png",
+    "md5": "096e8531f2b02a5af778d5676c3739af",
+    "size": 78131
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_purleGog (2).png.import",
+    "rel": "gsdanmu/player_wep/wep_purleGog (2).png.import",
+    "md5": "d1dbacdf417c07b0308e215eeed8503f",
+    "size": 796
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_purleGog (3).png",
+    "rel": "gsdanmu/player_wep/wep_purleGog (3).png",
+    "md5": "4cb38f842b480d45173322bd01e7d26c",
+    "size": 78139
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_purleGog (3).png.import",
+    "rel": "gsdanmu/player_wep/wep_purleGog (3).png.import",
+    "md5": "4a7a9b6860f27704c2c63096d88f4495",
+    "size": 796
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_purleGog (4).png",
+    "rel": "gsdanmu/player_wep/wep_purleGog (4).png",
+    "md5": "4ebe15889ea07902794ddf98fc20cce7",
+    "size": 78118
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_purleGog (4).png.import",
+    "rel": "gsdanmu/player_wep/wep_purleGog (4).png.import",
+    "md5": "0e41d14872fe6010b04b369424efa72b",
+    "size": 796
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_purleGog (5).png",
+    "rel": "gsdanmu/player_wep/wep_purleGog (5).png",
+    "md5": "7e98efc7bfb135bc7d13de7e631e0495",
+    "size": 78028
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_purleGog (5).png.import",
+    "rel": "gsdanmu/player_wep/wep_purleGog (5).png.import",
+    "md5": "8984127c06c910a3cf2f202f10d2de23",
+    "size": 796
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_purleGog (6).png",
+    "rel": "gsdanmu/player_wep/wep_purleGog (6).png",
+    "md5": "1b9e386f28592f3f83cd36a0fa4f648a",
+    "size": 77956
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_purleGog (6).png.import",
+    "rel": "gsdanmu/player_wep/wep_purleGog (6).png.import",
+    "md5": "0508a490c24be277541f0e1d6afb52f0",
+    "size": 796
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_purleGog (7).png",
+    "rel": "gsdanmu/player_wep/wep_purleGog (7).png",
+    "md5": "7e98efc7bfb135bc7d13de7e631e0495",
+    "size": 78028
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_purleGog (7).png.import",
+    "rel": "gsdanmu/player_wep/wep_purleGog (7).png.import",
+    "md5": "67f7769d4d604abfd7332b3a8d40676f",
+    "size": 796
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_purleGog (8).png",
+    "rel": "gsdanmu/player_wep/wep_purleGog (8).png",
+    "md5": "4ebe15889ea07902794ddf98fc20cce7",
+    "size": 78118
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_purleGog (8).png.import",
+    "rel": "gsdanmu/player_wep/wep_purleGog (8).png.import",
+    "md5": "d836f6d3f6f96edfdfdb1c719abf1fdb",
+    "size": 796
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_purleGog (9).png",
+    "rel": "gsdanmu/player_wep/wep_purleGog (9).png",
+    "md5": "4cb38f842b480d45173322bd01e7d26c",
+    "size": 78139
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_purleGog (9).png.import",
+    "rel": "gsdanmu/player_wep/wep_purleGog (9).png.import",
+    "md5": "3090adbb77a511ad38c4e05087c663e2",
+    "size": 796
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_redBlackPong.png",
+    "rel": "gsdanmu/player_wep/wep_redBlackPong.png",
+    "md5": "c535f779145f47fcd4f3966de0901628",
+    "size": 73671
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_redBlackPong.png.import",
+    "rel": "gsdanmu/player_wep/wep_redBlackPong.png.import",
+    "md5": "54f1b60f1ee8ab976441b864945c9638",
+    "size": 796
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_redF(F.png",
+    "rel": "gsdanmu/player_wep/wep_redF(F.png",
+    "md5": "d181113d6f6c4bd73ca4bb0b943f3ddf",
+    "size": 76919
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_redF(F.png.import",
+    "rel": "gsdanmu/player_wep/wep_redF(F.png.import",
+    "md5": "a0d55b0ff59f00c8b8d47f3d5fa5f41e",
+    "size": 777
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_redF.png",
+    "rel": "gsdanmu/player_wep/wep_redF.png",
+    "md5": "0892fcf2b3ff6f16f7a500b5036cf650",
+    "size": 78897
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_redF.png.import",
+    "rel": "gsdanmu/player_wep/wep_redF.png.import",
+    "md5": "296588d4effc4f7b30862e16f9126a47",
+    "size": 771
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_sheDing_gun.png",
+    "rel": "gsdanmu/player_wep/wep_sheDing_gun.png",
+    "md5": "cf92f581df17c4d9a99c96dfd9683dc6",
+    "size": 436
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_sheDing_gun.png.import",
+    "rel": "gsdanmu/player_wep/wep_sheDing_gun.png.import",
+    "md5": "b7874a5ececae17116acf2f7a01032d5",
+    "size": 793
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_slmGun.png",
+    "rel": "gsdanmu/player_wep/wep_slmGun.png",
+    "md5": "47356e407bae81a6affbbcb8424c2134",
+    "size": 336
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_slmGun.png.import",
+    "rel": "gsdanmu/player_wep/wep_slmGun.png.import",
+    "md5": "e2272b72da64f17bccf9df0e0aebbf1e",
+    "size": 778
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_slmWand.png",
+    "rel": "gsdanmu/player_wep/wep_slmWand.png",
+    "md5": "03016756da7ac252848e8bd1d46e14ab",
+    "size": 270
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_slmWand.png.import",
+    "rel": "gsdanmu/player_wep/wep_slmWand.png.import",
+    "md5": "bd867d61bd5177612c16a3f15d5c0d78",
+    "size": 781
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_smoke.png",
+    "rel": "gsdanmu/player_wep/wep_smoke.png",
+    "md5": "7f11cbacdb54a9f1a77de9cc9cfe8b61",
+    "size": 444
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_smoke.png.import",
+    "rel": "gsdanmu/player_wep/wep_smoke.png.import",
+    "md5": "81ba9211bf3ef7a5bfb4aee004b6b890",
+    "size": 775
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_smokeYY.png",
+    "rel": "gsdanmu/player_wep/wep_smokeYY.png",
+    "md5": "e04fff224e12fb406ba57c975f916c4e",
+    "size": 74296
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_smokeYY.png.import",
+    "rel": "gsdanmu/player_wep/wep_smokeYY.png.import",
+    "md5": "e4159e6145127952ef896c2d7047b5be",
+    "size": 781
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_tiDaoKanDao.png",
+    "rel": "gsdanmu/player_wep/wep_tiDaoKanDao.png",
+    "md5": "18087d41352bc0383ac08b8f2520fd5a",
+    "size": 75926
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_tiDaoKanDao.png.import",
+    "rel": "gsdanmu/player_wep/wep_tiDaoKanDao.png.import",
+    "md5": "13a785f252c3676e3ec40ba73b8a957c",
+    "size": 963
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_usp.png",
+    "rel": "gsdanmu/player_wep/wep_usp.png",
+    "md5": "82acb391950ce2017b79ad133df49eb7",
+    "size": 286
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_usp.png.import",
+    "rel": "gsdanmu/player_wep/wep_usp.png.import",
+    "md5": "61a08f66208a7028b5e28165b744e19b",
+    "size": 768
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_uzi__gun.png",
+    "rel": "gsdanmu/player_wep/wep_uzi__gun.png",
+    "md5": "91c81368d9834fd2881967d6fdee0ce6",
+    "size": 491
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_uzi__gun.png.import",
+    "rel": "gsdanmu/player_wep/wep_uzi__gun.png.import",
+    "md5": "4d90339517d2b4326d379399ecf07f1d",
+    "size": 783
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_xioaDao.png",
+    "rel": "gsdanmu/player_wep/wep_xioaDao.png",
+    "md5": "0fcb3b5eeb8a4ea75d7d1c12bef13427",
+    "size": 218
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/player_wep/wep_xioaDao.png.import",
+    "rel": "gsdanmu/player_wep/wep_xioaDao.png.import",
+    "md5": "bf2ad4c054e35a2a5a2747ccd0ff4678",
+    "size": 781
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/shader/crt_colorRect.tres.gd",
+    "rel": "gsdanmu/shader/crt_colorRect.tres.gd",
+    "md5": "991d4c771bac9435faf4f84dd127aed8",
+    "size": 412
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/shader/crt_colorRect.tres.gd.uid",
+    "rel": "gsdanmu/shader/crt_colorRect.tres.gd.uid",
+    "md5": "5781c256aa4b6bda5e85f125bdd24a87",
+    "size": 20
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/shader/crt_shader.shader",
+    "rel": "gsdanmu/shader/crt_shader.shader",
+    "md5": "8cbd3963118491cb345d6b51a794c319",
+    "size": 3195
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/shader/default_env.tres",
+    "rel": "gsdanmu/shader/default_env.tres",
+    "md5": "277297b831080b90ce270a0d09efb38c",
+    "size": 170
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/shader/readme.md",
+    "rel": "gsdanmu/shader/readme.md",
+    "md5": "76cfbb3506225ebe4d15a9a77b3eb84a",
+    "size": 230
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/sound_BGM/充满回忆的地方.mp3",
+    "rel": "gsdanmu/sound_BGM/充满回忆的地方.mp3",
+    "md5": "c4f5f6eb52f4418730ef1df4abebd302",
+    "size": 1821157
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/sound_BGM/充满回忆的地方.mp3.import",
+    "rel": "gsdanmu/sound_BGM/充满回忆的地方.mp3.import",
+    "md5": "772821ead63990d1e9f6def7acbed2e0",
+    "size": 405
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/sound_BGM/决战之夜.mp3",
+    "rel": "gsdanmu/sound_BGM/决战之夜.mp3",
+    "md5": "458daf7f3463ad4696f5d308978f445d",
+    "size": 2885227
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/sound_BGM/决战之夜.mp3.import",
+    "rel": "gsdanmu/sound_BGM/决战之夜.mp3.import",
+    "md5": "670bf48d2ff1f9afe94de903cdc2fbb3",
+    "size": 378
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/sound_BGM/夜晚激战.mp3",
+    "rel": "gsdanmu/sound_BGM/夜晚激战.mp3",
+    "md5": "1240bca8f98f00548617c5ea7e6c5d4a",
+    "size": 2942301
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/sound_BGM/夜晚激战.mp3.import",
+    "rel": "gsdanmu/sound_BGM/夜晚激战.mp3.import",
+    "md5": "feed4ed73e0a6d0956e8c61fcf700179",
+    "size": 377
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/sound_BGM/安宁下午.mp3",
+    "rel": "gsdanmu/sound_BGM/安宁下午.mp3",
+    "md5": "f12ffa303b2d80f1987d973947528911",
+    "size": 2065281
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/sound_BGM/安宁下午.mp3.import",
+    "rel": "gsdanmu/sound_BGM/安宁下午.mp3.import",
+    "md5": "41e159835839abc5c82df7e61b2a277b",
+    "size": 378
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/sound_BGM/尖端交锋.mp3",
+    "rel": "gsdanmu/sound_BGM/尖端交锋.mp3",
+    "md5": "c78c5a78a40ac350c8f049610b35abc7",
+    "size": 1962779
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/sound_BGM/尖端交锋.mp3.import",
+    "rel": "gsdanmu/sound_BGM/尖端交锋.mp3.import",
+    "md5": "81944e07f93e03cc4276a0259ca5c0c5",
+    "size": 378
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/sound_BGM/强势出击.mp3",
+    "rel": "gsdanmu/sound_BGM/强势出击.mp3",
+    "md5": "bdd97451603e74315ef39684615b0fec",
+    "size": 3033550
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/sound_BGM/强势出击.mp3.import",
+    "rel": "gsdanmu/sound_BGM/强势出击.mp3.import",
+    "md5": "85d45fd95d9598b46dbce99b1f96c649",
+    "size": 378
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/sound_BGM/急速激战.mp3",
+    "rel": "gsdanmu/sound_BGM/急速激战.mp3",
+    "md5": "dcceb0abc445974b625add69727cb903",
+    "size": 4937314
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/sound_BGM/急速激战.mp3.import",
+    "rel": "gsdanmu/sound_BGM/急速激战.mp3.import",
+    "md5": "4a9f691f7de032e8873f0f7f87370ec0",
+    "size": 377
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/sound_BGM/新的早晨.mp3",
+    "rel": "gsdanmu/sound_BGM/新的早晨.mp3",
+    "md5": "0d4b76517f72142aee27670042404a64",
+    "size": 2374132
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/sound_BGM/新的早晨.mp3.import",
+    "rel": "gsdanmu/sound_BGM/新的早晨.mp3.import",
+    "md5": "4aca577bb29108f53feaa1a13a2f3184",
+    "size": 378
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/sound_BGM/未知身影.mp3",
+    "rel": "gsdanmu/sound_BGM/未知身影.mp3",
+    "md5": "815cb84dbfc593ebdd50ac0e475aaa96",
+    "size": 2157750
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/sound_BGM/未知身影.mp3.import",
+    "rel": "gsdanmu/sound_BGM/未知身影.mp3.import",
+    "md5": "8116d3b9ea802a5b2399cf417e916814",
+    "size": 378
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/sound_BGM/欣慰时刻.mp3",
+    "rel": "gsdanmu/sound_BGM/欣慰时刻.mp3",
+    "md5": "1562d50729f22ec0d7c09b94e886d394",
+    "size": 1978700
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/sound_BGM/欣慰时刻.mp3.import",
+    "rel": "gsdanmu/sound_BGM/欣慰时刻.mp3.import",
+    "md5": "10bc76b76bda8cab28952e401ce65663",
+    "size": 378
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/sound_BGM/璀璨谢幕之时.mp3",
+    "rel": "gsdanmu/sound_BGM/璀璨谢幕之时.mp3",
+    "md5": "cbfde106338ddbd0ab30254485120985",
+    "size": 1805539
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/sound_BGM/璀璨谢幕之时.mp3.import",
+    "rel": "gsdanmu/sound_BGM/璀璨谢幕之时.mp3.import",
+    "md5": "12faa415ede7234519b1f460b825499d",
+    "size": 396
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/sound_BGM/繁星点点.mp3",
+    "rel": "gsdanmu/sound_BGM/繁星点点.mp3",
+    "md5": "46c480543e9a402b55364f1dc91b05ce",
+    "size": 2616815
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/sound_BGM/繁星点点.mp3.import",
+    "rel": "gsdanmu/sound_BGM/繁星点点.mp3.import",
+    "md5": "330e02317a6342cad5fe4e67d5cab616",
+    "size": 377
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/sound_BGM/迷雾战斗.mp3",
+    "rel": "gsdanmu/sound_BGM/迷雾战斗.mp3",
+    "md5": "abe0a6bd31a7265dc7f9623faa5096e5",
+    "size": 2277640
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/sound_BGM/迷雾战斗.mp3.import",
+    "rel": "gsdanmu/sound_BGM/迷雾战斗.mp3.import",
+    "md5": "47e98eab6d408637328fdae4c5985039",
+    "size": 378
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/sound_BGM/重装上阵.mp3",
+    "rel": "gsdanmu/sound_BGM/重装上阵.mp3",
+    "md5": "682f1d53a928139e1b02a81040ee82a8",
+    "size": 3045479
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/sound_BGM/重装上阵.mp3.import",
+    "rel": "gsdanmu/sound_BGM/重装上阵.mp3.import",
+    "md5": "18eb24cdc414b9bc52a88ad009ee9628",
+    "size": 377
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/sound_roleYY/gzc/behit0.mp3",
+    "rel": "gsdanmu/sound_roleYY/gzc/behit0.mp3",
+    "md5": "d2cce8c01bc1aa95db8725d1388ca255",
+    "size": 44681
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/sound_roleYY/gzc/behit0.mp3.import",
+    "rel": "gsdanmu/sound_roleYY/gzc/behit0.mp3.import",
+    "md5": "9b5ddf96fa1bd64ce23363fcf33907b4",
+    "size": 367
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/sound_roleYY/gzc/behit1.mp3.import",
+    "rel": "gsdanmu/sound_roleYY/gzc/behit1.mp3.import",
+    "md5": "97a9719ae11d0407f94914d19405b743",
+    "size": 367
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/sound_roleYY/gzc/chess.mp3",
+    "rel": "gsdanmu/sound_roleYY/gzc/chess.mp3",
+    "md5": "d521bd8c677da41f7a53f2bab8b0087b",
+    "size": 80393
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/sound_roleYY/gzc/chess.mp3.import",
+    "rel": "gsdanmu/sound_roleYY/gzc/chess.mp3.import",
+    "md5": "6ecedd4ff325c609d3ebcdbcf39118f2",
+    "size": 364
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/sound_roleYY/gzc/die.mp3",
+    "rel": "gsdanmu/sound_roleYY/gzc/die.mp3",
+    "md5": "25385fab7d3e223641a043f51c1d02f5",
+    "size": 80777
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/sound_roleYY/gzc/die.mp3.import",
+    "rel": "gsdanmu/sound_roleYY/gzc/die.mp3.import",
+    "md5": "35968a60e702f1a932be15fdab97a9a7",
+    "size": 358
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/sound_roleYY/gzc/frightWin.mp3",
+    "rel": "gsdanmu/sound_roleYY/gzc/frightWin.mp3",
+    "md5": "5dc02823ff9c96b490202791171404cc",
+    "size": 67145
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/sound_roleYY/gzc/frightWin.mp3.import",
+    "rel": "gsdanmu/sound_roleYY/gzc/frightWin.mp3.import",
+    "md5": "8afaa39383f1fadbe46ebe305d76c954",
+    "size": 376
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/sound_roleYY/gzc/levelUp.mp3",
+    "rel": "gsdanmu/sound_roleYY/gzc/levelUp.mp3",
+    "md5": "22f17d5ddbda67269077b8dc70db574d",
+    "size": 72521
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/sound_roleYY/gzc/levelUp.mp3.import",
+    "rel": "gsdanmu/sound_roleYY/gzc/levelUp.mp3.import",
+    "md5": "f3ea0ad61fd6fda0d8b2fe816e2a34ce",
+    "size": 370
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/sound_roleYY/gzc/tap0.mp3",
+    "rel": "gsdanmu/sound_roleYY/gzc/tap0.mp3",
+    "md5": "af568b36203652209de1590a866a370d",
+    "size": 63785
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/sound_roleYY/gzc/tap0.mp3.import",
+    "rel": "gsdanmu/sound_roleYY/gzc/tap0.mp3.import",
+    "md5": "0001fe358dfdc797cec00157f7c872d6",
+    "size": 360
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/sound_roleYY/gzc/tap1.mp3",
+    "rel": "gsdanmu/sound_roleYY/gzc/tap1.mp3",
+    "md5": "86a65a71496f066c1a05a144d7e25076",
+    "size": 74633
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/sound_roleYY/gzc/tap1.mp3.import",
+    "rel": "gsdanmu/sound_roleYY/gzc/tap1.mp3.import",
+    "md5": "43393f69fff9b111a6ac85332ca60791",
+    "size": 361
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/sound_roleYY/story/zkjAndWsySayAAA.mp3",
+    "rel": "gsdanmu/sound_roleYY/story/zkjAndWsySayAAA.mp3",
+    "md5": "a7094ba290e5118164757c4e8afdf924",
+    "size": 89225
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/sound_roleYY/story/zkjAndWsySayAAA.mp3.import",
+    "rel": "gsdanmu/sound_roleYY/story/zkjAndWsySayAAA.mp3.import",
+    "md5": "e7f6484470ffe7a8e00cf1bab82d9f14",
+    "size": 396
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/sound_yx/buttonFounc.mp3",
+    "rel": "gsdanmu/sound_yx/buttonFounc.mp3",
+    "md5": "6cd134fc20274c5bc4a3d33094dfbf34",
+    "size": 12373
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/sound_yx/buttonFounc.mp3.import",
+    "rel": "gsdanmu/sound_yx/buttonFounc.mp3.import",
+    "md5": "4eef895bd6745428d4686f395bd48472",
+    "size": 374
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/sound_yx/fireBoomYx.mp3",
+    "rel": "gsdanmu/sound_yx/fireBoomYx.mp3",
+    "md5": "9a9c7aee7541b9eba4123cc2bf3abfc9",
+    "size": 128984
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/sound_yx/fireBoomYx.mp3.import",
+    "rel": "gsdanmu/sound_yx/fireBoomYx.mp3.import",
+    "md5": "8a6675753a2321448bde4160c3f86b3b",
+    "size": 370
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/sound_yx/hitYx.mp3",
+    "rel": "gsdanmu/sound_yx/hitYx.mp3",
+    "md5": "3f8b6006fd351d71c7344e464a809f13",
+    "size": 14463
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/sound_yx/hitYx.mp3.import",
+    "rel": "gsdanmu/sound_yx/hitYx.mp3.import",
+    "md5": "c3288467e75bf2860f775fd63bd6ba8d",
+    "size": 356
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/sound_yx/shootFutYx.mp3",
+    "rel": "gsdanmu/sound_yx/shootFutYx.mp3",
+    "md5": "3e76480244fb8aade357ff2cb21e53e7",
+    "size": 17389
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/sound_yx/shootFutYx.mp3.import",
+    "rel": "gsdanmu/sound_yx/shootFutYx.mp3.import",
+    "md5": "adf48fe12f07d8650a5c43af1411925b",
+    "size": 371
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/sound_yx/sound_sdxl.mp3",
+    "rel": "gsdanmu/sound_yx/sound_sdxl.mp3",
+    "md5": "28df1f913a7b0ff2e6c020e690c3b056",
+    "size": 92622
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/sound_yx/sound_sdxl.mp3.import",
+    "rel": "gsdanmu/sound_yx/sound_sdxl.mp3.import",
+    "md5": "c9447df57973450440538d66df4054c3",
+    "size": 371
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/sound_yx/sound_usp.mp3",
+    "rel": "gsdanmu/sound_yx/sound_usp.mp3",
+    "md5": "6304180d010afcf0422d51f6852d7fcb",
+    "size": 27420
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/sound_yx/sound_usp.mp3.import",
+    "rel": "gsdanmu/sound_yx/sound_usp.mp3.import",
+    "md5": "c6507113ee8ff6f207f2e5d6815ad48a",
+    "size": 368
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/sound_yx/yx_slm_hit.mp3",
+    "rel": "gsdanmu/sound_yx/yx_slm_hit.mp3",
+    "md5": "514e4cf3f84f7147bbefdae09a2ad45a",
+    "size": 20733
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/sound_yx/yx_slm_hit.mp3.import",
+    "rel": "gsdanmu/sound_yx/yx_slm_hit.mp3.import",
+    "md5": "b4dc5177d7a25ae48983ff5f0d288608",
+    "size": 371
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/theme/btn_blueHover.png",
+    "rel": "gsdanmu/theme/btn_blueHover.png",
+    "md5": "80adc4224ebb46958245bce87405225d",
+    "size": 8304
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/theme/btn_blueHover.png.import",
+    "rel": "gsdanmu/theme/btn_blueHover.png.import",
+    "md5": "17b773a0a35b97547245fccd9c94599e",
+    "size": 781
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/theme/btn_blueNom.png",
+    "rel": "gsdanmu/theme/btn_blueNom.png",
+    "md5": "de763029ce8470f8dba4e264d7bdd852",
+    "size": 7508
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/theme/btn_blueNom.png.import",
+    "rel": "gsdanmu/theme/btn_blueNom.png.import",
+    "md5": "24638025d92c92a3a4ea65645c68b024",
+    "size": 776
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/theme/btn_bluePressed.png",
+    "rel": "gsdanmu/theme/btn_bluePressed.png",
+    "md5": "d5fe371f37769d0f0f6363ab5e3184c8",
+    "size": 8265
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/theme/btn_bluePressed.png.import",
+    "rel": "gsdanmu/theme/btn_bluePressed.png.import",
+    "md5": "2da993dcfa480dcfbd35c626f343687d",
+    "size": 788
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/theme/gsDanmuTheme.tres",
+    "rel": "gsdanmu/theme/gsDanmuTheme.tres",
+    "md5": "c7036d3daea8a4546555ae37e453734f",
+    "size": 2918
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/theme/panel_blue.png",
+    "rel": "gsdanmu/theme/panel_blue.png",
+    "md5": "d348ef0ee6fa9f8faf90863a95ba7e1d",
+    "size": 185115
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/theme/panel_blue.png.import",
+    "rel": "gsdanmu/theme/panel_blue.png.import",
+    "md5": "0c6ffcbdb9abcb5027278844ef938fb8",
+    "size": 773
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/tmap/gentle 32x32 v01.png",
+    "rel": "gsdanmu/tmap/gentle 32x32 v01.png",
+    "md5": "fb6d2c3701f17eac9b49e82b618ffd7b",
+    "size": 4421
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/tmap/gentle 32x32 v01.png.import",
+    "rel": "gsdanmu/tmap/gentle 32x32 v01.png.import",
+    "md5": "3dbc3c7b1de1405aaa946c9e9b53da74",
+    "size": 789
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/tmap/gentle 32x32 v02.png",
+    "rel": "gsdanmu/tmap/gentle 32x32 v02.png",
+    "md5": "6c7d6a8efaeb5fc10a6aa419d6657112",
+    "size": 4285
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/tmap/gentle 32x32 v02.png.import",
+    "rel": "gsdanmu/tmap/gentle 32x32 v02.png.import",
+    "md5": "773323e1d22ca5f7f1c3b868623b4563",
+    "size": 790
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/tmap/gentle 32x32 v03.png",
+    "rel": "gsdanmu/tmap/gentle 32x32 v03.png",
+    "md5": "9771ef3e825e27b69b93846333e80f66",
+    "size": 4159
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/tmap/gentle 32x32 v03.png.import",
+    "rel": "gsdanmu/tmap/gentle 32x32 v03.png.import",
+    "md5": "bc15a603503613d71093bee3b17078a5",
+    "size": 790
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/tmap/gentle forest v01.png",
+    "rel": "gsdanmu/tmap/gentle forest v01.png",
+    "md5": "e70af41a80239e10394b83e25507fb84",
+    "size": 50935
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/tmap/gentle forest v01.png.import",
+    "rel": "gsdanmu/tmap/gentle forest v01.png.import",
+    "md5": "778377fee9352e1fe1f892d2fe50b2d1",
+    "size": 793
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/tmap/gentle forest v02.png",
+    "rel": "gsdanmu/tmap/gentle forest v02.png",
+    "md5": "21c39d98dbae144a418712d1959661a0",
+    "size": 49760
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/tmap/gentle forest v02.png.import",
+    "rel": "gsdanmu/tmap/gentle forest v02.png.import",
+    "md5": "3a5183ebf3242d8c2210b4aa8dcb4c6c",
+    "size": 793
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/tmap/gentle forest v03.png",
+    "rel": "gsdanmu/tmap/gentle forest v03.png",
+    "md5": "c7ef583ed2848b4432f4ae1c1c05eebc",
+    "size": 47176
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/tmap/gentle forest v03.png.import",
+    "rel": "gsdanmu/tmap/gentle forest v03.png.import",
+    "md5": "fe00a6163676bba97c78643189440a74",
+    "size": 792
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/tmap/gentle trees 80x96 v01.png",
+    "rel": "gsdanmu/tmap/gentle trees 80x96 v01.png",
+    "md5": "3bbd1019cdcaecd6c0729011740a69c0",
+    "size": 7153
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/tmap/gentle trees 80x96 v01.png.import",
+    "rel": "gsdanmu/tmap/gentle trees 80x96 v01.png.import",
+    "md5": "86e3aa29342c936b3fb3d1e392e0c4b3",
+    "size": 808
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/tmap/gentle trees 80x96 v02.png",
+    "rel": "gsdanmu/tmap/gentle trees 80x96 v02.png",
+    "md5": "3b6298840cbd873fa071912cdd93d653",
+    "size": 7973
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/tmap/gentle trees 80x96 v02.png.import",
+    "rel": "gsdanmu/tmap/gentle trees 80x96 v02.png.import",
+    "md5": "83b2dd883b0d416a85679f53a45d7e46",
+    "size": 808
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/tmap/gentle trees 80x96 v03.png",
+    "rel": "gsdanmu/tmap/gentle trees 80x96 v03.png",
+    "md5": "a81079655f207ce46ab2d06bd0d540c6",
+    "size": 7144
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/tmap/gentle trees 80x96 v03.png.import",
+    "rel": "gsdanmu/tmap/gentle trees 80x96 v03.png.import",
+    "md5": "9db6463a9ab0545d59d4e4a2f361ecc5",
+    "size": 808
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/tmap/new_tile_set.tres",
+    "rel": "gsdanmu/tmap/new_tile_set.tres",
+    "md5": "bbe4761868c25b88767fb81e0dc0aff3",
+    "size": 18343
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/tmap/roguelikeDungeon_transparent.png",
+    "rel": "gsdanmu/tmap/roguelikeDungeon_transparent.png",
+    "md5": "0ff31d59ec6df6b46a66dcc16d9e283a",
+    "size": 31160
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/tmap/roguelikeDungeon_transparent.png.import",
+    "rel": "gsdanmu/tmap/roguelikeDungeon_transparent.png.import",
+    "md5": "e2c9e893056749a88b7b7296165d7a67",
+    "size": 826
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/tx/083C440029C7AACEC07DF28428A39501.png",
+    "rel": "gsdanmu/tx/083C440029C7AACEC07DF28428A39501.png",
+    "md5": "083c440029c7aacec07df28428a39501",
+    "size": 431
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/tx/083C440029C7AACEC07DF28428A39501.png.import",
+    "rel": "gsdanmu/tx/083C440029C7AACEC07DF28428A39501.png.import",
+    "md5": "3f04873fe26a72635c67726dfbb29e68",
+    "size": 1006
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/tx/1758960636215.png",
+    "rel": "gsdanmu/tx/1758960636215.png",
+    "md5": "f00ec6c4846bdeb2a2e65e69786cdfcf",
+    "size": 273
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/tx/1758960636215.png.import",
+    "rel": "gsdanmu/tx/1758960636215.png.import",
+    "md5": "ef000bb92ffc22f1dc300f12e7a3889e",
+    "size": 949
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/tx/tx_boomLq.png",
+    "rel": "gsdanmu/tx/tx_boomLq.png",
+    "md5": "1b667013db8188b5ff00e55b65489bcc",
+    "size": 76191
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/tx/tx_boomLq.png.import",
+    "rel": "gsdanmu/tx/tx_boomLq.png.import",
+    "md5": "370132d6edf1e40ed11feb9e0d46b3ea",
+    "size": 767
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/tx/tx_folderBoom.png",
+    "rel": "gsdanmu/tx/tx_folderBoom.png",
+    "md5": "2abcf41f7e12dca2c4fbc31800c9d1eb",
+    "size": 777
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/tx/tx_folderBoom.png.import",
+    "rel": "gsdanmu/tx/tx_folderBoom.png.import",
+    "md5": "50f28a0413a4d88653386dc460a6983e",
+    "size": 779
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/tx/tx_jgRHit.png",
+    "rel": "gsdanmu/tx/tx_jgRHit.png",
+    "md5": "4c16cddaa38e7c87115f29818ccbf9af",
+    "size": 72651
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/tx/tx_jgRHit.png.import",
+    "rel": "gsdanmu/tx/tx_jgRHit.png.import",
+    "md5": "0b77f241adecc015b773f58e2175faf2",
+    "size": 766
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/tx/tx_lanhuoFire.png",
+    "rel": "gsdanmu/tx/tx_lanhuoFire.png",
+    "md5": "245b63d129e8d2489b1cccd49e8a745d",
+    "size": 426
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/tx/tx_lanhuoFire.png.import",
+    "rel": "gsdanmu/tx/tx_lanhuoFire.png.import",
+    "md5": "cd1345396c74f95a86392b933a19f8cb",
+    "size": 778
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/tx/tx_quanRed.png",
+    "rel": "gsdanmu/tx/tx_quanRed.png",
+    "md5": "a3094bac41711af8e2b5d4bb4032bc50",
+    "size": 67218
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/tx/tx_quanRed.png.import",
+    "rel": "gsdanmu/tx/tx_quanRed.png.import",
+    "md5": "c2c7c83efbdcb2a46ae44b50e99aae71",
+    "size": 770
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/tx/tx_smokeLq.png",
+    "rel": "gsdanmu/tx/tx_smokeLq.png",
+    "md5": "c509937b78262c6628a2049582eada08",
+    "size": 76060
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/tx/tx_smokeLq.png.import",
+    "rel": "gsdanmu/tx/tx_smokeLq.png.import",
+    "md5": "ac7902cfec6034d247531940ccc59d01",
+    "size": 770
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/1755681109503(1).png",
+    "rel": "gsdanmu/ui/1755681109503(1).png",
+    "md5": "180aeb206e92e2d4d9284d1caa8f9b8c",
+    "size": 74294
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/1755681109503(1).png.import",
+    "rel": "gsdanmu/ui/1755681109503(1).png.import",
+    "md5": "22b72ab283bd7bb5b0386302e2322290",
+    "size": 786
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/1755681109506(1).png",
+    "rel": "gsdanmu/ui/1755681109506(1).png",
+    "md5": "7c7b980d90f2d291885accdf0194bb6b",
+    "size": 72954
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/1755681109506(1).png.import",
+    "rel": "gsdanmu/ui/1755681109506(1).png.import",
+    "md5": "863131e88a123f66753f3fe30881aa84",
+    "size": 788
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/1755681109509(1).png",
+    "rel": "gsdanmu/ui/1755681109509(1).png",
+    "md5": "d65bf5c5615235c6e60e5ab1d1d5a891",
+    "size": 77090
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/1755681109509(1).png.import",
+    "rel": "gsdanmu/ui/1755681109509(1).png.import",
+    "md5": "1052eb64aadf79b3c735142ae1929967",
+    "size": 788
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/1755681109515(1).png",
+    "rel": "gsdanmu/ui/1755681109515(1).png",
+    "md5": "f4abdae563bb6839ca07f21a96ee22e0",
+    "size": 72967
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/1755681109515(1).png.import",
+    "rel": "gsdanmu/ui/1755681109515(1).png.import",
+    "md5": "81b0517221cd7ca632bc8014a9e09aab",
+    "size": 788
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/1755681109520(1).png",
+    "rel": "gsdanmu/ui/1755681109520(1).png",
+    "md5": "d30a7eb0b6a4e0b833d2726b92a4f671",
+    "size": 77957
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/1755681109520(1).png.import",
+    "rel": "gsdanmu/ui/1755681109520(1).png.import",
+    "md5": "c36b95b252da57f85b2fa7a9d48366cc",
+    "size": 788
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/1755681109528(1).png",
+    "rel": "gsdanmu/ui/1755681109528(1).png",
+    "md5": "52a3f8f56bfe0d84ff79cbda6a9336fb",
+    "size": 75524
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/1755681109528(1).png.import",
+    "rel": "gsdanmu/ui/1755681109528(1).png.import",
+    "md5": "0b4e7f81e93d0f01a6c5c1e411869860",
+    "size": 788
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/1755681109534(1).png",
+    "rel": "gsdanmu/ui/1755681109534(1).png",
+    "md5": "2be49692d6124321bfe3d86257e1b5bd",
+    "size": 77112
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/1755681109534(1).png.import",
+    "rel": "gsdanmu/ui/1755681109534(1).png.import",
+    "md5": "bd149b1ad1ae98250326ed11a4629fed",
+    "size": 788
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/1755681109538(1).png",
+    "rel": "gsdanmu/ui/1755681109538(1).png",
+    "md5": "34f06187bfb86142c6cfcbae48952bbc",
+    "size": 76656
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/1755681109538(1).png.import",
+    "rel": "gsdanmu/ui/1755681109538(1).png.import",
+    "md5": "82dba02daafcac1bab3220f81c75aedb",
+    "size": 788
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/1755681109542(1).png",
+    "rel": "gsdanmu/ui/1755681109542(1).png",
+    "md5": "36ef486bf098a506fe95740af0e2a0ad",
+    "size": 75080
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/1755681109542(1).png.import",
+    "rel": "gsdanmu/ui/1755681109542(1).png.import",
+    "md5": "a16bfe5c46b7b21ed32404c3d086cff2",
+    "size": 788
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/1755681109547(1).png",
+    "rel": "gsdanmu/ui/1755681109547(1).png",
+    "md5": "cc457f899cab9b9a63eb319c61164926",
+    "size": 77887
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/1755681109547(1).png.import",
+    "rel": "gsdanmu/ui/1755681109547(1).png.import",
+    "md5": "3273b0dab54ecada4f8332cdd6fdeca8",
+    "size": 788
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/1755681109551(1).png",
+    "rel": "gsdanmu/ui/1755681109551(1).png",
+    "md5": "e1a83d5752eff9e6ce00575d5a4cdab6",
+    "size": 77277
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/1755681109551(1).png.import",
+    "rel": "gsdanmu/ui/1755681109551(1).png.import",
+    "md5": "278f84d739cdc35e18897ed140ae5bc0",
+    "size": 788
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/1755681109555(1).png",
+    "rel": "gsdanmu/ui/1755681109555(1).png",
+    "md5": "c31e95ffaef8af26f3924c2f20b8dbce",
+    "size": 72973
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/1755681109555(1).png.import",
+    "rel": "gsdanmu/ui/1755681109555(1).png.import",
+    "md5": "0db80076563203e8bc411e4a3a20f7d8",
+    "size": 788
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/1755681109563(1).png",
+    "rel": "gsdanmu/ui/1755681109563(1).png",
+    "md5": "f9197246c31f54e7d3d6763aefa9da2c",
+    "size": 78339
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/1755681109563(1).png.import",
+    "rel": "gsdanmu/ui/1755681109563(1).png.import",
+    "md5": "2fee6760c43e087a389cde18204fa01f",
+    "size": 788
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/1755681109567(1).png",
+    "rel": "gsdanmu/ui/1755681109567(1).png",
+    "md5": "874aa45d5a09153c7ed7d7c11e382d0f",
+    "size": 76883
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/1755681109567(1).png.import",
+    "rel": "gsdanmu/ui/1755681109567(1).png.import",
+    "md5": "a39e3e6943c7009ad32b29b427f3f9e7",
+    "size": 788
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/1755681109595(1).png",
+    "rel": "gsdanmu/ui/1755681109595(1).png",
+    "md5": "c1fad0b1ea54ebdd6dabd2e9c293c6c2",
+    "size": 72333
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/1755681109595(1).png.import",
+    "rel": "gsdanmu/ui/1755681109595(1).png.import",
+    "md5": "17921258372ad9d53b428236ea5be12a",
+    "size": 788
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/1755681109600(1).png",
+    "rel": "gsdanmu/ui/1755681109600(1).png",
+    "md5": "cd69b334b6cd16d9ae4882c315d0f497",
+    "size": 70798
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/1755681109600(1).png.import",
+    "rel": "gsdanmu/ui/1755681109600(1).png.import",
+    "md5": "f41416061e04fabc946c062b66492df2",
+    "size": 788
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/1755681109605(1).png",
+    "rel": "gsdanmu/ui/1755681109605(1).png",
+    "md5": "2383e566d7de235158e4db3d592d5972",
+    "size": 76843
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/1755681109605(1).png.import",
+    "rel": "gsdanmu/ui/1755681109605(1).png.import",
+    "md5": "08f6a1325f1e2c718fe6c601513f72f7",
+    "size": 787
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/1755681109609(1).png",
+    "rel": "gsdanmu/ui/1755681109609(1).png",
+    "md5": "1a2ec73f8099c37943d1561a478bcd21",
+    "size": 75788
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/1755681109609(1).png.import",
+    "rel": "gsdanmu/ui/1755681109609(1).png.import",
+    "md5": "c7aabbff89e5be7cab132da03d473f76",
+    "size": 788
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/1755681109609.png",
+    "rel": "gsdanmu/ui/1755681109609.png",
+    "md5": "1a2ec73f8099c37943d1561a478bcd21",
+    "size": 75788
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/1755681109609.png.import",
+    "rel": "gsdanmu/ui/1755681109609.png.import",
+    "md5": "63b5423b0fc747f3850899985ddf0b09",
+    "size": 779
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/1755681109614(1).png",
+    "rel": "gsdanmu/ui/1755681109614(1).png",
+    "md5": "544132c0f581424f969951fe47b6b1cf",
+    "size": 76173
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/1755681109614(1).png.import",
+    "rel": "gsdanmu/ui/1755681109614(1).png.import",
+    "md5": "7f3e0c4f2ff30a51d42c924d939041b0",
+    "size": 788
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/1755681109614.png",
+    "rel": "gsdanmu/ui/1755681109614.png",
+    "md5": "544132c0f581424f969951fe47b6b1cf",
+    "size": 76173
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/1755681109614.png.import",
+    "rel": "gsdanmu/ui/1755681109614.png.import",
+    "md5": "ba1a0d35e44ccc756a8cf7aa70c06cc0",
+    "size": 779
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/1755681109619(1).png",
+    "rel": "gsdanmu/ui/1755681109619(1).png",
+    "md5": "852f9c27c81f98513905512f8c2b02bb",
+    "size": 75590
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/1755681109619(1).png.import",
+    "rel": "gsdanmu/ui/1755681109619(1).png.import",
+    "md5": "a0ac043479757f25ad15fe822d6bbf05",
+    "size": 788
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/LanguageSet_btn.tscn",
+    "rel": "gsdanmu/ui/LanguageSet_btn.tscn",
+    "md5": "06b3c0f0c6faee343aca9e320c2afbe3",
+    "size": 396
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/icon_folde.png",
+    "rel": "gsdanmu/ui/icon_folde.png",
+    "md5": "baf8e51c6c5ad409cc84052cef8fa982",
+    "size": 73544
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/icon_folde.png.import",
+    "rel": "gsdanmu/ui/icon_folde.png.import",
+    "md5": "35e048c59d0cd3e577c0d133ac935ba5",
+    "size": 770
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/icon_skillFolderEvery.png",
+    "rel": "gsdanmu/ui/icon_skillFolderEvery.png",
+    "md5": "9dffbeb53d55918ec5898279a68f6dcb",
+    "size": 205074
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/icon_skillFolderEvery.png.import",
+    "rel": "gsdanmu/ui/icon_skillFolderEvery.png.import",
+    "md5": "9e4264138f0db48c8da4a66d02a5dbfa",
+    "size": 802
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/icon_skillFolderUser.png",
+    "rel": "gsdanmu/ui/icon_skillFolderUser.png",
+    "md5": "575f10828222e6966a944de54be3175f",
+    "size": 72607
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/icon_skillFolderUser.png.import",
+    "rel": "gsdanmu/ui/icon_skillFolderUser.png.import",
+    "md5": "d51a539f33da3b7f9fb10858aba00cd2",
+    "size": 800
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/icon_tankPlayer.png",
+    "rel": "gsdanmu/ui/icon_tankPlayer.png",
+    "md5": "4c8e67dd8d1c4abcc3d446700fcf9f75",
+    "size": 76938
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/icon_tankPlayer.png.import",
+    "rel": "gsdanmu/ui/icon_tankPlayer.png.import",
+    "md5": "fe6e547a4be712e91e120395270d4c2b",
+    "size": 785
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/icon_wepAWP.png",
+    "rel": "gsdanmu/ui/icon_wepAWP.png",
+    "md5": "68c5e47785db615d71979eb287a00350",
+    "size": 67648
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/icon_wepAWP.png.import",
+    "rel": "gsdanmu/ui/icon_wepAWP.png.import",
+    "md5": "67a91781db95ec0e1b8e361b8ddabce1",
+    "size": 773
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/icon_zip.png",
+    "rel": "gsdanmu/ui/icon_zip.png",
+    "md5": "443ec122960921956f225c028892d099",
+    "size": 419
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/icon_zip.png.import",
+    "rel": "gsdanmu/ui/icon_zip.png.import",
+    "md5": "d8658104b3fc024ff947916a4a623ec9",
+    "size": 764
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/logo_vcderRang.png",
+    "rel": "gsdanmu/ui/logo_vcderRang.png",
+    "md5": "ee7ed5652d62ae5b258a6d4af72cc092",
+    "size": 101560
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/logo_vcderRang.png.import",
+    "rel": "gsdanmu/ui/logo_vcderRang.png.import",
+    "md5": "f5ffa963fc478bacbe899e015f0b4300",
+    "size": 781
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/logo_vcderRangNB.png",
+    "rel": "gsdanmu/ui/logo_vcderRangNB.png",
+    "md5": "8ec60696aef8aa5a254d1964b1709c89",
+    "size": 97708
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/logo_vcderRangNB.png.import",
+    "rel": "gsdanmu/ui/logo_vcderRangNB.png.import",
+    "md5": "5cfc38bb62b207b47be17cceda5ba707",
+    "size": 788
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/role_shop.png",
+    "rel": "gsdanmu/ui/role_shop.png",
+    "md5": "a35b42e71cb33aeac5c4d8c3f77d0cb6",
+    "size": 326
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/role_shop.png.import",
+    "rel": "gsdanmu/ui/role_shop.png.import",
+    "md5": "de6a774e9bd162d16953dca17369d734",
+    "size": 767
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/tx_boomLq.png",
+    "rel": "gsdanmu/ui/tx_boomLq.png",
+    "md5": "1b667013db8188b5ff00e55b65489bcc",
+    "size": 76191
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/tx_boomLq.png.import",
+    "rel": "gsdanmu/ui/tx_boomLq.png.import",
+    "md5": "73af8a5a9911f4d882778b8c7891f59e",
+    "size": 767
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/tx_jgRHit.png",
+    "rel": "gsdanmu/ui/tx_jgRHit.png",
+    "md5": "4c16cddaa38e7c87115f29818ccbf9af",
+    "size": 72651
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/tx_jgRHit.png.import",
+    "rel": "gsdanmu/ui/tx_jgRHit.png.import",
+    "md5": "0da3a78e899ee425cab9167c4e8a24c9",
+    "size": 766
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/tx_quanRed.png",
+    "rel": "gsdanmu/ui/tx_quanRed.png",
+    "md5": "a3094bac41711af8e2b5d4bb4032bc50",
+    "size": 67218
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/tx_quanRed.png.import",
+    "rel": "gsdanmu/ui/tx_quanRed.png.import",
+    "md5": "dca2a3d441c77a2c7075e815a0beb895",
+    "size": 770
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/tx_smokeLq.png",
+    "rel": "gsdanmu/ui/tx_smokeLq.png",
+    "md5": "c509937b78262c6628a2049582eada08",
+    "size": 76060
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/tx_smokeLq.png.import",
+    "rel": "gsdanmu/ui/tx_smokeLq.png.import",
+    "md5": "f06b122e5947f3ed82dfe7741aaf13b9",
+    "size": 770
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/ui_aimzhunXing.png",
+    "rel": "gsdanmu/ui/ui_aimzhunXing.png",
+    "md5": "aabe52a077640bdc1e35cfed0781512b",
+    "size": 163
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/ui_aimzhunXing.png.import",
+    "rel": "gsdanmu/ui/ui_aimzhunXing.png.import",
+    "md5": "e1d5b56c7ed0946cef7fdeaa64218899",
+    "size": 782
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/ui_defDun.png",
+    "rel": "gsdanmu/ui/ui_defDun.png",
+    "md5": "0fa917e26018265c1ed161f55916c9ef",
+    "size": 229
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/ui_defDun.png.import",
+    "rel": "gsdanmu/ui/ui_defDun.png.import",
+    "md5": "d67c059556c426ad041e7f0848648cec",
+    "size": 767
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/ui_defeatedMessage.png",
+    "rel": "gsdanmu/ui/ui_defeatedMessage.png",
+    "md5": "7af15ea69e29a47bfff81688749f8b6e",
+    "size": 53755
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/ui_defeatedMessage.png.import",
+    "rel": "gsdanmu/ui/ui_defeatedMessage.png.import",
+    "md5": "3c46bd513347caa872625ab5ee9a3363",
+    "size": 794
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/ui_ganTanHao.png",
+    "rel": "gsdanmu/ui/ui_ganTanHao.png",
+    "md5": "5404a36d7a3f9ff5f2ca74205263a823",
+    "size": 213
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/ui_ganTanHao.png.import",
+    "rel": "gsdanmu/ui/ui_ganTanHao.png.import",
+    "md5": "20a10cec28bbe4a4dfc3ba09dec7b0af",
+    "size": 776
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/ui_greenQuan.png",
+    "rel": "gsdanmu/ui/ui_greenQuan.png",
+    "md5": "8d583f4e5d879789faf8b0b43a8e9485",
+    "size": 298
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/ui_greenQuan.png.import",
+    "rel": "gsdanmu/ui/ui_greenQuan.png.import",
+    "md5": "06f1f12aaa0815ada99938a1660d3212",
+    "size": 775
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/ui_gzcE.png",
+    "rel": "gsdanmu/ui/ui_gzcE.png",
+    "md5": "b979648deba0e90f7e161ffa3678b350",
+    "size": 421
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/ui_gzcE.png.import",
+    "rel": "gsdanmu/ui/ui_gzcE.png.import",
+    "md5": "6c3cf8c431c8d0add4910245e0201191",
+    "size": 761
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/ui_gzcQ.png",
+    "rel": "gsdanmu/ui/ui_gzcQ.png",
+    "md5": "cb70c8599e35fb8fec9f7ac969bd9445",
+    "size": 476
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/ui_gzcQ.png.import",
+    "rel": "gsdanmu/ui/ui_gzcQ.png.import",
+    "md5": "b4d273c21629aac81f3d8ce7b7cc85e0",
+    "size": 761
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/ui_gzcRm.png",
+    "rel": "gsdanmu/ui/ui_gzcRm.png",
+    "md5": "b7a43be8492100a085692960aee9b86b",
+    "size": 453
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/ui_gzcRm.png.import",
+    "rel": "gsdanmu/ui/ui_gzcRm.png.import",
+    "md5": "264cbef6cf17278f077f7cbc3f038193",
+    "size": 764
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/ui_gzcSp.png",
+    "rel": "gsdanmu/ui/ui_gzcSp.png",
+    "md5": "19f6a895d22d08fd7dfa88f548e6f067",
+    "size": 313
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/ui_gzcSp.png.import",
+    "rel": "gsdanmu/ui/ui_gzcSp.png.import",
+    "md5": "8f6f3167cf745c7fd5e1bd711efd7e69",
+    "size": 763
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/ui_heiKuai.png",
+    "rel": "gsdanmu/ui/ui_heiKuai.png",
+    "md5": "211f311a17363d861cf5aef187827085",
+    "size": 116
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/ui_heiKuai.png.import",
+    "rel": "gsdanmu/ui/ui_heiKuai.png.import",
+    "md5": "5d26109b10dacdfb45557d2ea6afdbbe",
+    "size": 770
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/ui_hitShow.png",
+    "rel": "gsdanmu/ui/ui_hitShow.png",
+    "md5": "287608639209cf32c8b28efdf0ec72bd",
+    "size": 220
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/ui_hitShow.png.import",
+    "rel": "gsdanmu/ui/ui_hitShow.png.import",
+    "md5": "cdc8eade95435821505ee4e58bcbef38",
+    "size": 770
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/ui_hitShow_btnn.png",
+    "rel": "gsdanmu/ui/ui_hitShow_btnn.png",
+    "md5": "385f26d9cf47737bced6696d03a4a843",
+    "size": 225
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/ui_hitShow_btnn.png.import",
+    "rel": "gsdanmu/ui/ui_hitShow_btnn.png.import",
+    "md5": "62c5aecf702e42886ee1b8ac3c7972a2",
+    "size": 785
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/ui_hitShow_btny.png",
+    "rel": "gsdanmu/ui/ui_hitShow_btny.png",
+    "md5": "419a114513666af3927a737d10e2b3c2",
+    "size": 181
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/ui_hitShow_btny.png.import",
+    "rel": "gsdanmu/ui/ui_hitShow_btny.png.import",
+    "md5": "f98a12622d4018696c414e01cf795ba2",
+    "size": 785
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/ui_hongKuai.png",
+    "rel": "gsdanmu/ui/ui_hongKuai.png",
+    "md5": "7919c93f8cdbce33e426486b26f0821a",
+    "size": 121
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/ui_hongKuai.png.import",
+    "rel": "gsdanmu/ui/ui_hongKuai.png.import",
+    "md5": "78b2870a037fa866f370466930362506",
+    "size": 773
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/ui_hongXin.png",
+    "rel": "gsdanmu/ui/ui_hongXin.png",
+    "md5": "e1405954493bd4f6bc54223aee6a4f7d",
+    "size": 276
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/ui_hongXin.png.import",
+    "rel": "gsdanmu/ui/ui_hongXin.png.import",
+    "md5": "c241cf4e5ee98658db7275e685c12f1d",
+    "size": 770
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/ui_huiKuai.png",
+    "rel": "gsdanmu/ui/ui_huiKuai.png",
+    "md5": "176b0a0b3ef9dd5eac2e066e29e713e6",
+    "size": 118
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/ui_huiKuai.png.import",
+    "rel": "gsdanmu/ui/ui_huiKuai.png.import",
+    "md5": "d2514054fb0804919b7753c32bebb6d3",
+    "size": 770
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/ui_noGood.png",
+    "rel": "gsdanmu/ui/ui_noGood.png",
+    "md5": "21e2189cf82474bcafac0568fcaacf27",
+    "size": 241
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/ui_noGood.png.import",
+    "rel": "gsdanmu/ui/ui_noGood.png.import",
+    "md5": "1c445c923b75f29e5345dfd6f5296b69",
+    "size": 767
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/ui_peopenHead.png",
+    "rel": "gsdanmu/ui/ui_peopenHead.png",
+    "md5": "da352370f03dfbbe23a2025e25dc7503",
+    "size": 193
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/ui_peopenHead.png.import",
+    "rel": "gsdanmu/ui/ui_peopenHead.png.import",
+    "md5": "fdbb3a6e73270313a446d98e1c24d253",
+    "size": 779
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/ui_peopleHead.png",
+    "rel": "gsdanmu/ui/ui_peopleHead.png",
+    "md5": "bce39e07625690c9336a8719932e5adb",
+    "size": 208
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/ui_peopleHead.png.import",
+    "rel": "gsdanmu/ui/ui_peopleHead.png.import",
+    "md5": "93e1a9026073083f396da796e9b0e49a",
+    "size": 778
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/ui_poDian.png",
+    "rel": "gsdanmu/ui/ui_poDian.png",
+    "md5": "701a6e1d3cd0a62ca278669721f2b4c5",
+    "size": 142
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/ui_poDian.png.import",
+    "rel": "gsdanmu/ui/ui_poDian.png.import",
+    "md5": "9d9be9a4466e3f51ca8a65461feb560a",
+    "size": 937
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/ui_rocker_ban.png",
+    "rel": "gsdanmu/ui/ui_rocker_ban.png",
+    "md5": "42306b504587c6a21cbdbb6cb9535533",
+    "size": 237
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/ui_rocker_ban.png.import",
+    "rel": "gsdanmu/ui/ui_rocker_ban.png.import",
+    "md5": "4377b8e6bd60fd00aad6fafea5a2614d",
+    "size": 779
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/ui_rocker_gan.png",
+    "rel": "gsdanmu/ui/ui_rocker_gan.png",
+    "md5": "fcc0a33988d69b894df73c7021600a77",
+    "size": 176
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/ui_rocker_gan.png.import",
+    "rel": "gsdanmu/ui/ui_rocker_gan.png.import",
+    "md5": "9d2171ebf86156f779e7d0d8456ed0e7",
+    "size": 779
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/ui_shop.png",
+    "rel": "gsdanmu/ui/ui_shop.png",
+    "md5": "f1d7f135be2d7118f4ad6fb7966dffe0",
+    "size": 391
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/ui_shop.png.import",
+    "rel": "gsdanmu/ui/ui_shop.png.import",
+    "md5": "48e8da52063b10c764143588c5559335",
+    "size": 761
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/ui_skill_gzcGd.png",
+    "rel": "gsdanmu/ui/ui_skill_gzcGd.png",
+    "md5": "ddc69e398b6545e4be4b342a05505ade",
+    "size": 372
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/ui_skill_gzcGd.png.import",
+    "rel": "gsdanmu/ui/ui_skill_gzcGd.png.import",
+    "md5": "1ca61d3901bba3d4020fd921682345dc",
+    "size": 782
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/ui_victoryMessage.png",
+    "rel": "gsdanmu/ui/ui_victoryMessage.png",
+    "md5": "898387b075598cd30afbe7ada0a426c5",
+    "size": 65273
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/ui_victoryMessage.png.import",
+    "rel": "gsdanmu/ui/ui_victoryMessage.png.import",
+    "md5": "02edc483d5693624c25139bed16c579c",
+    "size": 790
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/ui_wepGoods.png",
+    "rel": "gsdanmu/ui/ui_wepGoods.png",
+    "md5": "b33eb1238ea58db2f82dac3fd0a71c4a",
+    "size": 302
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/ui_wepGoods.png.import",
+    "rel": "gsdanmu/ui/ui_wepGoods.png.import",
+    "md5": "eb9af504db2fa9d0599e15c712c30c14",
+    "size": 773
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/ui_zhunxing.png",
+    "rel": "gsdanmu/ui/ui_zhunxing.png",
+    "md5": "13fa7292aef682c10bea15e9ee5a82de",
+    "size": 150
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/ui_zhunxing.png.import",
+    "rel": "gsdanmu/ui/ui_zhunxing.png.import",
+    "md5": "f923981ec8a2836dc5431b019616daf0",
+    "size": 773
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/wep_folder.png",
+    "rel": "gsdanmu/ui/wep_folder.png",
+    "md5": "f8e2c90941bf200bb260a924b81ec2f0",
+    "size": 181
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/wep_folder.png.import",
+    "rel": "gsdanmu/ui/wep_folder.png.import",
+    "md5": "56d96b7d541a65abe68fce4d5d7c57bb",
+    "size": 770
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/触屏选项.png",
+    "rel": "gsdanmu/ui/触屏选项.png",
+    "md5": "35d8dfc2c04d3c2717f604be6280162c",
+    "size": 33509
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/触屏选项.png.import",
+    "rel": "gsdanmu/ui/触屏选项.png.import",
+    "md5": "e2f3a158b7fe3d8f60e7072163c486a0",
+    "size": 945
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/键鼠选项.png",
+    "rel": "gsdanmu/ui/键鼠选项.png",
+    "md5": "5e362b6eba04312d6a49deeb2ce7474c",
+    "size": 23255
+   },
+   {
+    "src": "gsdanmu/素材传输/sc/ui/键鼠选项.png.import",
+    "rel": "gsdanmu/ui/键鼠选项.png.import",
+    "md5": "344cb3e443fb4867ff8f62a6b170c7c5",
+    "size": 946
+   }
+  ],
+  "other_files": [
+   "素材/shoji.mp3",
+   "素材/shoji_1.mp3",
+   "素材/other/左轮手枪.mp3",
+   "素材/other/屏保/win11图标/屏幕截图 2024-09-29 183325.png",
+   "素材/other/屏保/win11娘/屏幕截图 2024-09-29 071114.png",
+   "素材/other/屏保/win11娘/屏幕截图 2024-10-06 133647.png"
+  ]
+ }
+}

@@ -1,9 +1,8 @@
 # -*- coding: utf-8 -*-
 """合并分类结果 -> 规范化命名 -> 冲突处理 -> 生成映射预览 CSV / 统计 / HTML 预览"""
 import os, json, re, csv, collections, html
+from config import BASE, OUT
 
-BASE = r"C:\asset\old\Pixel Studio"
-OUT = r"C:\asset\old\_ps_organize"
 CLS = os.path.join(OUT, 'classify')
 
 CATS = ['角色', '武器装备', '杂项道具', '植物或建筑', '特效或子弹', '界面']

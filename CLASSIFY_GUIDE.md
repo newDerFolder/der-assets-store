@@ -36,7 +36,7 @@
 
 ## 四、输出格式
 
-对每张分配的 sheet，输出一个 JSON 数组写入 `C:\asset\old\_ps_organize\classify\<sheet名>.json`（如 `sheet_01.json`），每条对应一格：
+对每张分配的 sheet，输出一个 JSON 数组写入 `C:\project\der-assets-store\classify\<sheet名>.json`（如 `sheet_01.json`），每条对应一格：
 
 ```json
 [

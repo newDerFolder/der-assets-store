@@ -1,0 +1,16 @@
+[gd_scene load_steps=2 format=3 uid="uid://bqioihvr2p8en"]
+
+[sub_resource type="GDScript" id="GDScript_1gmwe"]
+script/source = "extends Button
+
+@export var setL=\"\" 
+
+func _pressed() -> void:
+	TranslationServer.set_locale(setL)
+	GameData.language=setL
+"
+
+[node name="LanguageSetBtn" type="Button"]
+theme_override_font_sizes/font_size = 50
+text = "English"
+script = SubResource("GDScript_1gmwe")

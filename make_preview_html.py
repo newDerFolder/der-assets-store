@@ -2,9 +2,9 @@
 """生成可在浏览器打开的预览 HTML：按新分类展示 缩略图 + 旧路径 -> 新文件名"""
 import os, json, html, collections
 from PIL import Image, ImageDraw
+from config import BASE, OUT
 
-BASE = r"C:\asset\old\Pixel Studio"
-OUT = r"C:\asset\old\_ps_organize"
+ASSET_REL = os.path.relpath(BASE, OUT).replace(os.sep, '/')
 THUMB_DIR = os.path.join(OUT, 'thumbs')
 os.makedirs(THUMB_DIR, exist_ok=True)
 
@@ -55,6 +55,7 @@ def card(o):
     badge = {'high': '', 'medium': '<span class="b med">?</span>', 'low': '<span class="b low">!</span>'}[o['conf']]
     desc = html.escape(o['desc'])
     newrel = html.escape(o['cat'] + '/' + o['new_fn'])
+    newrel_raw = html.escape(o['new_rel'])
     oldrel = html.escape(o['old_rel'])
     changed = o['old_rel'] != o['new_rel']
     return f'''<div class="card {conf_cls}" data-s="{html.escape((o['new_fn'] + ' ' + o['old_rel'] + ' ' + o['desc']).lower())}">
@@ -63,7 +64,7 @@ def card(o):
 <div class="old" title="{oldrel}">{'↪ ' if changed else ''}{oldrel}</div>
 <div class="meta">{o['width']}×{o['height']}{' · GIF'+str(o['n_frames']) if o['is_animated'] else ''} · {o['id']}</div>
 <div class="desc">{desc}</div>
-<a class="orig" href="../Pixel Studio/{oldrel}" target="_blank">原图</a>
+<a class="orig" href="{ASSET_REL}/{newrel_raw}" target="_blank">原图</a>
 </div>'''
 
 by = collections.defaultdict(list)

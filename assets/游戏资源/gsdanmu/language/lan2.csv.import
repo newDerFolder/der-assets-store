@@ -1,0 +1,17 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://d0p0amswrnsjw"
+
+[deps]
+
+files=["res://sc/language/lan2.en.translation", "res://sc/language/lan2.zh.translation", "res://sc/language/lan2.ja.translation", "res://sc/language/lan2.ko.translation", "res://sc/language/lan2.ru.translation", "res://sc/language/lan2.de.translation"]
+
+source_file="res://sc/language/lan2.csv"
+dest_files=["res://sc/language/lan2.en.translation", "res://sc/language/lan2.zh.translation", "res://sc/language/lan2.ja.translation", "res://sc/language/lan2.ko.translation", "res://sc/language/lan2.ru.translation", "res://sc/language/lan2.de.translation"]
+
+[params]
+
+compress=true
+delimiter=0

@@ -4,9 +4,8 @@
       python apply_rename.py --dry-run  # 仅校验不执行
 """
 import os, sys, json, csv, collections, shutil
+from config import BASE, OUT
 
-BASE = r"C:\asset\old\Pixel Studio"
-OUT = r"C:\asset\old\_ps_organize"
 
 def main():
     dry = '--dry-run' in sys.argv
@@ -65,7 +64,7 @@ def main():
     rollback_src = r'''# -*- coding: utf-8 -*-
 """一键回滚：把 整理后路径 还原回 整理前路径（从 applied_moves.csv 读取）"""
 import os, csv, sys
-BASE = r"C:\asset\old\Pixel Studio"
+from config import BASE, OUT
 HERE = os.path.dirname(os.path.abspath(__file__))
 rows = list(csv.DictReader(open(os.path.join(HERE, 'applied_moves.csv'), encoding='utf-8-sig')))
 if '--dry-run' in sys.argv:

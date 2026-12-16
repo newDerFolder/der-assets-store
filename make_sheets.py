@@ -1,9 +1,8 @@
 # -*- coding: utf-8 -*-
 import os, json, re, math
 from PIL import Image, ImageDraw, ImageFont
+from config import BASE, OUT
 
-BASE = r"C:\asset\old\Pixel Studio"
-OUT = r"C:\asset\old\_ps_organize"
 SHEET_DIR = os.path.join(OUT, 'sheets')
 os.makedirs(SHEET_DIR, exist_ok=True)
 
