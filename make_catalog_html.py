@@ -8,8 +8,8 @@ ASSET_REL = os.path.relpath(BASE, OUT).replace(os.sep, '/')
 THUMB_DIR = os.path.join(OUT, 'thumbs')
 os.makedirs(THUMB_DIR, exist_ok=True)
 
-CAT_ORDER = ['角色', '武器装备', '杂项道具', '植物或建筑', '特效或子弹', '界面']
-CAT_COLOR = {'角色': '#4a7', '武器装备': '#c55', '杂项道具': '#c92', '植物或建筑': '#2a5', '特效或子弹': '#a5c', '界面': '#48c'}
+CAT_ORDER = ['角色', '武器装备', '杂项道具', '植物或建筑', '特效或子弹', '界面', '音频']
+CAT_COLOR = {'角色': '#4a7', '武器装备': '#c55', '杂项道具': '#c92', '植物或建筑': '#2a5', '特效或子弹': '#a5c', '界面': '#48c', '音频': '#16a085'}
 
 rows = json.load(open(os.path.join(OUT, 'mapping_final.json'), encoding='utf-8'))
 for o in rows:
@@ -17,7 +17,15 @@ for o in rows:
 new_entries = json.load(open(os.path.join(OUT, 'ingest_mapping.json'), encoding='utf-8'))['new_entries']
 for o in new_entries:
     o['origin'] = o.get('source_group', '')
-rows = rows + new_entries
+audio_path = os.path.join(OUT, 'audio_mapping.json')
+audio_entries = []
+if os.path.exists(audio_path):
+    audio_entries = json.load(open(audio_path, encoding='utf-8'))['new_entries']
+    for o in audio_entries:
+        o['origin'] = o.get('source_group', '')
+rows = rows + new_entries + audio_entries
+n_img = sum(1 for o in rows if o['cat'] != '音频')
+n_aud = sum(1 for o in rows if o['cat'] == '音频')
 
 
 def make_checker(size, sq=8):
@@ -59,7 +67,8 @@ def make_thumb(o):
 
 
 for o in rows:
-    make_thumb(o)
+    if o['cat'] != '音频':
+        make_thumb(o)
 
 
 FOLDER_LABEL = {'ROOT': '根目录'}
@@ -73,9 +82,43 @@ def source_text(o):
     sg = o.get('origin', '')
     if sg == 'gsdanmu':
         return 'gsdanmu · 根目录散图'
+    if sg == '素材':
+        return '素材 · 根目录'
     if sg:
         return sg.replace('/', ' · ')
     return '未知'
+
+
+def human_size(n):
+    if n is None:
+        return ''
+    if n < 1024:
+        return f'{n} B'
+    if n < 1024 * 1024:
+        return f'{n / 1024:.0f} KB'
+    return f'{n / 1024 / 1024:.2f} MB'
+
+
+def acard(o):
+    desc = html.escape(o['desc'])
+    newrel_raw = html.escape(o['new_rel'])
+    oldrel = html.escape(o['old_rel'])
+    origin = html.escape(o.get('origin', ''))
+    date = o.get('date_guess') or ''
+    src = source_text(o)
+    search = (o['new_fn'] + ' ' + o['old_rel'] + ' ' + o['desc'] + ' ' + origin + ' ' + date + ' ' + src + ' 音频 mp3').lower()
+    date_html = f'<div class="meta dt" title="推测日期（文件修改时间）">时间：{html.escape(date)}</div>' if date else '<div class="meta dt">时间：—</div>'
+    return f'''<div class="card conf-high audio" data-s="{html.escape(search)}">
+<div class="th aud">🎵</div>
+<div class="nm" title="{desc}">{html.escape(o['new_fn'])}</div>
+<div class="old" title="{oldrel}">{oldrel}</div>
+<div class="meta">mp3 · {human_size(o.get('size_bytes'))} · {o['id']}</div>
+{date_html}
+<div class="meta src" title="{html.escape(src)}">来源：{html.escape(src)}</div>
+<div class="desc">{desc}</div>
+<audio controls preload="none" src="{ASSET_REL}/{newrel_raw}"></audio>
+<a class="orig" href="{ASSET_REL}/{newrel_raw}" target="_blank">打开音频</a>
+</div>'''
 
 
 def card(o):
@@ -107,6 +150,7 @@ for o in rows:
     by[o['cat']].append(o)
 
 stats = {c: len(by[c]) for c in CAT_ORDER}
+n_img = sum(1 for o in rows if o['cat'] != '音频')
 total = len(rows)
 parts = []
 parts.append('''<!doctype html><html lang="zh"><head><meta charset="utf-8">
@@ -123,11 +167,14 @@ header p{margin:0;color:#aab;font-size:13px}
 details{margin:16px 24px;background:#fff;border-radius:10px;box-shadow:0 1px 3px rgba(0,0,0,.08);overflow:hidden}
 summary{cursor:pointer;padding:12px 16px;font-weight:700;font-size:16px;border-left:6px solid #888}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:10px;padding:12px 16px 18px}
+.grid.aud{grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
 .card{background:#fafafa;border:1px solid #e3e3e3;border-radius:8px;padding:8px;font-size:12px;position:relative}
 .card.conf-low{border-color:#e44;background:#fff6f6}
 .card.conf-medium{border-color:#e9b44c}
+.card.audio audio{width:100%%;height:34px;margin-top:6px;display:block}
 .th{text-align:center;background:#fff;border-radius:6px;overflow:hidden}
 .th img{display:block;margin:0 auto}
+.th.aud{font-size:34px;line-height:112px;height:112px;background:#eef7f5;color:#16a085}
 .nm{font-weight:700;font-size:12.5px;margin-top:5px;word-break:break-all;line-height:1.35;color:#113}
 .old{color:#777;font-size:11px;word-break:break-all;margin-top:2px;line-height:1.3}
 .meta{color:#999;font-size:10.5px;margin-top:2px}
@@ -139,10 +186,10 @@ summary{cursor:pointer;padding:12px 16px;font-weight:700;font-size:16px;border-l
 a.orig{display:inline-block;margin-top:4px;font-size:11px;color:#48c;text-decoration:none}
 .hidden{display:none!important}
 </style></head><body>
-<header><h1>素材分类总览（共 %d 张）</h1>
-<p>按分类分组 · 卡片显示：新文件名（粗体）/ 原路径（灰）/ 尺寸 / 时间（推测日期）/ 来源（原目录或项目）/ 描述 · 红框=低置信度，黄框=中置信度 · 点“原图”可看 assets/ 内原图</p></header>
-<div class="controls"><input id="q" placeholder="搜索：新名 / 原路径 / 描述 / 来源 / 时间（如 2025-08）...">
-<div class="sum">''' % total)
+<header><h1>素材分类总览（共 %d 个素材：%d 张图片 + %d 个音频）</h1>
+<p>按分类分组 · 卡片显示：新文件名（粗体）/ 原路径（灰）/ 尺寸 / 时间（推测日期）/ 来源（原目录或项目）/ 描述 · 红框=低置信度，黄框=中置信度 · 点“原图”可看 assets/ 内原图 · 音频分类可直接在页面内试听</p></header>
+<div class="controls"><input id="q" placeholder="搜索：新名 / 原路径 / 描述 / 来源 / 时间（如 2025-08）/ 音频...">
+<div class="sum">''' % (total, n_img, n_aud))
 
 for c in CAT_ORDER:
     parts.append(f'<a href="#cat-{CAT_ORDER.index(c)}" style="background:{CAT_COLOR[c]}">{c} {stats[c]}</a>')
@@ -150,8 +197,12 @@ parts.append('</div></div>')
 
 for i, c in enumerate(CAT_ORDER):
     lst = sorted(by[c], key=lambda o: o['new_fn'].lower())
-    parts.append(f'<details open id="cat-{i}" style="--c:{CAT_COLOR[c]}"><summary style="border-left-color:{CAT_COLOR[c]}">{c}（{len(lst)}）</summary><div class="grid">')
-    parts.extend(card(o) for o in lst)
+    if c == '音频':
+        parts.append(f'<details open id="cat-{i}" style="--c:{CAT_COLOR[c]}"><summary style="border-left-color:{CAT_COLOR[c]}">{c}（{len(lst)}）</summary><div class="grid aud">')
+        parts.extend(acard(o) for o in lst)
+    else:
+        parts.append(f'<details open id="cat-{i}" style="--c:{CAT_COLOR[c]}"><summary style="border-left-color:{CAT_COLOR[c]}">{c}（{len(lst)}）</summary><div class="grid">')
+        parts.extend(card(o) for o in lst)
     parts.append('</div></details>')
 
 parts.append('''<script>

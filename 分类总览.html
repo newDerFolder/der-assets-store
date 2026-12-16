@@ -12,11 +12,14 @@ header p{margin:0;color:#aab;font-size:13px}
 details{margin:16px 24px;background:#fff;border-radius:10px;box-shadow:0 1px 3px rgba(0,0,0,.08);overflow:hidden}
 summary{cursor:pointer;padding:12px 16px;font-weight:700;font-size:16px;border-left:6px solid #888}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:10px;padding:12px 16px 18px}
+.grid.aud{grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
 .card{background:#fafafa;border:1px solid #e3e3e3;border-radius:8px;padding:8px;font-size:12px;position:relative}
 .card.conf-low{border-color:#e44;background:#fff6f6}
 .card.conf-medium{border-color:#e9b44c}
+.card.audio audio{width:100%;height:34px;margin-top:6px;display:block}
 .th{text-align:center;background:#fff;border-radius:6px;overflow:hidden}
 .th img{display:block;margin:0 auto}
+.th.aud{font-size:34px;line-height:112px;height:112px;background:#eef7f5;color:#16a085}
 .nm{font-weight:700;font-size:12.5px;margin-top:5px;word-break:break-all;line-height:1.35;color:#113}
 .old{color:#777;font-size:11px;word-break:break-all;margin-top:2px;line-height:1.3}
 .meta{color:#999;font-size:10.5px;margin-top:2px}
@@ -28,9 +31,9 @@ summary{cursor:pointer;padding:12px 16px;font-weight:700;font-size:16px;border-l
 a.orig{display:inline-block;margin-top:4px;font-size:11px;color:#48c;text-decoration:none}
 .hidden{display:none!important}
 </style></head><body>
-<header><h1>素材分类总览（共 2263 张）</h1>
-<p>按分类分组 · 卡片显示：新文件名（粗体）/ 原路径（灰）/ 尺寸 / 时间（推测日期）/ 来源（原目录或项目）/ 描述 · 红框=低置信度，黄框=中置信度 · 点“原图”可看 assets/ 内原图</p></header>
-<div class="controls"><input id="q" placeholder="搜索：新名 / 原路径 / 描述 / 来源 / 时间（如 2025-08）...">
+<header><h1>素材分类总览（共 2277 个素材：2263 张图片 + 14 个音频）</h1>
+<p>按分类分组 · 卡片显示：新文件名（粗体）/ 原路径（灰）/ 尺寸 / 时间（推测日期）/ 来源（原目录或项目）/ 描述 · 红框=低置信度，黄框=中置信度 · 点“原图”可看 assets/ 内原图 · 音频分类可直接在页面内试听</p></header>
+<div class="controls"><input id="q" placeholder="搜索：新名 / 原路径 / 描述 / 来源 / 时间（如 2025-08）/ 音频...">
 <div class="sum">
 <a href="#cat-0" style="background:#4a7">角色 538</a>
 <a href="#cat-1" style="background:#c55">武器装备 402</a>
@@ -38,6 +41,7 @@ a.orig{display:inline-block;margin-top:4px;font-size:11px;color:#48c;text-decora
 <a href="#cat-3" style="background:#2a5">植物或建筑 159</a>
 <a href="#cat-4" style="background:#a5c">特效或子弹 97</a>
 <a href="#cat-5" style="background:#48c">界面 857</a>
+<a href="#cat-6" style="background:#16a085">音频 14</a>
 </div></div>
 <details open id="cat-0" style="--c:#4a7"><summary style="border-left-color:#4a7">角色（538）</summary><div class="grid">
 <div class="card conf-high" data-s="角色_三原色皮肤人_黑皮肤.png 三原色皮肤黑种人.png 黑皮肤像素角色，穿红黄蓝三原色条纹上衣和短裤 pixel studio 2026-08-16 19:48:41 pixel studio · 原目录：根目录">
@@ -22679,6 +22683,162 @@ a.orig{display:inline-block;margin-top:4px;font-size:11px;color:#48c;text-decora
 <div class="meta src" title="Pixel Studio · 原目录：界面">来源：Pixel Studio · 原目录：界面</div>
 <div class="desc">深灰色八齿齿轮环，中心镂空透明，像设置图标</div>
 <a class="orig" href="assets/界面/界面_齿轮_深灰.png" target="_blank">原图</a>
+</div>
+</div></details>
+<details open id="cat-6" style="--c:#16a085"><summary style="border-left-color:#16a085">音频（14）</summary><div class="grid aud">
+<div class="card conf-high audio" data-s="emoji2boss战.mp3 音乐/原创/emoji2boss战.mp3 原创配乐：emoji2 boss 战 音乐/原创 2026-08-16 19:57:20 音乐 · 原创 音频 mp3">
+<div class="th aud">🎵</div>
+<div class="nm" title="原创配乐：emoji2 Boss 战">emoji2boss战.mp3</div>
+<div class="old" title="音乐/原创/emoji2boss战.mp3">音乐/原创/emoji2boss战.mp3</div>
+<div class="meta">mp3 · 1.02 MB · AU004</div>
+<div class="meta dt" title="推测日期（文件修改时间）">时间：2026-08-16 19:57:20</div>
+<div class="meta src" title="音乐 · 原创">来源：音乐 · 原创</div>
+<div class="desc">原创配乐：emoji2 Boss 战</div>
+<audio controls preload="none" src="assets/音频/emoji2boss战.mp3"></audio>
+<a class="orig" href="assets/音频/emoji2boss战.mp3" target="_blank">打开音频</a>
+</div>
+<div class="card conf-high audio" data-s="emoji2主题曲.mp3 音乐/原创/emoji2主题曲.mp3 原创配乐：emoji2 主题曲 音乐/原创 2026-08-16 19:57:20 音乐 · 原创 音频 mp3">
+<div class="th aud">🎵</div>
+<div class="nm" title="原创配乐：emoji2 主题曲">emoji2主题曲.mp3</div>
+<div class="old" title="音乐/原创/emoji2主题曲.mp3">音乐/原创/emoji2主题曲.mp3</div>
+<div class="meta">mp3 · 1.90 MB · AU005</div>
+<div class="meta dt" title="推测日期（文件修改时间）">时间：2026-08-16 19:57:20</div>
+<div class="meta src" title="音乐 · 原创">来源：音乐 · 原创</div>
+<div class="desc">原创配乐：emoji2 主题曲</div>
+<audio controls preload="none" src="assets/音频/emoji2主题曲.mp3"></audio>
+<a class="orig" href="assets/音频/emoji2主题曲.mp3" target="_blank">打开音频</a>
+</div>
+<div class="card conf-high audio" data-s="emoji2探索.mp3 音乐/原创/emoji2探索.mp3 原创配乐：emoji2 探索 音乐/原创 2026-08-16 19:57:19 音乐 · 原创 音频 mp3">
+<div class="th aud">🎵</div>
+<div class="nm" title="原创配乐：emoji2 探索">emoji2探索.mp3</div>
+<div class="old" title="音乐/原创/emoji2探索.mp3">音乐/原创/emoji2探索.mp3</div>
+<div class="meta">mp3 · 347 KB · AU006</div>
+<div class="meta dt" title="推测日期（文件修改时间）">时间：2026-08-16 19:57:19</div>
+<div class="meta src" title="音乐 · 原创">来源：音乐 · 原创</div>
+<div class="desc">原创配乐：emoji2 探索</div>
+<audio controls preload="none" src="assets/音频/emoji2探索.mp3"></audio>
+<a class="orig" href="assets/音频/emoji2探索.mp3" target="_blank">打开音频</a>
+</div>
+<div class="card conf-high audio" data-s="shoji.mp3 素材/shoji.mp3 音频文件 shoji（素材根目录，保留原名） 素材 2026-08-16 19:53:54 素材 · 根目录 音频 mp3">
+<div class="th aud">🎵</div>
+<div class="nm" title="音频文件 shoji（素材根目录，保留原名）">shoji.mp3</div>
+<div class="old" title="素材/shoji.mp3">素材/shoji.mp3</div>
+<div class="meta">mp3 · 17 KB · AU001</div>
+<div class="meta dt" title="推测日期（文件修改时间）">时间：2026-08-16 19:53:54</div>
+<div class="meta src" title="素材 · 根目录">来源：素材 · 根目录</div>
+<div class="desc">音频文件 shoji（素材根目录，保留原名）</div>
+<audio controls preload="none" src="assets/音频/shoji.mp3"></audio>
+<a class="orig" href="assets/音频/shoji.mp3" target="_blank">打开音频</a>
+</div>
+<div class="card conf-high audio" data-s="shoji_1.mp3 素材/shoji_1.mp3 音频文件 shoji_1（素材根目录，保留原名） 素材 2026-08-16 19:53:54 素材 · 根目录 音频 mp3">
+<div class="th aud">🎵</div>
+<div class="nm" title="音频文件 shoji_1（素材根目录，保留原名）">shoji_1.mp3</div>
+<div class="old" title="素材/shoji_1.mp3">素材/shoji_1.mp3</div>
+<div class="meta">mp3 · 17 KB · AU002</div>
+<div class="meta dt" title="推测日期（文件修改时间）">时间：2026-08-16 19:53:54</div>
+<div class="meta src" title="素材 · 根目录">来源：素材 · 根目录</div>
+<div class="desc">音频文件 shoji_1（素材根目录，保留原名）</div>
+<audio controls preload="none" src="assets/音频/shoji_1.mp3"></audio>
+<a class="orig" href="assets/音频/shoji_1.mp3" target="_blank">打开音频</a>
+</div>
+<div class="card conf-high audio" data-s="在线主题曲.mp3 音乐/原创/在线主题曲.mp3 原创配乐：在线主题曲 音乐/原创 2026-08-16 19:57:21 音乐 · 原创 音频 mp3">
+<div class="th aud">🎵</div>
+<div class="nm" title="原创配乐：在线主题曲">在线主题曲.mp3</div>
+<div class="old" title="音乐/原创/在线主题曲.mp3">音乐/原创/在线主题曲.mp3</div>
+<div class="meta">mp3 · 521 KB · AU007</div>
+<div class="meta dt" title="推测日期（文件修改时间）">时间：2026-08-16 19:57:21</div>
+<div class="meta src" title="音乐 · 原创">来源：音乐 · 原创</div>
+<div class="desc">原创配乐：在线主题曲</div>
+<audio controls preload="none" src="assets/音频/在线主题曲.mp3"></audio>
+<a class="orig" href="assets/音频/在线主题曲.mp3" target="_blank">打开音频</a>
+</div>
+<div class="card conf-high audio" data-s="左轮手枪.mp3 素材/other/左轮手枪.mp3 音效：左轮手枪（素材/other） 素材/other 2026-08-16 19:54:33 素材 · other 音频 mp3">
+<div class="th aud">🎵</div>
+<div class="nm" title="音效：左轮手枪（素材/other）">左轮手枪.mp3</div>
+<div class="old" title="素材/other/左轮手枪.mp3">素材/other/左轮手枪.mp3</div>
+<div class="meta">mp3 · 48 KB · AU003</div>
+<div class="meta dt" title="推测日期（文件修改时间）">时间：2026-08-16 19:54:33</div>
+<div class="meta src" title="素材 · other">来源：素材 · other</div>
+<div class="desc">音效：左轮手枪（素材/other）</div>
+<audio controls preload="none" src="assets/音频/左轮手枪.mp3"></audio>
+<a class="orig" href="assets/音频/左轮手枪.mp3" target="_blank">打开音频</a>
+</div>
+<div class="card conf-high audio" data-s="战斗小队主题曲.mp3 音乐/原创/战斗小队主题曲.mp3 原创配乐：战斗小队 主题曲 音乐/原创 2026-08-16 19:57:20 音乐 · 原创 音频 mp3">
+<div class="th aud">🎵</div>
+<div class="nm" title="原创配乐：战斗小队 主题曲">战斗小队主题曲.mp3</div>
+<div class="old" title="音乐/原创/战斗小队主题曲.mp3">音乐/原创/战斗小队主题曲.mp3</div>
+<div class="meta">mp3 · 1.02 MB · AU008</div>
+<div class="meta dt" title="推测日期（文件修改时间）">时间：2026-08-16 19:57:20</div>
+<div class="meta src" title="音乐 · 原创">来源：音乐 · 原创</div>
+<div class="desc">原创配乐：战斗小队 主题曲</div>
+<audio controls preload="none" src="assets/音频/战斗小队主题曲.mp3"></audio>
+<a class="orig" href="assets/音频/战斗小队主题曲.mp3" target="_blank">打开音频</a>
+</div>
+<div class="card conf-high audio" data-s="战斗小队森林.mp3 音乐/原创/战斗小队森林.mp3 原创配乐：战斗小队 森林场景 音乐/原创 2026-08-16 19:57:20 音乐 · 原创 音频 mp3">
+<div class="th aud">🎵</div>
+<div class="nm" title="原创配乐：战斗小队 森林场景">战斗小队森林.mp3</div>
+<div class="old" title="音乐/原创/战斗小队森林.mp3">音乐/原创/战斗小队森林.mp3</div>
+<div class="meta">mp3 · 600 KB · AU009</div>
+<div class="meta dt" title="推测日期（文件修改时间）">时间：2026-08-16 19:57:20</div>
+<div class="meta src" title="音乐 · 原创">来源：音乐 · 原创</div>
+<div class="desc">原创配乐：战斗小队 森林场景</div>
+<audio controls preload="none" src="assets/音频/战斗小队森林.mp3"></audio>
+<a class="orig" href="assets/音频/战斗小队森林.mp3" target="_blank">打开音频</a>
+</div>
+<div class="card conf-high audio" data-s="战斗小队矿洞.mp3 音乐/原创/战斗小队矿洞.mp3 原创配乐：战斗小队 矿洞场景 音乐/原创 2026-08-16 19:57:20 音乐 · 原创 音频 mp3">
+<div class="th aud">🎵</div>
+<div class="nm" title="原创配乐：战斗小队 矿洞场景">战斗小队矿洞.mp3</div>
+<div class="old" title="音乐/原创/战斗小队矿洞.mp3">音乐/原创/战斗小队矿洞.mp3</div>
+<div class="meta">mp3 · 979 KB · AU010</div>
+<div class="meta dt" title="推测日期（文件修改时间）">时间：2026-08-16 19:57:20</div>
+<div class="meta src" title="音乐 · 原创">来源：音乐 · 原创</div>
+<div class="desc">原创配乐：战斗小队 矿洞场景</div>
+<audio controls preload="none" src="assets/音频/战斗小队矿洞.mp3"></audio>
+<a class="orig" href="assets/音频/战斗小队矿洞.mp3" target="_blank">打开音频</a>
+</div>
+<div class="card conf-high audio" data-s="战斗小队致幻.mp3 音乐/原创/战斗小队致幻.mp3 原创配乐：战斗小队 致幻场景 音乐/原创 2026-08-16 19:57:21 音乐 · 原创 音频 mp3">
+<div class="th aud">🎵</div>
+<div class="nm" title="原创配乐：战斗小队 致幻场景">战斗小队致幻.mp3</div>
+<div class="old" title="音乐/原创/战斗小队致幻.mp3">音乐/原创/战斗小队致幻.mp3</div>
+<div class="meta">mp3 · 941 KB · AU011</div>
+<div class="meta dt" title="推测日期（文件修改时间）">时间：2026-08-16 19:57:21</div>
+<div class="meta src" title="音乐 · 原创">来源：音乐 · 原创</div>
+<div class="desc">原创配乐：战斗小队 致幻场景</div>
+<audio controls preload="none" src="assets/音频/战斗小队致幻.mp3"></audio>
+<a class="orig" href="assets/音频/战斗小队致幻.mp3" target="_blank">打开音频</a>
+</div>
+<div class="card conf-high audio" data-s="暗轮新月主题曲.mp3 音乐/原创/暗轮新月主题曲.mp3 原创配乐：暗轮新月 主题曲 音乐/原创 2026-08-16 19:57:19 音乐 · 原创 音频 mp3">
+<div class="th aud">🎵</div>
+<div class="nm" title="原创配乐：暗轮新月 主题曲">暗轮新月主题曲.mp3</div>
+<div class="old" title="音乐/原创/暗轮新月主题曲.mp3">音乐/原创/暗轮新月主题曲.mp3</div>
+<div class="meta">mp3 · 1.28 MB · AU012</div>
+<div class="meta dt" title="推测日期（文件修改时间）">时间：2026-08-16 19:57:19</div>
+<div class="meta src" title="音乐 · 原创">来源：音乐 · 原创</div>
+<div class="desc">原创配乐：暗轮新月 主题曲</div>
+<audio controls preload="none" src="assets/音频/暗轮新月主题曲.mp3"></audio>
+<a class="orig" href="assets/音频/暗轮新月主题曲.mp3" target="_blank">打开音频</a>
+</div>
+<div class="card conf-high audio" data-s="种植园与火枪_工业区.mp3 音乐/原创/种植园与火枪_工业区.mp3 原创配乐：种植园与火枪 工业区 音乐/原创 2026-08-16 19:57:21 音乐 · 原创 音频 mp3">
+<div class="th aud">🎵</div>
+<div class="nm" title="原创配乐：种植园与火枪 工业区">种植园与火枪_工业区.mp3</div>
+<div class="old" title="音乐/原创/种植园与火枪_工业区.mp3">音乐/原创/种植园与火枪_工业区.mp3</div>
+<div class="meta">mp3 · 952 KB · AU013</div>
+<div class="meta dt" title="推测日期（文件修改时间）">时间：2026-08-16 19:57:21</div>
+<div class="meta src" title="音乐 · 原创">来源：音乐 · 原创</div>
+<div class="desc">原创配乐：种植园与火枪 工业区</div>
+<audio controls preload="none" src="assets/音频/种植园与火枪_工业区.mp3"></audio>
+<a class="orig" href="assets/音频/种植园与火枪_工业区.mp3" target="_blank">打开音频</a>
+</div>
+<div class="card conf-high audio" data-s="种植园与火枪_战斗.mp3 音乐/原创/种植园与火枪_战斗.mp3 原创配乐：种植园与火枪 战斗 音乐/原创 2026-08-16 19:57:21 音乐 · 原创 音频 mp3">
+<div class="th aud">🎵</div>
+<div class="nm" title="原创配乐：种植园与火枪 战斗">种植园与火枪_战斗.mp3</div>
+<div class="old" title="音乐/原创/种植园与火枪_战斗.mp3">音乐/原创/种植园与火枪_战斗.mp3</div>
+<div class="meta">mp3 · 1.26 MB · AU014</div>
+<div class="meta dt" title="推测日期（文件修改时间）">时间：2026-08-16 19:57:21</div>
+<div class="meta src" title="音乐 · 原创">来源：音乐 · 原创</div>
+<div class="desc">原创配乐：种植园与火枪 战斗</div>
+<audio controls preload="none" src="assets/音频/种植园与火枪_战斗.mp3"></audio>
+<a class="orig" href="assets/音频/种植园与火枪_战斗.mp3" target="_blank">打开音频</a>
 </div>
 </div></details>
 <script>

@@ -57,7 +57,7 @@ def other_rel(src_rel):
     if src_rel.startswith('素材/other/屏保/'):
         return '其他/屏保/' + src_rel[len('素材/other/屏保/'):]
     if src_rel.endswith('.mp3'):
-        return '其他/音频/' + os.path.basename(src_rel)
+        return '音频/' + os.path.basename(src_rel)
     raise ValueError(src_rel)
 
 
@@ -92,7 +92,14 @@ for it in inv['keep_project']['gsdanmu_sc']:
     moves.append((it['src'], dst_rel, 'move'))
 # C. 素材 其他保留
 for src_rel in inv['keep_project']['other_files']:
-    moves.append((src_rel, 'assets/' + other_rel(src_rel), 'move'))
+    kind = 'audio' if src_rel.endswith('.mp3') else 'move'
+    moves.append((src_rel, 'assets/' + other_rel(src_rel), kind))
+# C2. 音乐/原创 音频（ingest_audio.py 之后）
+audio_map = os.path.join(OUT, 'audio_mapping.json')
+if os.path.exists(audio_map):
+    for e in json.load(open(audio_map, encoding='utf-8'))['new_entries']:
+        if e['old_rel'].startswith('音乐/原创/'):
+            moves.append(('../' + e['old_rel'], 'assets/' + e['new_rel'], 'audio'))
 
 # D. 分类散图
 new_entries = []

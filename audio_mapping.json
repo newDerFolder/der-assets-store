@@ -1,0 +1,298 @@
+{
+ "new_entries": [
+  {
+   "id": "AU001",
+   "cat": "音频",
+   "name": "shoji",
+   "variant": "",
+   "seq": "",
+   "new_fn": "shoji.mp3",
+   "new_rel": "音频/shoji.mp3",
+   "old_rel": "素材/shoji.mp3",
+   "desc": "音频文件 shoji（素材根目录，保留原名）",
+   "tags": [
+    "音频",
+    "mp3",
+    "shoji"
+   ],
+   "conf": "high",
+   "source_group": "素材",
+   "size_bytes": 17612,
+   "md5": "efdde0950e133f7e79128173cce4c92c",
+   "date_guess": "2026-08-16 19:53:54"
+  },
+  {
+   "id": "AU002",
+   "cat": "音频",
+   "name": "shoji_1",
+   "variant": "",
+   "seq": "",
+   "new_fn": "shoji_1.mp3",
+   "new_rel": "音频/shoji_1.mp3",
+   "old_rel": "素材/shoji_1.mp3",
+   "desc": "音频文件 shoji_1（素材根目录，保留原名）",
+   "tags": [
+    "音频",
+    "mp3",
+    "shoji_1"
+   ],
+   "conf": "high",
+   "source_group": "素材",
+   "size_bytes": 17612,
+   "md5": "9dfca69c390ed32d2335ed7c0bc067c4",
+   "date_guess": "2026-08-16 19:53:54"
+  },
+  {
+   "id": "AU003",
+   "cat": "音频",
+   "name": "左轮手枪",
+   "variant": "",
+   "seq": "",
+   "new_fn": "左轮手枪.mp3",
+   "new_rel": "音频/左轮手枪.mp3",
+   "old_rel": "素材/other/左轮手枪.mp3",
+   "desc": "音效：左轮手枪（素材/other）",
+   "tags": [
+    "音频",
+    "mp3",
+    "左轮手枪"
+   ],
+   "conf": "high",
+   "source_group": "素材/other",
+   "size_bytes": 49572,
+   "md5": "c2d9b8b3280158fda3b91dc178ce1060",
+   "date_guess": "2026-08-16 19:54:33"
+  },
+  {
+   "id": "AU004",
+   "cat": "音频",
+   "name": "emoji2boss战",
+   "variant": "",
+   "seq": "",
+   "new_fn": "emoji2boss战.mp3",
+   "new_rel": "音频/emoji2boss战.mp3",
+   "old_rel": "音乐/原创/emoji2boss战.mp3",
+   "desc": "原创配乐：emoji2 Boss 战",
+   "tags": [
+    "音频",
+    "mp3",
+    "emoji2boss战"
+   ],
+   "conf": "high",
+   "source_group": "音乐/原创",
+   "size_bytes": 1073152,
+   "md5": "324e190f0007e0d359c370804950ecb7",
+   "date_guess": "2026-08-16 19:57:20"
+  },
+  {
+   "id": "AU005",
+   "cat": "音频",
+   "name": "emoji2主题曲",
+   "variant": "",
+   "seq": "",
+   "new_fn": "emoji2主题曲.mp3",
+   "new_rel": "音频/emoji2主题曲.mp3",
+   "old_rel": "音乐/原创/emoji2主题曲.mp3",
+   "desc": "原创配乐：emoji2 主题曲",
+   "tags": [
+    "音频",
+    "mp3",
+    "emoji2主题曲"
+   ],
+   "conf": "high",
+   "source_group": "音乐/原创",
+   "size_bytes": 1992704,
+   "md5": "de00910c263b9990ee440ebba773752c",
+   "date_guess": "2026-08-16 19:57:20"
+  },
+  {
+   "id": "AU006",
+   "cat": "音频",
+   "name": "emoji2探索",
+   "variant": "",
+   "seq": "",
+   "new_fn": "emoji2探索.mp3",
+   "new_rel": "音频/emoji2探索.mp3",
+   "old_rel": "音乐/原创/emoji2探索.mp3",
+   "desc": "原创配乐：emoji2 探索",
+   "tags": [
+    "音频",
+    "mp3",
+    "emoji2探索"
+   ],
+   "conf": "high",
+   "source_group": "音乐/原创",
+   "size_bytes": 355328,
+   "md5": "ae3f44b9be1cd7041e1a9cd8f69a971f",
+   "date_guess": "2026-08-16 19:57:19"
+  },
+  {
+   "id": "AU007",
+   "cat": "音频",
+   "name": "在线主题曲",
+   "variant": "",
+   "seq": "",
+   "new_fn": "在线主题曲.mp3",
+   "new_rel": "音频/在线主题曲.mp3",
+   "old_rel": "音乐/原创/在线主题曲.mp3",
+   "desc": "原创配乐：在线主题曲",
+   "tags": [
+    "音频",
+    "mp3",
+    "在线主题曲"
+   ],
+   "conf": "high",
+   "source_group": "音乐/原创",
+   "size_bytes": 533504,
+   "md5": "ff004ec7cec410a6cbdd1c9b69722123",
+   "date_guess": "2026-08-16 19:57:21"
+  },
+  {
+   "id": "AU008",
+   "cat": "音频",
+   "name": "战斗小队主题曲",
+   "variant": "",
+   "seq": "",
+   "new_fn": "战斗小队主题曲.mp3",
+   "new_rel": "音频/战斗小队主题曲.mp3",
+   "old_rel": "音乐/原创/战斗小队主题曲.mp3",
+   "desc": "原创配乐：战斗小队 主题曲",
+   "tags": [
+    "音频",
+    "mp3",
+    "战斗小队主题曲"
+   ],
+   "conf": "high",
+   "source_group": "音乐/原创",
+   "size_bytes": 1065984,
+   "md5": "24633c026aacfab6e7ee25063917b0a1",
+   "date_guess": "2026-08-16 19:57:20"
+  },
+  {
+   "id": "AU009",
+   "cat": "音频",
+   "name": "战斗小队森林",
+   "variant": "",
+   "seq": "",
+   "new_fn": "战斗小队森林.mp3",
+   "new_rel": "音频/战斗小队森林.mp3",
+   "old_rel": "音乐/原创/战斗小队森林.mp3",
+   "desc": "原创配乐：战斗小队 森林场景",
+   "tags": [
+    "音频",
+    "mp3",
+    "战斗小队森林"
+   ],
+   "conf": "high",
+   "source_group": "音乐/原创",
+   "size_bytes": 614400,
+   "md5": "2c186b6c9e77aa124eb31bb86876225d",
+   "date_guess": "2026-08-16 19:57:20"
+  },
+  {
+   "id": "AU010",
+   "cat": "音频",
+   "name": "战斗小队矿洞",
+   "variant": "",
+   "seq": "",
+   "new_fn": "战斗小队矿洞.mp3",
+   "new_rel": "音频/战斗小队矿洞.mp3",
+   "old_rel": "音乐/原创/战斗小队矿洞.mp3",
+   "desc": "原创配乐：战斗小队 矿洞场景",
+   "tags": [
+    "音频",
+    "mp3",
+    "战斗小队矿洞"
+   ],
+   "conf": "high",
+   "source_group": "音乐/原创",
+   "size_bytes": 1002496,
+   "md5": "12e586a1b06154a9a99b9f2555122d0c",
+   "date_guess": "2026-08-16 19:57:20"
+  },
+  {
+   "id": "AU011",
+   "cat": "音频",
+   "name": "战斗小队致幻",
+   "variant": "",
+   "seq": "",
+   "new_fn": "战斗小队致幻.mp3",
+   "new_rel": "音频/战斗小队致幻.mp3",
+   "old_rel": "音乐/原创/战斗小队致幻.mp3",
+   "desc": "原创配乐：战斗小队 致幻场景",
+   "tags": [
+    "音频",
+    "mp3",
+    "战斗小队致幻"
+   ],
+   "conf": "high",
+   "source_group": "音乐/原创",
+   "size_bytes": 963584,
+   "md5": "bff5163f5e6d83358ca60000560267fd",
+   "date_guess": "2026-08-16 19:57:21"
+  },
+  {
+   "id": "AU012",
+   "cat": "音频",
+   "name": "暗轮新月主题曲",
+   "variant": "",
+   "seq": "",
+   "new_fn": "暗轮新月主题曲.mp3",
+   "new_rel": "音频/暗轮新月主题曲.mp3",
+   "old_rel": "音乐/原创/暗轮新月主题曲.mp3",
+   "desc": "原创配乐：暗轮新月 主题曲",
+   "tags": [
+    "音频",
+    "mp3",
+    "暗轮新月主题曲"
+   ],
+   "conf": "high",
+   "source_group": "音乐/原创",
+   "size_bytes": 1344512,
+   "md5": "a3e929c8a0be2b55d05dddee5fd4cbad",
+   "date_guess": "2026-08-16 19:57:19"
+  },
+  {
+   "id": "AU013",
+   "cat": "音频",
+   "name": "种植园与火枪_工业区",
+   "variant": "",
+   "seq": "",
+   "new_fn": "种植园与火枪_工业区.mp3",
+   "new_rel": "音频/种植园与火枪_工业区.mp3",
+   "old_rel": "音乐/原创/种植园与火枪_工业区.mp3",
+   "desc": "原创配乐：种植园与火枪 工业区",
+   "tags": [
+    "音频",
+    "mp3",
+    "种植园与火枪_工业区"
+   ],
+   "conf": "high",
+   "source_group": "音乐/原创",
+   "size_bytes": 974848,
+   "md5": "57d128b89080c9055280f4b606e0a0d4",
+   "date_guess": "2026-08-16 19:57:21"
+  },
+  {
+   "id": "AU014",
+   "cat": "音频",
+   "name": "种植园与火枪_战斗",
+   "variant": "",
+   "seq": "",
+   "new_fn": "种植园与火枪_战斗.mp3",
+   "new_rel": "音频/种植园与火枪_战斗.mp3",
+   "old_rel": "音乐/原创/种植园与火枪_战斗.mp3",
+   "desc": "原创配乐：种植园与火枪 战斗",
+   "tags": [
+    "音频",
+    "mp3",
+    "种植园与火枪_战斗"
+   ],
+   "conf": "high",
+   "source_group": "音乐/原创",
+   "size_bytes": 1318912,
+   "md5": "7398723e44f3c5366488f0ad6b782de9",
+   "date_guess": "2026-08-16 19:57:21"
+  }
+ ]
+}

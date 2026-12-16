@@ -2761,9 +2761,9 @@ gsdanmu/素材传输/sc/ui/触屏选项.png,assets/游戏资源/gsdanmu/ui/触�
 gsdanmu/素材传输/sc/ui/触屏选项.png.import,assets/游戏资源/gsdanmu/ui/触屏选项.png.import,move
 gsdanmu/素材传输/sc/ui/键鼠选项.png,assets/游戏资源/gsdanmu/ui/键鼠选项.png,move
 gsdanmu/素材传输/sc/ui/键鼠选项.png.import,assets/游戏资源/gsdanmu/ui/键鼠选项.png.import,move
-素材/shoji.mp3,assets/其他/音频/shoji.mp3,move
-素材/shoji_1.mp3,assets/其他/音频/shoji_1.mp3,move
-素材/other/左轮手枪.mp3,assets/其他/音频/左轮手枪.mp3,move
+素材/shoji.mp3,assets/音频/shoji.mp3,audio
+素材/shoji_1.mp3,assets/音频/shoji_1.mp3,audio
+素材/other/左轮手枪.mp3,assets/音频/左轮手枪.mp3,audio
 素材/other/屏保/win11图标/屏幕截图 2024-09-29 183325.png,assets/其他/屏保/win11图标/屏幕截图 2024-09-29 183325.png,move
 素材/other/屏保/win11娘/屏幕截图 2024-09-29 071114.png,assets/其他/屏保/win11娘/屏幕截图 2024-09-29 071114.png,move
 素材/other/屏保/win11娘/屏幕截图 2024-10-06 133647.png,assets/其他/屏保/win11娘/屏幕截图 2024-10-06 133647.png,move
@@ -2853,3 +2853,14 @@ gsdanmu/1754466238699.png,assets/角色/角色_蓝色方块史莱姆_方形.png,
 gsdanmu/1754466238704.png,assets/角色/角色_绿色方块史莱姆_方形.png,classify
 gsdanmu/1754466238708.png,assets/杂项道具/道具_T恤_灰色.png,classify
 gsdanmu/1754466238716.jpg,assets/杂项道具/道具_红白条纹桶_圆形.jpg,classify
+../音乐/原创/emoji2boss战.mp3,assets/音频/emoji2boss战.mp3,audio
+../音乐/原创/emoji2主题曲.mp3,assets/音频/emoji2主题曲.mp3,audio
+../音乐/原创/emoji2探索.mp3,assets/音频/emoji2探索.mp3,audio
+../音乐/原创/在线主题曲.mp3,assets/音频/在线主题曲.mp3,audio
+../音乐/原创/战斗小队主题曲.mp3,assets/音频/战斗小队主题曲.mp3,audio
+../音乐/原创/战斗小队森林.mp3,assets/音频/战斗小队森林.mp3,audio
+../音乐/原创/战斗小队矿洞.mp3,assets/音频/战斗小队矿洞.mp3,audio
+../音乐/原创/战斗小队致幻.mp3,assets/音频/战斗小队致幻.mp3,audio
+../音乐/原创/暗轮新月主题曲.mp3,assets/音频/暗轮新月主题曲.mp3,audio
+../音乐/原创/种植园与火枪_工业区.mp3,assets/音频/种植园与火枪_工业区.mp3,audio
+../音乐/原创/种植园与火枪_战斗.mp3,assets/音频/种植园与火枪_战斗.mp3,audio
