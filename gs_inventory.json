@@ -1,0 +1,2741 @@
+{
+ "dup_library": [
+  {
+   "src": "enemy/boss_huoHe.png",
+   "md5": "c4bd1783d4359a43de5cb24497c399f1",
+   "retained": "角色/角色_红发女子_黑色礼服_侧身.png"
+  },
+  {
+   "src": "enemy/boss_tiDaoBody.png",
+   "md5": "4d67310f4a2db4fd562c230ccb7e9a87",
+   "retained": "角色/角色_黑色鹿角壮汉_黄色肌肉.png"
+  },
+  {
+   "src": "enemy/boss_tiDaoHead.png",
+   "md5": "763e41d738a83a065384a67ea87cfd3c",
+   "retained": "角色/角色_黑尖帽小丑_手持小棍.png"
+  },
+  {
+   "src": "enemy/en_elLinhun.png",
+   "md5": "b9345a23653bd09a835ceaa8aa8f3aa1",
+   "retained": "角色/角色_白色幽灵_黑眼.png"
+  },
+  {
+   "src": "enemy/en_hzBSG.png",
+   "md5": "0fb26c1f2c1fe5c6f283a3ad9f9fb242",
+   "retained": "角色/角色_绿发黑人_举臂.png"
+  },
+  {
+   "src": "enemy/en_hzSH.png",
+   "md5": "7e6335819633fb6086d4077ff3d62573",
+   "retained": "角色/角色_黄发女子_黑裙_站立.png"
+  },
+  {
+   "src": "enemy/en_hzSY.png",
+   "md5": "e73a637de7184786358a699d236774b5",
+   "retained": "角色/角色_金发男子_黑色背带裤.png"
+  },
+  {
+   "src": "enemy/en_hzZH.png",
+   "md5": "9d9a74fbb7b9f359ca83d3b723aa794e",
+   "retained": "角色/角色_红发女子_黑色泳装.png"
+  },
+  {
+   "src": "enemy/en_stone.png",
+   "md5": "831a3b600c427624f2a494771ca63939",
+   "retained": "角色/角色_灰色机器人_高个蓝眼.png"
+  },
+  {
+   "src": "enemy/en_stoneCu.png",
+   "md5": "f6328c9aa482538742d63ee22a057c9a",
+   "retained": "角色/角色_橙色毛毛虫_站立微笑.png"
+  },
+  {
+   "src": "objG/o_blueFace.png",
+   "md5": "0e8eabe7c5a55b8ad1c1065e1693bd12",
+   "retained": "杂项道具/道具_恶魔面具_蓝色.png"
+  },
+  {
+   "src": "objG/o_goldFace.png",
+   "md5": "24ed49a112ab814ebf54f318c4f090a9",
+   "retained": "杂项道具/道具_恶魔面具_黄色.png"
+  },
+  {
+   "src": "objG/o_greenFace.png",
+   "md5": "53081d73dce6f8be267bd35cb88a5864",
+   "retained": "杂项道具/道具_恶魔面具_绿色.png"
+  },
+  {
+   "src": "objG/o_purpleFace.png",
+   "md5": "0676628c371909c3e24aeea2ccda519b",
+   "retained": "杂项道具/道具_恶魔面具_紫色.png"
+  },
+  {
+   "src": "objG/o_redFace.png",
+   "md5": "a4ed9f71b564894a345f01b87292c8b7",
+   "retained": "杂项道具/道具_恶魔面具_红色.png"
+  },
+  {
+   "src": "objG/o_wbj.png",
+   "md5": "97de05cf0c8c9e46d96536380ec2f47d",
+   "retained": "特效或子弹/特效_绿色黏液_方块墙面.png"
+  },
+  {
+   "src": "objG/o_wbp.png",
+   "md5": "1ffd1fd157134dc9e1aa9bc2174e10a3",
+   "retained": "特效或子弹/特效_绿色黏液_泼洒.png"
+  },
+  {
+   "src": "player_bullet/b_hz.png",
+   "md5": "3da08bcb88912b04d8bdd6c7112f0058",
+   "retained": "特效或子弹/特效_斩击刀光_灰色_01.png"
+  },
+  {
+   "src": "player_bullet/b_kan.png",
+   "md5": "90d5b221aed7fa98721da5138f198aa9",
+   "retained": "特效或子弹/特效_斩击刀光_灰色_02.png"
+  },
+  {
+   "src": "player_wep/wep_awp.png",
+   "md5": "017f08bc743c81bd639cf2c8c83ae5dd",
+   "retained": "武器装备/武器_绿色步枪_细长.png"
+  },
+  {
+   "src": "player_wep/wep_blueF.png",
+   "md5": "39f6680b8947d5267496a40122437e50",
+   "retained": "武器装备/武器_蓝色长矛_三叉戟头.png"
+  },
+  {
+   "src": "player_wep/wep_goldF.png",
+   "md5": "9495c3bbd00bab96fc4d27c986e07d7f",
+   "retained": "杂项道具/道具_旗帜_灰紫旗木杆.png"
+  },
+  {
+   "src": "player_wep/wep_greenF.png",
+   "md5": "62815a0be50b75f39e1e90de6f0a85ed",
+   "retained": "武器装备/武器_绿色长镰刀_黄绿刃.png"
+  },
+  {
+   "src": "player_wep/wep_purleGog (1).png",
+   "md5": "c05716c8e605aef9c60b2f2ad4f91f06",
+   "retained": "武器装备/武器_紫色弓箭_射击_01.png"
+  },
+  {
+   "src": "player_wep/wep_purleGog (10).png",
+   "md5": "096e8531f2b02a5af778d5676c3739af",
+   "retained": "武器装备/武器_紫色弓箭_射击_02.png"
+  },
+  {
+   "src": "player_wep/wep_purleGog (11).png",
+   "md5": "8441f2f1c9a82e3a3b5f5b77ad6ff3b6",
+   "retained": "武器装备/武器_紫色弓箭_射击_07.png"
+  },
+  {
+   "src": "player_wep/wep_purleGog (12).png",
+   "md5": "c05716c8e605aef9c60b2f2ad4f91f06",
+   "retained": "武器装备/武器_紫色弓箭_射击_01.png"
+  },
+  {
+   "src": "player_wep/wep_purleGog (2).png",
+   "md5": "096e8531f2b02a5af778d5676c3739af",
+   "retained": "武器装备/武器_紫色弓箭_射击_02.png"
+  },
+  {
+   "src": "player_wep/wep_purleGog (3).png",
+   "md5": "4cb38f842b480d45173322bd01e7d26c",
+   "retained": "武器装备/武器_紫色弓箭_射击_03.png"
+  },
+  {
+   "src": "player_wep/wep_purleGog (4).png",
+   "md5": "4ebe15889ea07902794ddf98fc20cce7",
+   "retained": "武器装备/武器_紫色弓箭_射击_04.png"
+  },
+  {
+   "src": "player_wep/wep_purleGog (5).png",
+   "md5": "7e98efc7bfb135bc7d13de7e631e0495",
+   "retained": "武器装备/武器_紫色弓箭_射击_05.png"
+  },
+  {
+   "src": "player_wep/wep_purleGog (6).png",
+   "md5": "1b9e386f28592f3f83cd36a0fa4f648a",
+   "retained": "武器装备/武器_紫色弓箭_射击_06.png"
+  },
+  {
+   "src": "player_wep/wep_purleGog (7).png",
+   "md5": "7e98efc7bfb135bc7d13de7e631e0495",
+   "retained": "武器装备/武器_紫色弓箭_射击_05.png"
+  },
+  {
+   "src": "player_wep/wep_purleGog (8).png",
+   "md5": "4ebe15889ea07902794ddf98fc20cce7",
+   "retained": "武器装备/武器_紫色弓箭_射击_04.png"
+  },
+  {
+   "src": "player_wep/wep_purleGog (9).png",
+   "md5": "4cb38f842b480d45173322bd01e7d26c",
+   "retained": "武器装备/武器_紫色弓箭_射击_03.png"
+  },
+  {
+   "src": "player_wep/wep_redF(F.png",
+   "md5": "d181113d6f6c4bd73ca4bb0b943f3ddf",
+   "retained": "武器装备/武器_红色长镰刀_红橙刃.png"
+  },
+  {
+   "src": "player_wep/wep_redF.png",
+   "md5": "0892fcf2b3ff6f16f7a500b5036cf650",
+   "retained": "武器装备/武器_红色长剑_橙色护手.png"
+  },
+  {
+   "src": "player_wep/wep_tiDaoKanDao.png",
+   "md5": "18087d41352bc0383ac08b8f2520fd5a",
+   "retained": "特效或子弹/特效_斩击刀光_灰色_03.png"
+  },
+  {
+   "src": "ui/1755681109503(1).png",
+   "md5": "180aeb206e92e2d4d9284d1caa8f9b8c",
+   "retained": "角色/角色_橙色毛毛虫_四只黄虫.png"
+  },
+  {
+   "src": "ui/1755681109506(1).png",
+   "md5": "7c7b980d90f2d291885accdf0194bb6b",
+   "retained": "杂项道具/道具_书本堆_绿蓝红三色.png"
+  },
+  {
+   "src": "ui/1755681109509(1).png",
+   "md5": "d65bf5c5615235c6e60e5ab1d1d5a891",
+   "retained": "杂项道具/道具_肌肉手臂_黄色闪光.png"
+  },
+  {
+   "src": "ui/1755681109515(1).png",
+   "md5": "f4abdae563bb6839ca07f21a96ee22e0",
+   "retained": "角色/角色_奔跑小人_黄色_双人.png"
+  },
+  {
+   "src": "ui/1755681109520(1).png",
+   "md5": "d30a7eb0b6a4e0b833d2726b92a4f671",
+   "retained": "特效或子弹/特效_蓝色水花_喷涌_三色小人.png"
+  },
+  {
+   "src": "ui/1755681109528(1).png",
+   "md5": "52a3f8f56bfe0d84ff79cbda6a9336fb",
+   "retained": "特效或子弹/特效_蓝色水花_环绕_01.png"
+  },
+  {
+   "src": "ui/1755681109534(1).png",
+   "md5": "2be49692d6124321bfe3d86257e1b5bd",
+   "retained": "特效或子弹/特效_蓝色水花_环绕_02.png"
+  },
+  {
+   "src": "ui/1755681109538(1).png",
+   "md5": "34f06187bfb86142c6cfcbae48952bbc",
+   "retained": "特效或子弹/特效_蓝色水花_环绕_03.png"
+  },
+  {
+   "src": "ui/1755681109542(1).png",
+   "md5": "36ef486bf098a506fe95740af0e2a0ad",
+   "retained": "特效或子弹/特效_蓝色水花_环绕_04.png"
+  },
+  {
+   "src": "ui/1755681109547(1).png",
+   "md5": "cc457f899cab9b9a63eb319c61164926",
+   "retained": "杂项道具/道具_肌肉手臂_黄色蓝色闪光.png"
+  },
+  {
+   "src": "ui/1755681109551(1).png",
+   "md5": "e1a83d5752eff9e6ce00575d5a4cdab6",
+   "retained": "特效或子弹/特效_蓝色水滴_飞溅.png"
+  },
+  {
+   "src": "ui/1755681109555(1).png",
+   "md5": "c31e95ffaef8af26f3924c2f20b8dbce",
+   "retained": "角色/角色_奔跑小人_蓝衣_双人.png"
+  },
+  {
+   "src": "ui/1755681109563(1).png",
+   "md5": "f9197246c31f54e7d3d6763aefa9da2c",
+   "retained": "杂项道具/道具_生日蛋糕_爱心.png"
+  },
+  {
+   "src": "ui/1755681109567(1).png",
+   "md5": "874aa45d5a09153c7ed7d7c11e382d0f",
+   "retained": "杂项道具/道具_肌肉手臂_爱心加号.png"
+  },
+  {
+   "src": "ui/1755681109595(1).png",
+   "md5": "c1fad0b1ea54ebdd6dabd2e9c293c6c2",
+   "retained": "界面/界面_变身示意_胖到壮.png"
+  },
+  {
+   "src": "ui/1755681109600(1).png",
+   "md5": "cd69b334b6cd16d9ae4882c315d0f497",
+   "retained": "界面/界面_生命条_粉色爱心加号.png"
+  },
+  {
+   "src": "ui/1755681109605(1).png",
+   "md5": "2383e566d7de235158e4db3d592d5972",
+   "retained": "特效或子弹/特效_粉色泼溅_颜料.png"
+  },
+  {
+   "src": "ui/1755681109609(1).png",
+   "md5": "1a2ec73f8099c37943d1561a478bcd21",
+   "retained": "武器装备/武器_彩虹剑_粉色水晶背景.png"
+  },
+  {
+   "src": "ui/1755681109609.png",
+   "md5": "1a2ec73f8099c37943d1561a478bcd21",
+   "retained": "武器装备/武器_彩虹剑_粉色水晶背景.png"
+  },
+  {
+   "src": "ui/1755681109614(1).png",
+   "md5": "544132c0f581424f969951fe47b6b1cf",
+   "retained": "界面/界面_爱心_粉色加号.png"
+  },
+  {
+   "src": "ui/1755681109614.png",
+   "md5": "544132c0f581424f969951fe47b6b1cf",
+   "retained": "界面/界面_爱心_粉色加号.png"
+  },
+  {
+   "src": "ui/1755681109619(1).png",
+   "md5": "852f9c27c81f98513905512f8c2b02bb",
+   "retained": "特效或子弹/特效_粉色粒子_飘散.png"
+  },
+  {
+   "src": "ui/icon_folde.png",
+   "md5": "baf8e51c6c5ad409cc84052cef8fa982",
+   "retained": "杂项道具/道具_黄色手提包_手臂加号.png"
+  },
+  {
+   "src": "ui/icon_skillFolderEvery.png",
+   "md5": "9dffbeb53d55918ec5898279a68f6dcb",
+   "retained": "杂项道具/道具_物品合集_橡皮树枝匕首指针.png"
+  },
+  {
+   "src": "ui/icon_skillFolderUser.png",
+   "md5": "575f10828222e6966a944de54be3175f",
+   "retained": "角色/角色_小人组合_粉黄蓝三色.png"
+  },
+  {
+   "src": "ui/icon_tankPlayer.png",
+   "md5": "4c8e67dd8d1c4abcc3d446700fcf9f75",
+   "retained": "界面/界面_插画_粉色平台与小人_黄字中.png"
+  },
+  {
+   "src": "ui/icon_wepAWP.png",
+   "md5": "68c5e47785db615d71979eb287a00350",
+   "retained": "武器装备/武器_绿色步枪_带瞄具.png"
+  },
+  {
+   "src": "ui/logo_vcderRang.png",
+   "md5": "ee7ed5652d62ae5b258a6d4af72cc092",
+   "retained": "界面/界面_Logo_黄色线条_01.png"
+  },
+  {
+   "src": "ui/logo_vcderRangNB.png",
+   "md5": "8ec60696aef8aa5a254d1964b1709c89",
+   "retained": "界面/界面_Logo_黄色线条_02.png"
+  }
+ ],
+ "dup_internal": [
+  {
+   "src": "lh/屏幕截图 2025-08-07 222347.png",
+   "md5": "d01274d4d01ee979a3e6bbb09956f973",
+   "retained_src": "lh/1.png"
+  },
+  {
+   "src": "lh/屏幕截图 2025-08-07 222859.png",
+   "md5": "9fa5c19365a15239d9613dde279b9620",
+   "retained_src": "lh/2.png"
+  },
+  {
+   "src": "lh/屏幕截图 2025-08-07 223041.png",
+   "md5": "73a1f6adb8f83642ae543f9c16bc42b1",
+   "retained_src": "lh/3.png"
+  },
+  {
+   "src": "lh/屏幕截图 2025-08-07 223133.png",
+   "md5": "c1352a4acbed009a17ab0a64ef6ba50e",
+   "retained_src": "lh/4.png"
+  },
+  {
+   "src": "lh/屏幕截图 2025-08-08 124108.png",
+   "md5": "46d76466210785ab0aca1203160ecfcc",
+   "retained_src": "lh/5.png"
+  },
+  {
+   "src": "ui/role_shop.png",
+   "md5": "a35b42e71cb33aeac5c4d8c3f77d0cb6",
+   "retained_src": "npc/role_shop.png"
+  },
+  {
+   "src": "ui/wep_folder.png",
+   "md5": "f8e2c90941bf200bb260a924b81ec2f0",
+   "retained_src": "player_wep/wep_folder.png"
+  },
+  {
+   "src": "ui/tx_boomLq.png",
+   "md5": "1b667013db8188b5ff00e55b65489bcc",
+   "retained_src": "tx/tx_boomLq.png"
+  },
+  {
+   "src": "ui/tx_jgRHit.png",
+   "md5": "4c16cddaa38e7c87115f29818ccbf9af",
+   "retained_src": "tx/tx_jgRHit.png"
+  },
+  {
+   "src": "ui/tx_quanRed.png",
+   "md5": "a3094bac41711af8e2b5d4bb4032bc50",
+   "retained_src": "tx/tx_quanRed.png"
+  },
+  {
+   "src": "ui/tx_smokeLq.png",
+   "md5": "c509937b78262c6628a2049582eada08",
+   "retained_src": "tx/tx_smokeLq.png"
+  }
+ ],
+ "candidates": [
+  {
+   "id": "GM001",
+   "src": "icon.svg",
+   "md5": "0eed98577cbbf02f0bdc0f5c9f70465b",
+   "ext": ".svg",
+   "width": 128,
+   "height": 128,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 994
+  },
+  {
+   "id": "GM002",
+   "src": "enemy/bossslmKong_0.png",
+   "md5": "e7005afbf61c27c04116be371463919b",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 489
+  },
+  {
+   "id": "GM003",
+   "src": "enemy/bossslmKong_1.png",
+   "md5": "f51cc1ae6cf8b3138b310eda4808c642",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 529
+  },
+  {
+   "id": "GM004",
+   "src": "enemy/e_tank.png",
+   "md5": "c42a3c2d464aedc713bcbe3d5e95b9e2",
+   "ext": ".png",
+   "width": 4096,
+   "height": 4096,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 72090
+  },
+  {
+   "id": "GM005",
+   "src": "enemy/e_wb.png",
+   "md5": "66dc23835143aea614965dbb329e2381",
+   "ext": ".png",
+   "width": 4096,
+   "height": 4096,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 74992
+  },
+  {
+   "id": "GM006",
+   "src": "enemy/e_xrzj.png",
+   "md5": "576b7511dffde4b1df1fcf0137108700",
+   "ext": ".png",
+   "width": 4096,
+   "height": 4096,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 75938
+  },
+  {
+   "id": "GM007",
+   "src": "enemy/enemy_hz_jsxh.png",
+   "md5": "fbeada7d615b4e2ba1f3b8c0c27fdae4",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 370
+  },
+  {
+   "id": "GM008",
+   "src": "enemy/enemy_rubbish.png",
+   "md5": "3a1887c2ade0711111284f57f62bfbaf",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 486
+  },
+  {
+   "id": "GM009",
+   "src": "enemy/enemy_slm.png",
+   "md5": "bfcda863f529d3ef9c85258ca0352ce9",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 236
+  },
+  {
+   "id": "GM010",
+   "src": "enemy/enemy_slmHome.png",
+   "md5": "5fca24082b5631b6c05d3220d5e2e560",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 516
+  },
+  {
+   "id": "GM011",
+   "src": "enemy_bullet/ebu_slm.png",
+   "md5": "25a6b31e1b4a12747c8e8e102ce67006",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 158
+  },
+  {
+   "id": "GM012",
+   "src": "enemy_bullet/emd_slmkJG.png",
+   "md5": "733d487b673bbbe75f63aa4091784c89",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 250
+  },
+  {
+   "id": "GM013",
+   "src": "enemy_bullet/emd_slmksd.png",
+   "md5": "a1ad8001ba733b982ad9fb5bf7fe91c0",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 215
+  },
+  {
+   "id": "GM014",
+   "src": "gal_bg/black.png",
+   "md5": "a5732d1962171afecec442c0d68ae5f0",
+   "ext": ".png",
+   "width": 1366,
+   "height": 768,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 5859
+  },
+  {
+   "id": "GM015",
+   "src": "gal_bg/white.png",
+   "md5": "b13d53199b726375895e4b64db9a9f04",
+   "ext": ".png",
+   "width": 1366,
+   "height": 768,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 5859
+  },
+  {
+   "id": "GM016",
+   "src": "gal_bg/小树林.png",
+   "md5": "8f2c509b4fb4d8a532b0ff8d65769bdd",
+   "ext": ".png",
+   "width": 864,
+   "height": 590,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 782519
+  },
+  {
+   "id": "GM017",
+   "src": "gal_bg/操场.png",
+   "md5": "bc8a5dc888c6ac3adb2dccb577c6dd92",
+   "ext": ".png",
+   "width": 872,
+   "height": 583,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 871867
+  },
+  {
+   "id": "GM018",
+   "src": "gal_bg/机房旧日.png",
+   "md5": "3526470adaf0a9a3148a3b46528df0da",
+   "ext": ".png",
+   "width": 884,
+   "height": 599,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 862642
+  },
+  {
+   "id": "GM019",
+   "src": "gal_bg/机房现代.png",
+   "md5": "25bc286920243e03657b35410ef64904",
+   "ext": ".png",
+   "width": 881,
+   "height": 585,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 891970
+  },
+  {
+   "id": "GM020",
+   "src": "gal_bg/觉醒bg.png",
+   "md5": "11d7f29fb9c2779cff17acf53be49f9f",
+   "ext": ".png",
+   "width": 477,
+   "height": 322,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 196676
+  },
+  {
+   "id": "GM021",
+   "src": "galtalk/galTalk_res/icon/icon_error.png",
+   "md5": "06c543cb44fa711da4c65db6c0f3d30d",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 315
+  },
+  {
+   "id": "GM022",
+   "src": "galtalk/galTalk_res/icon/icon_true.png",
+   "md5": "e50c584971dd777fae935bd7b4d9572b",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 277
+  },
+  {
+   "id": "GM023",
+   "src": "galtalk/galTalk_res/icon/icon_warn.png",
+   "md5": "fba8418b96494051390b84a4a8818c63",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 279
+  },
+  {
+   "id": "GM024",
+   "src": "galtalk/galTalk_res/verRes/GalTalkLoadingV0-3.png",
+   "md5": "69703ef9328ce43b5c02a8c3363aed00",
+   "ext": ".png",
+   "width": 1366,
+   "height": 768,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 1201499
+  },
+  {
+   "id": "GM025",
+   "src": "galtalk/galTalk_sc/background_pack.png",
+   "md5": "2f7b757f3f2f34fbdaa8ec89f67d4b0f",
+   "ext": ".png",
+   "width": 476,
+   "height": 322,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 266628
+  },
+  {
+   "id": "GM026",
+   "src": "galtalk/galTalk_sc/bg_bookSea.png",
+   "md5": "0da6c0615f23f6a4bc4f34ecd6e9885f",
+   "ext": ".png",
+   "width": 397,
+   "height": 268,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 120397
+  },
+  {
+   "id": "GM027",
+   "src": "galtalk/galTalk_sc/bg_galtalkHomeBook.png",
+   "md5": "43d29a6c01962af297de8dc4f588a0ec",
+   "ext": ".png",
+   "width": 1224,
+   "height": 657,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 420623
+  },
+  {
+   "id": "GM028",
+   "src": "galtalk/galTalk_sc/galTalkBackground.png",
+   "md5": "4b0fda15e4f8b6cc37a84f610e7da1f2",
+   "ext": ".png",
+   "width": 1280,
+   "height": 720,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 37424
+  },
+  {
+   "id": "GM029",
+   "src": "galtalk/galTalk_sc/gui_talkPanel.png",
+   "md5": "618218ee9b65c4321d5c291545226ca4",
+   "ext": ".png",
+   "width": 1366,
+   "height": 768,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 179919
+  },
+  {
+   "id": "GM030",
+   "src": "galtalk/galTalk_sc/icon_background.png",
+   "md5": "e5fa016476c952eadbe63d272a6cdf5c",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 217
+  },
+  {
+   "id": "GM031",
+   "src": "galtalk/galTalk_sc/icon_file.png",
+   "md5": "82e8b283fba6ca86c2beaf235a97d22a",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 208
+  },
+  {
+   "id": "GM032",
+   "src": "galtalk/galTalk_sc/icon_galTalk.png",
+   "md5": "b8a1ae302cc1761197ed8b551675320e",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 353
+  },
+  {
+   "id": "GM033",
+   "src": "galtalk/galTalk_sc/icon_galTalkNoKuang.png",
+   "md5": "ddea853b25b2c8b252db5298264a0349",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 335
+  },
+  {
+   "id": "GM034",
+   "src": "galtalk/galTalk_sc/icon_music.png",
+   "md5": "883587eacd19471f2c8ae57fab6b1679",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 310
+  },
+  {
+   "id": "GM035",
+   "src": "galtalk/galTalk_sc/icon_project.png",
+   "md5": "715c8a63639ea9862be697e4c6d82fcb",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 270
+  },
+  {
+   "id": "GM036",
+   "src": "galtalk/galTalk_sc/icon_role.png",
+   "md5": "4d7365bc405a192c80892696fcea6d7c",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 251
+  },
+  {
+   "id": "GM037",
+   "src": "galtalk/galTalk_sc/icon_run.png",
+   "md5": "e9a878c97433f99e72d9ad83a4ce18f5",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 265
+  },
+  {
+   "id": "GM038",
+   "src": "galtalk/galTalk_sc/icon_scence.png",
+   "md5": "dca09b4a99d8fe12b0c5d9124de996ad",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 283
+  },
+  {
+   "id": "GM039",
+   "src": "galtalk/galTalk_sc/icon_sound.png",
+   "md5": "bb4ac276d188532400394943c2d71bd5",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 311
+  },
+  {
+   "id": "GM040",
+   "src": "galtalk/galTalk_sc/icon_talk.png",
+   "md5": "86ab162ac20b80e11008c60295ad37e9",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 267
+  },
+  {
+   "id": "GM041",
+   "src": "galtalk/galTalk_sc/icon_talkList_window.png",
+   "md5": "0b348bbae56e0517ba8f64a5e16c1c18",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 242
+  },
+  {
+   "id": "GM042",
+   "src": "galtalk/galTalk_sc/icon_text.png",
+   "md5": "8499ff2533d1683f289509a3e7d9d2cb",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 298
+  },
+  {
+   "id": "GM043",
+   "src": "galtalk/galTalk_sc/icon_writer.png",
+   "md5": "91b2e8703a58d3c8d6b223930edf6c1a",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 261
+  },
+  {
+   "id": "GM044",
+   "src": "galtalk/galTalk_sc/role_folder_body.png",
+   "md5": "4844ea3496692e93ed7b813bf9962b9f",
+   "ext": ".png",
+   "width": 335,
+   "height": 650,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 129306
+  },
+  {
+   "id": "GM045",
+   "src": "galtalk/galTalk_sc/ui_zungXin.png",
+   "md5": "5c98740ab2f4bf0bfbc28adbe084e3fc",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 147
+  },
+  {
+   "id": "GM046",
+   "src": "lh/1.png",
+   "md5": "d01274d4d01ee979a3e6bbb09956f973",
+   "ext": ".png",
+   "width": 879,
+   "height": 602,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 895501
+  },
+  {
+   "id": "GM047",
+   "src": "lh/2.png",
+   "md5": "9fa5c19365a15239d9613dde279b9620",
+   "ext": ".png",
+   "width": 876,
+   "height": 610,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 878084
+  },
+  {
+   "id": "GM048",
+   "src": "lh/3.png",
+   "md5": "73a1f6adb8f83642ae543f9c16bc42b1",
+   "ext": ".png",
+   "width": 878,
+   "height": 602,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 799943
+  },
+  {
+   "id": "GM049",
+   "src": "lh/4.png",
+   "md5": "c1352a4acbed009a17ab0a64ef6ba50e",
+   "ext": ".png",
+   "width": 883,
+   "height": 603,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 834735
+  },
+  {
+   "id": "GM050",
+   "src": "lh/5.png",
+   "md5": "46d76466210785ab0aca1203160ecfcc",
+   "ext": ".png",
+   "width": 876,
+   "height": 586,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 795303
+  },
+  {
+   "id": "GM051",
+   "src": "lh/Boss_HuoHe.png",
+   "md5": "0dc7675a7528c88d2e962c63955efa68",
+   "ext": ".png",
+   "width": 221,
+   "height": 357,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 72741
+  },
+  {
+   "id": "GM052",
+   "src": "lh/appIcon_gzc.png",
+   "md5": "cfecba49109e56290028327b6015f68e",
+   "ext": ".png",
+   "width": 191,
+   "height": 208,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 81555
+  },
+  {
+   "id": "GM053",
+   "src": "lh/doorLh.png",
+   "md5": "43ccab162c18f52943434abc45c61986",
+   "ext": ".png",
+   "width": 839,
+   "height": 585,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 895161
+  },
+  {
+   "id": "GM054",
+   "src": "lh/lh_gzc.png",
+   "md5": "d1724492554f6184de0f7ee4b90dda18",
+   "ext": ".png",
+   "width": 600,
+   "height": 900,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 800136
+  },
+  {
+   "id": "GM055",
+   "src": "lh/lh_gzcQ.png",
+   "md5": "8eef4281281c66430fbebd36bfe45217",
+   "ext": ".png",
+   "width": 600,
+   "height": 900,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 216210
+  },
+  {
+   "id": "GM056",
+   "src": "lh/lh_juce.png",
+   "md5": "e0bb3e107a3185abfd25aaa58fc86027",
+   "ext": ".png",
+   "width": 600,
+   "height": 900,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 503182
+  },
+  {
+   "id": "GM057",
+   "src": "lh/lh_jucieQ.png",
+   "md5": "a40052f378f54187177d0addce0acbe9",
+   "ext": ".png",
+   "width": 1020,
+   "height": 1572,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 1003492
+  },
+  {
+   "id": "GM058",
+   "src": "lh/lh_lazZhu.png",
+   "md5": "ea47d75c406e726c5aab29e8eabd8dc3",
+   "ext": ".png",
+   "width": 600,
+   "height": 900,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 832482
+  },
+  {
+   "id": "GM059",
+   "src": "lh/lh_lazhuQ.png",
+   "md5": "4bc00081a48a1c4f1dce7b9375895ccf",
+   "ext": ".png",
+   "width": 600,
+   "height": 900,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 241659
+  },
+  {
+   "id": "GM060",
+   "src": "lh/lh_tiDaoQ.png",
+   "md5": "60911fb65278c76d16b6ef9e4caf3031",
+   "ext": ".png",
+   "width": 420,
+   "height": 621,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 250937
+  },
+  {
+   "id": "GM061",
+   "src": "lh/lh_wjj.png",
+   "md5": "9cc76bbe3f6ce35dd1c04ba7d0b0b5de",
+   "ext": ".png",
+   "width": 600,
+   "height": 900,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 758995
+  },
+  {
+   "id": "GM062",
+   "src": "lh/lh_wjjQ.png",
+   "md5": "d12c9496fe732c02d1ef96dc1412248c",
+   "ext": ".png",
+   "width": 600,
+   "height": 900,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 307316
+  },
+  {
+   "id": "GM063",
+   "src": "lh/startLoadingPng.png",
+   "md5": "f899155cd7dfb06a887641f5356df690",
+   "ext": ".png",
+   "width": 1280,
+   "height": 720,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 63435
+  },
+  {
+   "id": "GM064",
+   "src": "lh/uPan.png",
+   "md5": "bd7ec5d0ab248a0d753ada17752ea152",
+   "ext": ".png",
+   "width": 183,
+   "height": 162,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 42219
+  },
+  {
+   "id": "GM065",
+   "src": "lh/屏幕截图 2025-08-07 210631.png",
+   "md5": "0565683fcf9e37332675678e43c9b25f",
+   "ext": ".png",
+   "width": 833,
+   "height": 575,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 874483
+  },
+  {
+   "id": "GM066",
+   "src": "lh/屏幕截图 2025-08-07 211147.png",
+   "md5": "c47e5b9143becff3c5af3cc1340941d9",
+   "ext": ".png",
+   "width": 873,
+   "height": 601,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 863553
+  },
+  {
+   "id": "GM067",
+   "src": "lh/屏幕截图 2025-08-07 223005.png",
+   "md5": "b6723143885b83e9c24447111719e1a5",
+   "ext": ".png",
+   "width": 871,
+   "height": 595,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 721294
+  },
+  {
+   "id": "GM068",
+   "src": "lh/屏幕截图 2025-08-08 122744.png",
+   "md5": "3c0177beb09f7e8de2a6117288b5946e",
+   "ext": ".png",
+   "width": 875,
+   "height": 595,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 759426
+  },
+  {
+   "id": "GM069",
+   "src": "npc/role_shop.png",
+   "md5": "a35b42e71cb33aeac5c4d8c3f77d0cb6",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 326
+  },
+  {
+   "id": "GM070",
+   "src": "objG/blueUpan.png",
+   "md5": "381977f3fd13bce028c71677f9f18260",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 353
+  },
+  {
+   "id": "GM071",
+   "src": "objG/finallUpan.png",
+   "md5": "caac35990c65bef3d7813bcc23cc9b6a",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 337
+  },
+  {
+   "id": "GM072",
+   "src": "objG/o_ccDrink.png",
+   "md5": "7207a60c0a6d9edb4bfc5c0f342f4288",
+   "ext": ".png",
+   "width": 4096,
+   "height": 4096,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 73248
+  },
+  {
+   "id": "GM073",
+   "src": "objG/o_fdyGreen.png",
+   "md5": "095b16a60f2737a333ed62ce563226fb",
+   "ext": ".png",
+   "width": 4096,
+   "height": 4096,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 72435
+  },
+  {
+   "id": "GM074",
+   "src": "objG/o_foodReed.png",
+   "md5": "1601756619e94d0902952920ec96195e",
+   "ext": ".png",
+   "width": 4096,
+   "height": 4096,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 74467
+  },
+  {
+   "id": "GM075",
+   "src": "objG/o_frybeef.png",
+   "md5": "ba0537297b76d90d60cd169dd6bacaf5",
+   "ext": ".png",
+   "width": 4096,
+   "height": 4096,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 73712
+  },
+  {
+   "id": "GM076",
+   "src": "objG/o_goldNuHow.png",
+   "md5": "c514ed6a2714bfbe5fc85b34bb95a4a1",
+   "ext": ".png",
+   "width": 4096,
+   "height": 4096,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 73242
+  },
+  {
+   "id": "GM077",
+   "src": "objG/o_headGreen.png",
+   "md5": "83ca0ec6906cc9dab6a0c372ab5505c8",
+   "ext": ".png",
+   "width": 4096,
+   "height": 4096,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 69792
+  },
+  {
+   "id": "GM078",
+   "src": "objG/o_hpRecover.png",
+   "md5": "f0deb021895ef8d8b1df418a38448ac7",
+   "ext": ".png",
+   "width": 4096,
+   "height": 4096,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 71093
+  },
+  {
+   "id": "GM079",
+   "src": "objG/o_lie.png",
+   "md5": "45718b665028a6f6d82703d1b5ebb010",
+   "ext": ".png",
+   "width": 4096,
+   "height": 4096,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 73665
+  },
+  {
+   "id": "GM080",
+   "src": "objG/o_sGold.png",
+   "md5": "91af8c01e1461fa3ef83599ac3b4cfeb",
+   "ext": ".png",
+   "width": 4096,
+   "height": 4096,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 67907
+  },
+  {
+   "id": "GM081",
+   "src": "objG/o_superDrink.png",
+   "md5": "eeabb4bdfc018b1971b0abf86edc88c7",
+   "ext": ".png",
+   "width": 4096,
+   "height": 4096,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 76479
+  },
+  {
+   "id": "GM082",
+   "src": "objG/o_waterBool.png",
+   "md5": "a00291a8e0a29828f7d16c52a23f87ad",
+   "ext": ".png",
+   "width": 4096,
+   "height": 4096,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 73422
+  },
+  {
+   "id": "GM083",
+   "src": "objG/o_wepBox.png",
+   "md5": "305aaca09e7a738b986c60613a9efcb4",
+   "ext": ".png",
+   "width": 576,
+   "height": 576,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 2434
+  },
+  {
+   "id": "GM084",
+   "src": "objG/o_xlLbs.png",
+   "md5": "134f57dd3be9eb0f87f53959c6e802b9",
+   "ext": ".png",
+   "width": 4096,
+   "height": 4096,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 74278
+  },
+  {
+   "id": "GM085",
+   "src": "objG/o_zsjLq.png",
+   "md5": "1041931fa69b665aa6cb1351b52a47fa",
+   "ext": ".png",
+   "width": 4096,
+   "height": 4096,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 72386
+  },
+  {
+   "id": "GM086",
+   "src": "objG/pinkUpan.png",
+   "md5": "c9886fd51ffc573c8c1848b33b4ed4fd",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 333
+  },
+  {
+   "id": "GM087",
+   "src": "objG/yellowUpan.png",
+   "md5": "a60bede30fb7732d7a5c337cb85f0d04",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 347
+  },
+  {
+   "id": "GM088",
+   "src": "player_bullet/b_juceE.png",
+   "md5": "1a28bb3442872ce6da2274e0d0f3a696",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 214
+  },
+  {
+   "id": "GM089",
+   "src": "player_bullet/b_juceEPo.png",
+   "md5": "d0b2256d3e07b6c3f17e95aa25bf7922",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 126
+  },
+  {
+   "id": "GM090",
+   "src": "player_bullet/b_juceQ.png",
+   "md5": "4f6a53b9d2d498b3ce68a7461bfd0434",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 281
+  },
+  {
+   "id": "GM091",
+   "src": "player_bullet/bul_folder.png",
+   "md5": "e7795e88f3d13c6f8aa0c1ff61197116",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 213
+  },
+  {
+   "id": "GM092",
+   "src": "player_bullet/bul_gzc.png",
+   "md5": "fb7703d029b3cf799492fd31a591a643",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 266
+  },
+  {
+   "id": "GM093",
+   "src": "player_bullet/bul_gzcE.png",
+   "md5": "527e8aacd50680e80bb2c8261903bf37",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 358
+  },
+  {
+   "id": "GM094",
+   "src": "player_bullet/bul_gzcGeDang.png",
+   "md5": "6f53291428c7ef9bf584a9a5e21d44db",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 486
+  },
+  {
+   "id": "GM095",
+   "src": "player_bullet/bul_gzcQ.png",
+   "md5": "69a68085544d1740db6f938ed90fd975",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 291
+  },
+  {
+   "id": "GM096",
+   "src": "player_bullet/bul_jigRed.png",
+   "md5": "219f62b401c42490990cb3b7ca3102d1",
+   "ext": ".png",
+   "width": 4096,
+   "height": 4096,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 66467
+  },
+  {
+   "id": "GM097",
+   "src": "player_bullet/bul_lanhuoEb.png",
+   "md5": "54cfc5ad489ce3e1978e1c452c48ca0c",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 265
+  },
+  {
+   "id": "GM098",
+   "src": "player_bullet/bul_redZd.png",
+   "md5": "fd1f7ff1f0827390b769760b5ea87fe3",
+   "ext": ".png",
+   "width": 4096,
+   "height": 4096,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 66493
+  },
+  {
+   "id": "GM099",
+   "src": "player_bullet/bul_sdxl.png",
+   "md5": "0bcf1d0de1e5b26fe6df41fe3f5bb287",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 182
+  },
+  {
+   "id": "GM100",
+   "src": "player_bullet/bul_sheDing_gun.png",
+   "md5": "9950bb10abc5a303ae069ffee2176403",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 160
+  },
+  {
+   "id": "GM101",
+   "src": "player_bullet/bul_slmGS.png",
+   "md5": "d41b00dfc247c2b1ea0e667ab6d61ed3",
+   "ext": ".png",
+   "width": 4096,
+   "height": 4096,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 70329
+  },
+  {
+   "id": "GM102",
+   "src": "player_bullet/bul_smoke.png",
+   "md5": "e6eda8233ade0769868e7f66d3300970",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 201
+  },
+  {
+   "id": "GM103",
+   "src": "player_bullet/bul_sqGl.png",
+   "md5": "0ca7215388ab2dd2de1828bf98f3d4ce",
+   "ext": ".png",
+   "width": 4096,
+   "height": 4096,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 67544
+  },
+  {
+   "id": "GM104",
+   "src": "player_bullet/bul_sqzd.png",
+   "md5": "7cb0b767eb85ba4cfe8083dfb500c81f",
+   "ext": ".png",
+   "width": 4096,
+   "height": 4096,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 73245
+  },
+  {
+   "id": "GM105",
+   "src": "player_bullet/bul_treeCo.png",
+   "md5": "9b9b73ee11fd0824648068dd78eb4963",
+   "ext": ".png",
+   "width": 4096,
+   "height": 4096,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 73150
+  },
+  {
+   "id": "GM106",
+   "src": "player_bullet/bul_treeDan.png",
+   "md5": "1b8a2f031712b9d3e09d349f24d9ebdb",
+   "ext": ".png",
+   "width": 4096,
+   "height": 4096,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 69544
+  },
+  {
+   "id": "GM107",
+   "src": "player_bullet/bul_usp.png",
+   "md5": "f912431adfd3f861801913222ff07a2a",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 138
+  },
+  {
+   "id": "GM108",
+   "src": "player_bullet/bul_uzi__gun.png",
+   "md5": "66e1613104143f3e570d8401cff711bb",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 169
+  },
+  {
+   "id": "GM109",
+   "src": "player_bullet/bul_xaiodao.png",
+   "md5": "ce0f799861abe5b0f5c13eaa4c859b37",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 237
+  },
+  {
+   "id": "GM110",
+   "src": "player_bullet/bul_xrzc.png",
+   "md5": "d837d6587af3436cb2322e0b61d75481",
+   "ext": ".png",
+   "width": 4096,
+   "height": 4096,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 68666
+  },
+  {
+   "id": "GM111",
+   "src": "player_bullet/fireRed.png",
+   "md5": "4b277038ae51e4a7cf2fddf16c9b6dd6",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 372
+  },
+  {
+   "id": "GM112",
+   "src": "player_role/juiceFire.png",
+   "md5": "4c0afa3bbb1c34420e450073a57b78c2",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 466
+  },
+  {
+   "id": "GM113",
+   "src": "player_role/lh_枪火.png",
+   "md5": "ccb1f5a93dd442b0ca203f6a39dace2f",
+   "ext": ".png",
+   "width": 4096,
+   "height": 4096,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 75557
+  },
+  {
+   "id": "GM114",
+   "src": "player_role/ny枪火剧场.jpg",
+   "md5": "26f073da42773d3044d877d0ac225822",
+   "ext": ".jpg",
+   "width": 600,
+   "height": 900,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 90298
+  },
+  {
+   "id": "GM115",
+   "src": "player_role/ny枪火剧场.rjpg.png",
+   "md5": "7509933506e43897348f37531959cac7",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 1642
+  },
+  {
+   "id": "GM116",
+   "src": "player_role/playe_folder.png",
+   "md5": "6a0ae42cf8290d6d58c6a84113400ba0",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 291
+  },
+  {
+   "id": "GM117",
+   "src": "player_role/playe_laZhu.png",
+   "md5": "dcddae669fdf5056c3615da69a56decc",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 322
+  },
+  {
+   "id": "GM118",
+   "src": "player_role/playe_naiYou.png",
+   "md5": "808a5c961e02525a10db648393aa616e",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 410
+  },
+  {
+   "id": "GM119",
+   "src": "player_role/playe_naiYouPro.png",
+   "md5": "7f78f57930ae2662123776dc009d9a65",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 377
+  },
+  {
+   "id": "GM120",
+   "src": "player_role/role_folderMac.png",
+   "md5": "9a677fae7bdcb57cf138645c8ccd4038",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 478
+  },
+  {
+   "id": "GM121",
+   "src": "player_role/role_gzcBllm.png",
+   "md5": "bbf392b68e71f4f9d7fb1361a485e969",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 542
+  },
+  {
+   "id": "GM122",
+   "src": "player_role/role_gzcYb.png",
+   "md5": "6e62235b661ca1fb6d902db3c1c9200a",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 442
+  },
+  {
+   "id": "GM123",
+   "src": "player_role/role_juce.png",
+   "md5": "1b2829456faeff50d96775e1c9e99199",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 378
+  },
+  {
+   "id": "GM124",
+   "src": "player_role/role_nyMoon.png",
+   "md5": "8af2bf6f7bd30a8a41f02a74bb6de04d",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 982
+  },
+  {
+   "id": "GM125",
+   "src": "player_wep/wep_ax50.png",
+   "md5": "fdfd5e68db271414ed6c1ff7a2b0807a",
+   "ext": ".png",
+   "width": 4096,
+   "height": 3136,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 56158
+  },
+  {
+   "id": "GM126",
+   "src": "player_wep/wep_cfqKh.png",
+   "md5": "8191d1423011a8b6ebbf24fa1101ec2d",
+   "ext": ".png",
+   "width": 4096,
+   "height": 4096,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 70445
+  },
+  {
+   "id": "GM127",
+   "src": "player_wep/wep_cfqKhre.png",
+   "md5": "39402ee26fab16b6c30f526016ee2ab6",
+   "ext": ".png",
+   "width": 4096,
+   "height": 4096,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 70456
+  },
+  {
+   "id": "GM128",
+   "src": "player_wep/wep_daoLq.png",
+   "md5": "ce50be44b734518acbd7da91eb85357a",
+   "ext": ".png",
+   "width": 4096,
+   "height": 4096,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 73420
+  },
+  {
+   "id": "GM129",
+   "src": "player_wep/wep_dhj.png",
+   "md5": "bae2e53a3f5db694f5fe92d560e295ee",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 326
+  },
+  {
+   "id": "GM130",
+   "src": "player_wep/wep_djqSDXL.png",
+   "md5": "9e13fb1579cf0d0ffc132cd8afd2d54a",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 320
+  },
+  {
+   "id": "GM131",
+   "src": "player_wep/wep_fireThe.png",
+   "md5": "12a5cd4e1d376c42a608923297bb06fe",
+   "ext": ".png",
+   "width": 4096,
+   "height": 4096,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 74100
+  },
+  {
+   "id": "GM132",
+   "src": "player_wep/wep_folder.png",
+   "md5": "f8e2c90941bf200bb260a924b81ec2f0",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 181
+  },
+  {
+   "id": "GM133",
+   "src": "player_wep/wep_fuTou.png",
+   "md5": "03cb18ce3a098ac26e84c103b57c0236",
+   "ext": ".png",
+   "width": 4096,
+   "height": 4096,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 74892
+  },
+  {
+   "id": "GM134",
+   "src": "player_wep/wep_gl8.png",
+   "md5": "33878a95f548779fdc235e090489ada6",
+   "ext": ".png",
+   "width": 896,
+   "height": 896,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 4209
+  },
+  {
+   "id": "GM135",
+   "src": "player_wep/wep_gzcd.png",
+   "md5": "f986408031a21b7cc0f17a8f68b55531",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 321
+  },
+  {
+   "id": "GM136",
+   "src": "player_wep/wep_gzcdp.png",
+   "md5": "cd94662a5440d16fd316f229c4d9de6d",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 237
+  },
+  {
+   "id": "GM137",
+   "src": "player_wep/wep_redBlackPong.png",
+   "md5": "c535f779145f47fcd4f3966de0901628",
+   "ext": ".png",
+   "width": 4096,
+   "height": 4096,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 73671
+  },
+  {
+   "id": "GM138",
+   "src": "player_wep/wep_sheDing_gun.png",
+   "md5": "cf92f581df17c4d9a99c96dfd9683dc6",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 436
+  },
+  {
+   "id": "GM139",
+   "src": "player_wep/wep_slmGun.png",
+   "md5": "47356e407bae81a6affbbcb8424c2134",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 336
+  },
+  {
+   "id": "GM140",
+   "src": "player_wep/wep_slmWand.png",
+   "md5": "03016756da7ac252848e8bd1d46e14ab",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 270
+  },
+  {
+   "id": "GM141",
+   "src": "player_wep/wep_smoke.png",
+   "md5": "7f11cbacdb54a9f1a77de9cc9cfe8b61",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 444
+  },
+  {
+   "id": "GM142",
+   "src": "player_wep/wep_smokeYY.png",
+   "md5": "e04fff224e12fb406ba57c975f916c4e",
+   "ext": ".png",
+   "width": 4096,
+   "height": 4096,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 74296
+  },
+  {
+   "id": "GM143",
+   "src": "player_wep/wep_usp.png",
+   "md5": "82acb391950ce2017b79ad133df49eb7",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 286
+  },
+  {
+   "id": "GM144",
+   "src": "player_wep/wep_uzi__gun.png",
+   "md5": "91c81368d9834fd2881967d6fdee0ce6",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 491
+  },
+  {
+   "id": "GM145",
+   "src": "player_wep/wep_xioaDao.png",
+   "md5": "0fcb3b5eeb8a4ea75d7d1c12bef13427",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 218
+  },
+  {
+   "id": "GM146",
+   "src": "theme/btn_blueHover.png",
+   "md5": "80adc4224ebb46958245bce87405225d",
+   "ext": ".png",
+   "width": 1000,
+   "height": 1000,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 8304
+  },
+  {
+   "id": "GM147",
+   "src": "theme/btn_blueNom.png",
+   "md5": "de763029ce8470f8dba4e264d7bdd852",
+   "ext": ".png",
+   "width": 1000,
+   "height": 1000,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 7508
+  },
+  {
+   "id": "GM148",
+   "src": "theme/btn_bluePressed.png",
+   "md5": "d5fe371f37769d0f0f6363ab5e3184c8",
+   "ext": ".png",
+   "width": 1000,
+   "height": 1000,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 8265
+  },
+  {
+   "id": "GM149",
+   "src": "theme/panel_blue.png",
+   "md5": "d348ef0ee6fa9f8faf90863a95ba7e1d",
+   "ext": ".png",
+   "width": 1000,
+   "height": 1000,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 185115
+  },
+  {
+   "id": "GM150",
+   "src": "tmap/gentle 32x32 v01.png",
+   "md5": "fb6d2c3701f17eac9b49e82b618ffd7b",
+   "ext": ".png",
+   "width": 128,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 4421
+  },
+  {
+   "id": "GM151",
+   "src": "tmap/gentle 32x32 v02.png",
+   "md5": "6c7d6a8efaeb5fc10a6aa419d6657112",
+   "ext": ".png",
+   "width": 128,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 4285
+  },
+  {
+   "id": "GM152",
+   "src": "tmap/gentle 32x32 v03.png",
+   "md5": "9771ef3e825e27b69b93846333e80f66",
+   "ext": ".png",
+   "width": 128,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 4159
+  },
+  {
+   "id": "GM153",
+   "src": "tmap/gentle forest v01.png",
+   "md5": "e70af41a80239e10394b83e25507fb84",
+   "ext": ".png",
+   "width": 256,
+   "height": 256,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 50935
+  },
+  {
+   "id": "GM154",
+   "src": "tmap/gentle forest v02.png",
+   "md5": "21c39d98dbae144a418712d1959661a0",
+   "ext": ".png",
+   "width": 256,
+   "height": 256,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 49760
+  },
+  {
+   "id": "GM155",
+   "src": "tmap/gentle forest v03.png",
+   "md5": "c7ef583ed2848b4432f4ae1c1c05eebc",
+   "ext": ".png",
+   "width": 256,
+   "height": 256,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 47176
+  },
+  {
+   "id": "GM156",
+   "src": "tmap/gentle trees 80x96 v01.png",
+   "md5": "3bbd1019cdcaecd6c0729011740a69c0",
+   "ext": ".png",
+   "width": 160,
+   "height": 96,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 7153
+  },
+  {
+   "id": "GM157",
+   "src": "tmap/gentle trees 80x96 v02.png",
+   "md5": "3b6298840cbd873fa071912cdd93d653",
+   "ext": ".png",
+   "width": 160,
+   "height": 96,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 7973
+  },
+  {
+   "id": "GM158",
+   "src": "tmap/gentle trees 80x96 v03.png",
+   "md5": "a81079655f207ce46ab2d06bd0d540c6",
+   "ext": ".png",
+   "width": 160,
+   "height": 96,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 7144
+  },
+  {
+   "id": "GM159",
+   "src": "tmap/roguelikeDungeon_transparent.png",
+   "md5": "0ff31d59ec6df6b46a66dcc16d9e283a",
+   "ext": ".png",
+   "width": 492,
+   "height": 305,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 31160
+  },
+  {
+   "id": "GM160",
+   "src": "tx/083C440029C7AACEC07DF28428A39501.png",
+   "md5": "083c440029c7aacec07df28428a39501",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 431
+  },
+  {
+   "id": "GM161",
+   "src": "tx/1758960636215.png",
+   "md5": "f00ec6c4846bdeb2a2e65e69786cdfcf",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 273
+  },
+  {
+   "id": "GM162",
+   "src": "tx/tx_boomLq.png",
+   "md5": "1b667013db8188b5ff00e55b65489bcc",
+   "ext": ".png",
+   "width": 4096,
+   "height": 4096,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 76191
+  },
+  {
+   "id": "GM163",
+   "src": "tx/tx_folderBoom.png",
+   "md5": "2abcf41f7e12dca2c4fbc31800c9d1eb",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 777
+  },
+  {
+   "id": "GM164",
+   "src": "tx/tx_jgRHit.png",
+   "md5": "4c16cddaa38e7c87115f29818ccbf9af",
+   "ext": ".png",
+   "width": 4096,
+   "height": 4096,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 72651
+  },
+  {
+   "id": "GM165",
+   "src": "tx/tx_lanhuoFire.png",
+   "md5": "245b63d129e8d2489b1cccd49e8a745d",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 426
+  },
+  {
+   "id": "GM166",
+   "src": "tx/tx_quanRed.png",
+   "md5": "a3094bac41711af8e2b5d4bb4032bc50",
+   "ext": ".png",
+   "width": 4096,
+   "height": 4096,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 67218
+  },
+  {
+   "id": "GM167",
+   "src": "tx/tx_smokeLq.png",
+   "md5": "c509937b78262c6628a2049582eada08",
+   "ext": ".png",
+   "width": 4096,
+   "height": 4096,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 76060
+  },
+  {
+   "id": "GM168",
+   "src": "ui/icon_zip.png",
+   "md5": "443ec122960921956f225c028892d099",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 419
+  },
+  {
+   "id": "GM169",
+   "src": "ui/ui_aimzhunXing.png",
+   "md5": "aabe52a077640bdc1e35cfed0781512b",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 163
+  },
+  {
+   "id": "GM170",
+   "src": "ui/ui_defDun.png",
+   "md5": "0fa917e26018265c1ed161f55916c9ef",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 229
+  },
+  {
+   "id": "GM171",
+   "src": "ui/ui_defeatedMessage.png",
+   "md5": "7af15ea69e29a47bfff81688749f8b6e",
+   "ext": ".png",
+   "width": 1280,
+   "height": 720,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 53755
+  },
+  {
+   "id": "GM172",
+   "src": "ui/ui_ganTanHao.png",
+   "md5": "5404a36d7a3f9ff5f2ca74205263a823",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 213
+  },
+  {
+   "id": "GM173",
+   "src": "ui/ui_greenQuan.png",
+   "md5": "8d583f4e5d879789faf8b0b43a8e9485",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 298
+  },
+  {
+   "id": "GM174",
+   "src": "ui/ui_gzcE.png",
+   "md5": "b979648deba0e90f7e161ffa3678b350",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 421
+  },
+  {
+   "id": "GM175",
+   "src": "ui/ui_gzcQ.png",
+   "md5": "cb70c8599e35fb8fec9f7ac969bd9445",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 476
+  },
+  {
+   "id": "GM176",
+   "src": "ui/ui_gzcRm.png",
+   "md5": "b7a43be8492100a085692960aee9b86b",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 453
+  },
+  {
+   "id": "GM177",
+   "src": "ui/ui_gzcSp.png",
+   "md5": "19f6a895d22d08fd7dfa88f548e6f067",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 313
+  },
+  {
+   "id": "GM178",
+   "src": "ui/ui_heiKuai.png",
+   "md5": "211f311a17363d861cf5aef187827085",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 116
+  },
+  {
+   "id": "GM179",
+   "src": "ui/ui_hitShow.png",
+   "md5": "287608639209cf32c8b28efdf0ec72bd",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 220
+  },
+  {
+   "id": "GM180",
+   "src": "ui/ui_hitShow_btnn.png",
+   "md5": "385f26d9cf47737bced6696d03a4a843",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 225
+  },
+  {
+   "id": "GM181",
+   "src": "ui/ui_hitShow_btny.png",
+   "md5": "419a114513666af3927a737d10e2b3c2",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 181
+  },
+  {
+   "id": "GM182",
+   "src": "ui/ui_hongKuai.png",
+   "md5": "7919c93f8cdbce33e426486b26f0821a",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 121
+  },
+  {
+   "id": "GM183",
+   "src": "ui/ui_hongXin.png",
+   "md5": "e1405954493bd4f6bc54223aee6a4f7d",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 276
+  },
+  {
+   "id": "GM184",
+   "src": "ui/ui_huiKuai.png",
+   "md5": "176b0a0b3ef9dd5eac2e066e29e713e6",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 118
+  },
+  {
+   "id": "GM185",
+   "src": "ui/ui_noGood.png",
+   "md5": "21e2189cf82474bcafac0568fcaacf27",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 241
+  },
+  {
+   "id": "GM186",
+   "src": "ui/ui_peopenHead.png",
+   "md5": "da352370f03dfbbe23a2025e25dc7503",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 193
+  },
+  {
+   "id": "GM187",
+   "src": "ui/ui_peopleHead.png",
+   "md5": "bce39e07625690c9336a8719932e5adb",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 208
+  },
+  {
+   "id": "GM188",
+   "src": "ui/ui_poDian.png",
+   "md5": "701a6e1d3cd0a62ca278669721f2b4c5",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 142
+  },
+  {
+   "id": "GM189",
+   "src": "ui/ui_rocker_ban.png",
+   "md5": "42306b504587c6a21cbdbb6cb9535533",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 237
+  },
+  {
+   "id": "GM190",
+   "src": "ui/ui_rocker_gan.png",
+   "md5": "fcc0a33988d69b894df73c7021600a77",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 176
+  },
+  {
+   "id": "GM191",
+   "src": "ui/ui_shop.png",
+   "md5": "f1d7f135be2d7118f4ad6fb7966dffe0",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 391
+  },
+  {
+   "id": "GM192",
+   "src": "ui/ui_skill_gzcGd.png",
+   "md5": "ddc69e398b6545e4be4b342a05505ade",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 372
+  },
+  {
+   "id": "GM193",
+   "src": "ui/ui_victoryMessage.png",
+   "md5": "898387b075598cd30afbe7ada0a426c5",
+   "ext": ".png",
+   "width": 1280,
+   "height": 720,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 65273
+  },
+  {
+   "id": "GM194",
+   "src": "ui/ui_wepGoods.png",
+   "md5": "b33eb1238ea58db2f82dac3fd0a71c4a",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 302
+  },
+  {
+   "id": "GM195",
+   "src": "ui/ui_zhunxing.png",
+   "md5": "13fa7292aef682c10bea15e9ee5a82de",
+   "ext": ".png",
+   "width": 32,
+   "height": 32,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 150
+  },
+  {
+   "id": "GM196",
+   "src": "ui/触屏选项.png",
+   "md5": "35d8dfc2c04d3c2717f604be6280162c",
+   "ext": ".png",
+   "width": 129,
+   "height": 210,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 33509
+  },
+  {
+   "id": "GM197",
+   "src": "ui/键鼠选项.png",
+   "md5": "5e362b6eba04312d6a49deeb2ce7474c",
+   "ext": ".png",
+   "width": 212,
+   "height": 156,
+   "is_animated": false,
+   "n_frames": 1,
+   "size_bytes": 23255
+  }
+ ],
+ "audio": [
+  {
+   "id": "AU015",
+   "src": "sound_BGM/充满回忆的地方.mp3",
+   "md5": "c4f5f6eb52f4418730ef1df4abebd302",
+   "size_bytes": 1821157
+  },
+  {
+   "id": "AU016",
+   "src": "sound_BGM/决战之夜.mp3",
+   "md5": "458daf7f3463ad4696f5d308978f445d",
+   "size_bytes": 2885227
+  },
+  {
+   "id": "AU017",
+   "src": "sound_BGM/夜晚激战.mp3",
+   "md5": "1240bca8f98f00548617c5ea7e6c5d4a",
+   "size_bytes": 2942301
+  },
+  {
+   "id": "AU018",
+   "src": "sound_BGM/安宁下午.mp3",
+   "md5": "f12ffa303b2d80f1987d973947528911",
+   "size_bytes": 2065281
+  },
+  {
+   "id": "AU019",
+   "src": "sound_BGM/尖端交锋.mp3",
+   "md5": "c78c5a78a40ac350c8f049610b35abc7",
+   "size_bytes": 1962779
+  },
+  {
+   "id": "AU020",
+   "src": "sound_BGM/强势出击.mp3",
+   "md5": "bdd97451603e74315ef39684615b0fec",
+   "size_bytes": 3033550
+  },
+  {
+   "id": "AU021",
+   "src": "sound_BGM/急速激战.mp3",
+   "md5": "dcceb0abc445974b625add69727cb903",
+   "size_bytes": 4937314
+  },
+  {
+   "id": "AU022",
+   "src": "sound_BGM/新的早晨.mp3",
+   "md5": "0d4b76517f72142aee27670042404a64",
+   "size_bytes": 2374132
+  },
+  {
+   "id": "AU023",
+   "src": "sound_BGM/未知身影.mp3",
+   "md5": "815cb84dbfc593ebdd50ac0e475aaa96",
+   "size_bytes": 2157750
+  },
+  {
+   "id": "AU024",
+   "src": "sound_BGM/欣慰时刻.mp3",
+   "md5": "1562d50729f22ec0d7c09b94e886d394",
+   "size_bytes": 1978700
+  },
+  {
+   "id": "AU025",
+   "src": "sound_BGM/璀璨谢幕之时.mp3",
+   "md5": "cbfde106338ddbd0ab30254485120985",
+   "size_bytes": 1805539
+  },
+  {
+   "id": "AU026",
+   "src": "sound_BGM/繁星点点.mp3",
+   "md5": "46c480543e9a402b55364f1dc91b05ce",
+   "size_bytes": 2616815
+  },
+  {
+   "id": "AU027",
+   "src": "sound_BGM/迷雾战斗.mp3",
+   "md5": "abe0a6bd31a7265dc7f9623faa5096e5",
+   "size_bytes": 2277640
+  },
+  {
+   "id": "AU028",
+   "src": "sound_BGM/重装上阵.mp3",
+   "md5": "682f1d53a928139e1b02a81040ee82a8",
+   "size_bytes": 3045479
+  },
+  {
+   "id": "AU029",
+   "src": "sound_roleYY/gzc/behit0.mp3",
+   "md5": "d2cce8c01bc1aa95db8725d1388ca255",
+   "size_bytes": 44681
+  },
+  {
+   "id": "AU030",
+   "src": "sound_roleYY/gzc/chess.mp3",
+   "md5": "d521bd8c677da41f7a53f2bab8b0087b",
+   "size_bytes": 80393
+  },
+  {
+   "id": "AU031",
+   "src": "sound_roleYY/gzc/die.mp3",
+   "md5": "25385fab7d3e223641a043f51c1d02f5",
+   "size_bytes": 80777
+  },
+  {
+   "id": "AU032",
+   "src": "sound_roleYY/gzc/frightWin.mp3",
+   "md5": "5dc02823ff9c96b490202791171404cc",
+   "size_bytes": 67145
+  },
+  {
+   "id": "AU033",
+   "src": "sound_roleYY/gzc/levelUp.mp3",
+   "md5": "22f17d5ddbda67269077b8dc70db574d",
+   "size_bytes": 72521
+  },
+  {
+   "id": "AU034",
+   "src": "sound_roleYY/gzc/tap0.mp3",
+   "md5": "af568b36203652209de1590a866a370d",
+   "size_bytes": 63785
+  },
+  {
+   "id": "AU035",
+   "src": "sound_roleYY/gzc/tap1.mp3",
+   "md5": "86a65a71496f066c1a05a144d7e25076",
+   "size_bytes": 74633
+  },
+  {
+   "id": "AU036",
+   "src": "sound_roleYY/story/zkjAndWsySayAAA.mp3",
+   "md5": "a7094ba290e5118164757c4e8afdf924",
+   "size_bytes": 89225
+  },
+  {
+   "id": "AU037",
+   "src": "sound_yx/buttonFounc.mp3",
+   "md5": "6cd134fc20274c5bc4a3d33094dfbf34",
+   "size_bytes": 12373
+  },
+  {
+   "id": "AU038",
+   "src": "sound_yx/fireBoomYx.mp3",
+   "md5": "9a9c7aee7541b9eba4123cc2bf3abfc9",
+   "size_bytes": 128984
+  },
+  {
+   "id": "AU039",
+   "src": "sound_yx/hitYx.mp3",
+   "md5": "3f8b6006fd351d71c7344e464a809f13",
+   "size_bytes": 14463
+  },
+  {
+   "id": "AU040",
+   "src": "sound_yx/shootFutYx.mp3",
+   "md5": "3e76480244fb8aade357ff2cb21e53e7",
+   "size_bytes": 17389
+  },
+  {
+   "id": "AU041",
+   "src": "sound_yx/sound_sdxl.mp3",
+   "md5": "28df1f913a7b0ff2e6c020e690c3b056",
+   "size_bytes": 92622
+  },
+  {
+   "id": "AU042",
+   "src": "sound_yx/sound_usp.mp3",
+   "md5": "6304180d010afcf0422d51f6852d7fcb",
+   "size_bytes": 27420
+  },
+  {
+   "id": "AU043",
+   "src": "sound_yx/yx_slm_hit.mp3",
+   "md5": "514e4cf3f84f7147bbefdae09a2ad45a",
+   "size_bytes": 20733
+  }
+ ]
+}

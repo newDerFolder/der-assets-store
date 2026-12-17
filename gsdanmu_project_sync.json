@@ -1,0 +1,408 @@
+{
+ "source_project": "C:/godotProject/gsDanmu",
+ "note": "只读复制，源工程未做任何改动；op.ogv（310MB 视频）未入库",
+ "excluded": [
+  "sc/op.ogv"
+ ],
+ "entries": [
+  {
+   "source": "C:/godotProject/gsDanmu/galtalk/galTalk_res/icon/icon_error.png",
+   "repo_path": "assets/游戏资源/gsdanmu/galtalk/galTalk_res/icon/icon_error.png",
+   "kind": "galtalk",
+   "size_bytes": 315,
+   "md5": "06c543cb44fa711da4c65db6c0f3d30d"
+  },
+  {
+   "source": "C:/godotProject/gsDanmu/galtalk/galTalk_res/icon/icon_error.png.import",
+   "repo_path": "assets/游戏资源/gsdanmu/galtalk/galTalk_res/icon/icon_error.png.import",
+   "kind": "galtalk",
+   "size_bytes": 958,
+   "md5": "7416b424d4f67dc52181268d10db02cb"
+  },
+  {
+   "source": "C:/godotProject/gsDanmu/galtalk/galTalk_res/icon/icon_true.png",
+   "repo_path": "assets/游戏资源/gsdanmu/galtalk/galTalk_res/icon/icon_true.png",
+   "kind": "galtalk",
+   "size_bytes": 277,
+   "md5": "e50c584971dd777fae935bd7b4d9572b"
+  },
+  {
+   "source": "C:/godotProject/gsDanmu/galtalk/galTalk_res/icon/icon_true.png.import",
+   "repo_path": "assets/游戏资源/gsdanmu/galtalk/galTalk_res/icon/icon_true.png.import",
+   "kind": "galtalk",
+   "size_bytes": 955,
+   "md5": "81e131159c61d26f580ad1fe9e0a3b21"
+  },
+  {
+   "source": "C:/godotProject/gsDanmu/galtalk/galTalk_res/icon/icon_warn.png",
+   "repo_path": "assets/游戏资源/gsdanmu/galtalk/galTalk_res/icon/icon_warn.png",
+   "kind": "galtalk",
+   "size_bytes": 279,
+   "md5": "fba8418b96494051390b84a4a8818c63"
+  },
+  {
+   "source": "C:/godotProject/gsDanmu/galtalk/galTalk_res/icon/icon_warn.png.import",
+   "repo_path": "assets/游戏资源/gsdanmu/galtalk/galTalk_res/icon/icon_warn.png.import",
+   "kind": "galtalk",
+   "size_bytes": 955,
+   "md5": "5e1f4ffcf5c35bc447ca85671f8e95f7"
+  },
+  {
+   "source": "C:/godotProject/gsDanmu/galtalk/galTalk_res/verRes/GalTalkLoadingV0-3.png",
+   "repo_path": "assets/游戏资源/gsdanmu/galtalk/galTalk_res/verRes/GalTalkLoadingV0-3.png",
+   "kind": "galtalk",
+   "size_bytes": 1201499,
+   "md5": "69703ef9328ce43b5c02a8c3363aed00"
+  },
+  {
+   "source": "C:/godotProject/gsDanmu/galtalk/galTalk_res/verRes/GalTalkLoadingV0-3.png.import",
+   "repo_path": "assets/游戏资源/gsdanmu/galtalk/galTalk_res/verRes/GalTalkLoadingV0-3.png.import",
+   "kind": "galtalk",
+   "size_bytes": 985,
+   "md5": "e182bf39832fa86abdbad579fc38c83c"
+  },
+  {
+   "source": "C:/godotProject/gsDanmu/galtalk/galTalk_sc/background_pack.png",
+   "repo_path": "assets/游戏资源/gsdanmu/galtalk/galTalk_sc/background_pack.png",
+   "kind": "galtalk",
+   "size_bytes": 266628,
+   "md5": "2f7b757f3f2f34fbdaa8ec89f67d4b0f"
+  },
+  {
+   "source": "C:/godotProject/gsDanmu/galtalk/galTalk_sc/background_pack.png.import",
+   "repo_path": "assets/游戏资源/gsdanmu/galtalk/galTalk_sc/background_pack.png.import",
+   "kind": "galtalk",
+   "size_bytes": 968,
+   "md5": "26ed095c29a37adcfe694cf7fa0cfa91"
+  },
+  {
+   "source": "C:/godotProject/gsDanmu/galtalk/galTalk_sc/bg_bookSea.png",
+   "repo_path": "assets/游戏资源/gsdanmu/galtalk/galTalk_sc/bg_bookSea.png",
+   "kind": "galtalk",
+   "size_bytes": 120397,
+   "md5": "0da6c0615f23f6a4bc4f34ecd6e9885f"
+  },
+  {
+   "source": "C:/godotProject/gsDanmu/galtalk/galTalk_sc/bg_bookSea.png.import",
+   "repo_path": "assets/游戏资源/gsdanmu/galtalk/galTalk_sc/bg_bookSea.png.import",
+   "kind": "galtalk",
+   "size_bytes": 953,
+   "md5": "588b99c13e251af641897d8fa9d32e05"
+  },
+  {
+   "source": "C:/godotProject/gsDanmu/galtalk/galTalk_sc/bg_galtalkHomeBook.png",
+   "repo_path": "assets/游戏资源/gsdanmu/galtalk/galTalk_sc/bg_galtalkHomeBook.png",
+   "kind": "galtalk",
+   "size_bytes": 420623,
+   "md5": "43d29a6c01962af297de8dc4f588a0ec"
+  },
+  {
+   "source": "C:/godotProject/gsDanmu/galtalk/galTalk_sc/bg_galtalkHomeBook.png.import",
+   "repo_path": "assets/游戏资源/gsdanmu/galtalk/galTalk_sc/bg_galtalkHomeBook.png.import",
+   "kind": "galtalk",
+   "size_bytes": 977,
+   "md5": "450a2496a9d12cfb847a4230a7152285"
+  },
+  {
+   "source": "C:/godotProject/gsDanmu/galtalk/galTalk_sc/galTalkBackground.png",
+   "repo_path": "assets/游戏资源/gsdanmu/galtalk/galTalk_sc/galTalkBackground.png",
+   "kind": "galtalk",
+   "size_bytes": 37424,
+   "md5": "4b0fda15e4f8b6cc37a84f610e7da1f2"
+  },
+  {
+   "source": "C:/godotProject/gsDanmu/galtalk/galTalk_sc/galTalkBackground.png.import",
+   "repo_path": "assets/游戏资源/gsdanmu/galtalk/galTalk_sc/galTalkBackground.png.import",
+   "kind": "galtalk",
+   "size_bytes": 974,
+   "md5": "025203818e3898cafa660bf93a2db6b6"
+  },
+  {
+   "source": "C:/godotProject/gsDanmu/galtalk/galTalk_sc/gui_talkPanel.png",
+   "repo_path": "assets/游戏资源/gsdanmu/galtalk/galTalk_sc/gui_talkPanel.png",
+   "kind": "galtalk",
+   "size_bytes": 179919,
+   "md5": "618218ee9b65c4321d5c291545226ca4"
+  },
+  {
+   "source": "C:/godotProject/gsDanmu/galtalk/galTalk_sc/gui_talkPanel.png.import",
+   "repo_path": "assets/游戏资源/gsdanmu/galtalk/galTalk_sc/gui_talkPanel.png.import",
+   "kind": "galtalk",
+   "size_bytes": 961,
+   "md5": "55ce8dbda005c9f5658ad97f09c04200"
+  },
+  {
+   "source": "C:/godotProject/gsDanmu/galtalk/galTalk_sc/icon_background.png",
+   "repo_path": "assets/游戏资源/gsdanmu/galtalk/galTalk_sc/icon_background.png",
+   "kind": "galtalk",
+   "size_bytes": 217,
+   "md5": "e5fa016476c952eadbe63d272a6cdf5c"
+  },
+  {
+   "source": "C:/godotProject/gsDanmu/galtalk/galTalk_sc/icon_background.png.import",
+   "repo_path": "assets/游戏资源/gsdanmu/galtalk/galTalk_sc/icon_background.png.import",
+   "kind": "galtalk",
+   "size_bytes": 968,
+   "md5": "1ccf41e6b01182b8d105d5a4ec3f6e85"
+  },
+  {
+   "source": "C:/godotProject/gsDanmu/galtalk/galTalk_sc/icon_file.png",
+   "repo_path": "assets/游戏资源/gsdanmu/galtalk/galTalk_sc/icon_file.png",
+   "kind": "galtalk",
+   "size_bytes": 208,
+   "md5": "82e8b283fba6ca86c2beaf235a97d22a"
+  },
+  {
+   "source": "C:/godotProject/gsDanmu/galtalk/galTalk_sc/icon_file.png.import",
+   "repo_path": "assets/游戏资源/gsdanmu/galtalk/galTalk_sc/icon_file.png.import",
+   "kind": "galtalk",
+   "size_bytes": 950,
+   "md5": "04b6c8858e461378aed418aa877d4553"
+  },
+  {
+   "source": "C:/godotProject/gsDanmu/galtalk/galTalk_sc/icon_galTalk.png",
+   "repo_path": "assets/游戏资源/gsdanmu/galtalk/galTalk_sc/icon_galTalk.png",
+   "kind": "galtalk",
+   "size_bytes": 353,
+   "md5": "b8a1ae302cc1761197ed8b551675320e"
+  },
+  {
+   "source": "C:/godotProject/gsDanmu/galtalk/galTalk_sc/icon_galTalk.png.import",
+   "repo_path": "assets/游戏资源/gsdanmu/galtalk/galTalk_sc/icon_galTalk.png.import",
+   "kind": "galtalk",
+   "size_bytes": 959,
+   "md5": "765a6d621235e171b8773184ef3b2a13"
+  },
+  {
+   "source": "C:/godotProject/gsDanmu/galtalk/galTalk_sc/icon_galTalkNoKuang.png",
+   "repo_path": "assets/游戏资源/gsdanmu/galtalk/galTalk_sc/icon_galTalkNoKuang.png",
+   "kind": "galtalk",
+   "size_bytes": 335,
+   "md5": "ddea853b25b2c8b252db5298264a0349"
+  },
+  {
+   "source": "C:/godotProject/gsDanmu/galtalk/galTalk_sc/icon_galTalkNoKuang.png.import",
+   "repo_path": "assets/游戏资源/gsdanmu/galtalk/galTalk_sc/icon_galTalkNoKuang.png.import",
+   "kind": "galtalk",
+   "size_bytes": 980,
+   "md5": "f8f43d26ffc78f49543e1a456a40716b"
+  },
+  {
+   "source": "C:/godotProject/gsDanmu/galtalk/galTalk_sc/icon_music.png",
+   "repo_path": "assets/游戏资源/gsdanmu/galtalk/galTalk_sc/icon_music.png",
+   "kind": "galtalk",
+   "size_bytes": 310,
+   "md5": "883587eacd19471f2c8ae57fab6b1679"
+  },
+  {
+   "source": "C:/godotProject/gsDanmu/galtalk/galTalk_sc/icon_music.png.import",
+   "repo_path": "assets/游戏资源/gsdanmu/galtalk/galTalk_sc/icon_music.png.import",
+   "kind": "galtalk",
+   "size_bytes": 953,
+   "md5": "20fda75d5fa69b40bcbda43ad007ecd3"
+  },
+  {
+   "source": "C:/godotProject/gsDanmu/galtalk/galTalk_sc/icon_project.png",
+   "repo_path": "assets/游戏资源/gsdanmu/galtalk/galTalk_sc/icon_project.png",
+   "kind": "galtalk",
+   "size_bytes": 270,
+   "md5": "715c8a63639ea9862be697e4c6d82fcb"
+  },
+  {
+   "source": "C:/godotProject/gsDanmu/galtalk/galTalk_sc/icon_project.png.import",
+   "repo_path": "assets/游戏资源/gsdanmu/galtalk/galTalk_sc/icon_project.png.import",
+   "kind": "galtalk",
+   "size_bytes": 959,
+   "md5": "1ce37412b58924b0ce12096478819081"
+  },
+  {
+   "source": "C:/godotProject/gsDanmu/galtalk/galTalk_sc/icon_role.png",
+   "repo_path": "assets/游戏资源/gsdanmu/galtalk/galTalk_sc/icon_role.png",
+   "kind": "galtalk",
+   "size_bytes": 251,
+   "md5": "4d7365bc405a192c80892696fcea6d7c"
+  },
+  {
+   "source": "C:/godotProject/gsDanmu/galtalk/galTalk_sc/icon_role.png.import",
+   "repo_path": "assets/游戏资源/gsdanmu/galtalk/galTalk_sc/icon_role.png.import",
+   "kind": "galtalk",
+   "size_bytes": 950,
+   "md5": "c47940b5c63238d4faec6c728c5de58a"
+  },
+  {
+   "source": "C:/godotProject/gsDanmu/galtalk/galTalk_sc/icon_run.png",
+   "repo_path": "assets/游戏资源/gsdanmu/galtalk/galTalk_sc/icon_run.png",
+   "kind": "galtalk",
+   "size_bytes": 265,
+   "md5": "e9a878c97433f99e72d9ad83a4ce18f5"
+  },
+  {
+   "source": "C:/godotProject/gsDanmu/galtalk/galTalk_sc/icon_run.png.import",
+   "repo_path": "assets/游戏资源/gsdanmu/galtalk/galTalk_sc/icon_run.png.import",
+   "kind": "galtalk",
+   "size_bytes": 946,
+   "md5": "18ce036ef111e0db321775620a9465a6"
+  },
+  {
+   "source": "C:/godotProject/gsDanmu/galtalk/galTalk_sc/icon_scence.png",
+   "repo_path": "assets/游戏资源/gsdanmu/galtalk/galTalk_sc/icon_scence.png",
+   "kind": "galtalk",
+   "size_bytes": 283,
+   "md5": "dca09b4a99d8fe12b0c5d9124de996ad"
+  },
+  {
+   "source": "C:/godotProject/gsDanmu/galtalk/galTalk_sc/icon_scence.png.import",
+   "repo_path": "assets/游戏资源/gsdanmu/galtalk/galTalk_sc/icon_scence.png.import",
+   "kind": "galtalk",
+   "size_bytes": 955,
+   "md5": "d1d48aeb56eb18515a149a61516b6cf8"
+  },
+  {
+   "source": "C:/godotProject/gsDanmu/galtalk/galTalk_sc/icon_sound.png",
+   "repo_path": "assets/游戏资源/gsdanmu/galtalk/galTalk_sc/icon_sound.png",
+   "kind": "galtalk",
+   "size_bytes": 311,
+   "md5": "bb4ac276d188532400394943c2d71bd5"
+  },
+  {
+   "source": "C:/godotProject/gsDanmu/galtalk/galTalk_sc/icon_sound.png.import",
+   "repo_path": "assets/游戏资源/gsdanmu/galtalk/galTalk_sc/icon_sound.png.import",
+   "kind": "galtalk",
+   "size_bytes": 952,
+   "md5": "0c3fe4591ddfa4fc6adc75d1dad7e9d1"
+  },
+  {
+   "source": "C:/godotProject/gsDanmu/galtalk/galTalk_sc/icon_talk.png",
+   "repo_path": "assets/游戏资源/gsdanmu/galtalk/galTalk_sc/icon_talk.png",
+   "kind": "galtalk",
+   "size_bytes": 267,
+   "md5": "86ab162ac20b80e11008c60295ad37e9"
+  },
+  {
+   "source": "C:/godotProject/gsDanmu/galtalk/galTalk_sc/icon_talk.png.import",
+   "repo_path": "assets/游戏资源/gsdanmu/galtalk/galTalk_sc/icon_talk.png.import",
+   "kind": "galtalk",
+   "size_bytes": 950,
+   "md5": "2f08a51e760ea5c3e484362c40a29d88"
+  },
+  {
+   "source": "C:/godotProject/gsDanmu/galtalk/galTalk_sc/icon_talkList_window.png",
+   "repo_path": "assets/游戏资源/gsdanmu/galtalk/galTalk_sc/icon_talkList_window.png",
+   "kind": "galtalk",
+   "size_bytes": 242,
+   "md5": "0b348bbae56e0517ba8f64a5e16c1c18"
+  },
+  {
+   "source": "C:/godotProject/gsDanmu/galtalk/galTalk_sc/icon_talkList_window.png.import",
+   "repo_path": "assets/游戏资源/gsdanmu/galtalk/galTalk_sc/icon_talkList_window.png.import",
+   "kind": "galtalk",
+   "size_bytes": 983,
+   "md5": "bf4dd988a09459175831b3db63e77d9f"
+  },
+  {
+   "source": "C:/godotProject/gsDanmu/galtalk/galTalk_sc/icon_text.png",
+   "repo_path": "assets/游戏资源/gsdanmu/galtalk/galTalk_sc/icon_text.png",
+   "kind": "galtalk",
+   "size_bytes": 298,
+   "md5": "8499ff2533d1683f289509a3e7d9d2cb"
+  },
+  {
+   "source": "C:/godotProject/gsDanmu/galtalk/galTalk_sc/icon_text.png.import",
+   "repo_path": "assets/游戏资源/gsdanmu/galtalk/galTalk_sc/icon_text.png.import",
+   "kind": "galtalk",
+   "size_bytes": 950,
+   "md5": "6351a02ab8ae6686b5d80b602a2c7341"
+  },
+  {
+   "source": "C:/godotProject/gsDanmu/galtalk/galTalk_sc/icon_writer.png",
+   "repo_path": "assets/游戏资源/gsdanmu/galtalk/galTalk_sc/icon_writer.png",
+   "kind": "galtalk",
+   "size_bytes": 261,
+   "md5": "91b2e8703a58d3c8d6b223930edf6c1a"
+  },
+  {
+   "source": "C:/godotProject/gsDanmu/galtalk/galTalk_sc/icon_writer.png.import",
+   "repo_path": "assets/游戏资源/gsdanmu/galtalk/galTalk_sc/icon_writer.png.import",
+   "kind": "galtalk",
+   "size_bytes": 956,
+   "md5": "dd5f1642fb09d1940f3f646aac55d540"
+  },
+  {
+   "source": "C:/godotProject/gsDanmu/galtalk/galTalk_sc/role_folder_body.png",
+   "repo_path": "assets/游戏资源/gsdanmu/galtalk/galTalk_sc/role_folder_body.png",
+   "kind": "galtalk",
+   "size_bytes": 129306,
+   "md5": "4844ea3496692e93ed7b813bf9962b9f"
+  },
+  {
+   "source": "C:/godotProject/gsDanmu/galtalk/galTalk_sc/role_folder_body.png.import",
+   "repo_path": "assets/游戏资源/gsdanmu/galtalk/galTalk_sc/role_folder_body.png.import",
+   "kind": "galtalk",
+   "size_bytes": 971,
+   "md5": "04152ff269d0de1eee10a4a8e0f35573"
+  },
+  {
+   "source": "C:/godotProject/gsDanmu/galtalk/galTalk_sc/ui_zungXin.png",
+   "repo_path": "assets/游戏资源/gsdanmu/galtalk/galTalk_sc/ui_zungXin.png",
+   "kind": "galtalk",
+   "size_bytes": 147,
+   "md5": "5c98740ab2f4bf0bfbc28adbe084e3fc"
+  },
+  {
+   "source": "C:/godotProject/gsDanmu/galtalk/galTalk_sc/ui_zungXin.png.import",
+   "repo_path": "assets/游戏资源/gsdanmu/galtalk/galTalk_sc/ui_zungXin.png.import",
+   "kind": "galtalk",
+   "size_bytes": 952,
+   "md5": "8a6668a2004713f15b723b6f7e1dbf0b"
+  },
+  {
+   "source": "C:/godotProject/gsDanmu/icon.svg",
+   "repo_path": "assets/游戏资源/gsdanmu/icon.svg",
+   "kind": "project_icon",
+   "size_bytes": 994,
+   "md5": "0eed98577cbbf02f0bdc0f5c9f70465b"
+  },
+  {
+   "source": "C:/godotProject/gsDanmu/icon.svg.import",
+   "repo_path": "assets/游戏资源/gsdanmu/icon.svg.import",
+   "kind": "project_icon",
+   "size_bytes": 1013,
+   "md5": "af1b3d07afccc49d7e0a64ba22616ee6"
+  },
+  {
+   "source": "C:/godotProject/gsDanmu/sc/lh/屏幕截图 2025-08-07 222347.png",
+   "repo_path": "assets/游戏资源/gsdanmu/lh/屏幕截图 2025-08-07 222347.png",
+   "kind": "sc_new_media",
+   "size_bytes": 895501,
+   "md5": "d01274d4d01ee979a3e6bbb09956f973"
+  },
+  {
+   "source": "C:/godotProject/gsDanmu/sc/lh/屏幕截图 2025-08-07 222859.png",
+   "repo_path": "assets/游戏资源/gsdanmu/lh/屏幕截图 2025-08-07 222859.png",
+   "kind": "sc_new_media",
+   "size_bytes": 878084,
+   "md5": "9fa5c19365a15239d9613dde279b9620"
+  },
+  {
+   "source": "C:/godotProject/gsDanmu/sc/lh/屏幕截图 2025-08-07 223041.png",
+   "repo_path": "assets/游戏资源/gsdanmu/lh/屏幕截图 2025-08-07 223041.png",
+   "kind": "sc_new_media",
+   "size_bytes": 799943,
+   "md5": "73a1f6adb8f83642ae543f9c16bc42b1"
+  },
+  {
+   "source": "C:/godotProject/gsDanmu/sc/lh/屏幕截图 2025-08-07 223133.png",
+   "repo_path": "assets/游戏资源/gsdanmu/lh/屏幕截图 2025-08-07 223133.png",
+   "kind": "sc_new_media",
+   "size_bytes": 834735,
+   "md5": "c1352a4acbed009a17ab0a64ef6ba50e"
+  },
+  {
+   "source": "C:/godotProject/gsDanmu/sc/lh/屏幕截图 2025-08-08 124108.png",
+   "repo_path": "assets/游戏资源/gsdanmu/lh/屏幕截图 2025-08-08 124108.png",
+   "kind": "sc_new_media",
+   "size_bytes": 795303,
+   "md5": "46d76466210785ab0aca1203160ecfcc"
+  }
+ ]
+}

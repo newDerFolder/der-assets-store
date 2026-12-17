@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
-"""生成 分类总览.html：合并 Pixel Studio 原 2177 张 + 新增收纳 86 张，按 6 类展示，链接指向 assets/"""
-import os, json, html, collections, re
+"""生成 分类总览.html：合并 Pixel Studio 原 2177 张 + 新增收纳 86 张 + 游戏资源归类的 197 张 + 音频 43 个（14 + gsdanmu 29），链接指向 assets/"""
+import os, json, html, collections, re, datetime
 from PIL import Image, ImageDraw
 from config import BASE, OUT
 
@@ -23,9 +23,25 @@ if os.path.exists(audio_path):
     audio_entries = json.load(open(audio_path, encoding='utf-8'))['new_entries']
     for o in audio_entries:
         o['origin'] = o.get('source_group', '')
-rows = rows + new_entries + audio_entries
-n_img = sum(1 for o in rows if o['cat'] != '音频')
-n_aud = sum(1 for o in rows if o['cat'] == '音频')
+        o['is_audio'] = True
+
+# 游戏资源（gsdanmu）唯一内容：已归入六大分类的 197 张图片（gs_mapping.json）
+gs_path = os.path.join(OUT, 'gs_mapping.json')
+gs_entries = []
+if os.path.exists(gs_path):
+    gs_entries = json.load(open(gs_path, encoding='utf-8'))['new_entries']
+    for o in gs_entries:
+        o['origin'] = o.get('source_group', '')
+
+rows = rows + new_entries + audio_entries + gs_entries
+
+
+def is_audio(o):
+    return bool(o.get('is_audio')) or o['cat'] == '音频'
+
+
+n_img = sum(1 for o in rows if not is_audio(o))
+n_aud = sum(1 for o in rows if is_audio(o))
 
 
 def make_checker(size, sq=8):
@@ -47,6 +63,12 @@ def make_thumb(o):
     if os.path.exists(dst):
         return
     p = os.path.join(BASE, o['new_rel'].replace('/', os.sep))
+    if o['new_rel'].lower().endswith('.svg'):
+        canvas = CHECKER.copy().convert('RGBA')
+        d = ImageDraw.Draw(canvas)
+        d.text((BOX // 2 - 12, BOX // 2 - 6), 'SVG', fill=(90, 90, 120))
+        canvas.convert('RGB').save(dst)
+        return
     try:
         im = Image.open(p); im.seek(0); im = im.convert('RGBA')
         bb = im.getchannel('A').getbbox()
@@ -67,7 +89,7 @@ def make_thumb(o):
 
 
 for o in rows:
-    if o['cat'] != '音频':
+    if not is_audio(o):
         make_thumb(o)
 
 
@@ -133,11 +155,12 @@ def card(o):
     src = source_text(o)
     search = (o['new_fn'] + ' ' + o['old_rel'] + ' ' + o['desc'] + ' ' + origin + ' ' + date + ' ' + src).lower()
     date_html = f'<div class="meta dt" title="推测日期（来自原文件名时间戳或文件修改时间）">时间：{html.escape(date)}</div>' if date else '<div class="meta dt">时间：—</div>'
+    dims = f"{o['width']}×{o['height']}" if o.get('width') else human_size(o.get('size_bytes'))
     return f'''<div class="card {conf_cls}" data-s="{html.escape(search)}">
 <div class="th"><img loading="lazy" src="thumbs/{o['id']}.png" width="112" height="112" alt=""></div>
 <div class="nm" title="{desc}">{html.escape(o['new_fn'])}{badge}</div>
 <div class="old" title="{oldrel}">{'↪ ' if changed else ''}{oldrel}</div>
-<div class="meta">{o['width']}×{o['height']}{' · GIF' + str(o['n_frames']) if o.get('is_animated') else ''} · {o['id']}</div>
+<div class="meta">{dims}{' · GIF' + str(o['n_frames']) if o.get('is_animated') else ''} · {o['id']}</div>
 {date_html}
 <div class="meta src" title="{html.escape(src)}">来源：{html.escape(src)}</div>
 <div class="desc">{desc}</div>
@@ -150,7 +173,7 @@ for o in rows:
     by[o['cat']].append(o)
 
 stats = {c: len(by[c]) for c in CAT_ORDER}
-n_img = sum(1 for o in rows if o['cat'] != '音频')
+n_img = sum(1 for o in rows if not is_audio(o))
 total = len(rows)
 parts = []
 parts.append('''<!doctype html><html lang="zh"><head><meta charset="utf-8">
@@ -187,7 +210,7 @@ a.orig{display:inline-block;margin-top:4px;font-size:11px;color:#48c;text-decora
 .hidden{display:none!important}
 </style></head><body>
 <header><h1>素材分类总览（共 %d 个素材：%d 张图片 + %d 个音频）</h1>
-<p>按分类分组 · 卡片显示：新文件名（粗体）/ 原路径（灰）/ 尺寸 / 时间（推测日期）/ 来源（原目录或项目）/ 描述 · 红框=低置信度，黄框=中置信度 · 点“原图”可看 assets/ 内原图 · 音频分类可直接在页面内试听</p></header>
+<p>按分类分组 · 卡片显示：新文件名（粗体）/ 原路径（灰）/ 尺寸 / 时间（推测日期）/ 来源（原目录或项目）/ 描述 · 红框=低置信度，黄框=中置信度 · 点“原图”可看 assets/ 内原图 · 音频分类可直接在页面内试听 · gsDanmu 游戏资源的唯一内容已去重归类到六大分类与音频（197 图 + 29 音频，可搜索“gsDanmu”或来源目录查看）</p></header>
 <div class="controls"><input id="q" placeholder="搜索：新名 / 原路径 / 描述 / 来源 / 时间（如 2025-08）/ 音频...">
 <div class="sum">''' % (total, n_img, n_aud))
 
@@ -202,7 +225,7 @@ for i, c in enumerate(CAT_ORDER):
         parts.extend(acard(o) for o in lst)
     else:
         parts.append(f'<details open id="cat-{i}" style="--c:{CAT_COLOR[c]}"><summary style="border-left-color:{CAT_COLOR[c]}">{c}（{len(lst)}）</summary><div class="grid">')
-        parts.extend(card(o) for o in lst)
+        parts.extend(acard(o) if is_audio(o) else card(o) for o in lst)
     parts.append('</div></details>')
 
 parts.append('''<script>
