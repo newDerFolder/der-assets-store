@@ -20,7 +20,8 @@ assets/
 
 | 文件 | 说明 |
 |---|---|
-| `分类总览.html` | 浏览器打开，按 6 类图片 + 音频分类浏览 2503 个素材（2460 图 + 43 音频）：缩略图/播放器 + 新旧文件名 + 尺寸 + 时间（推测日期）+ 来源（原目录/项目）+ 描述，可搜索（含时间/来源）；红/黄框=低/中置信度；「原图」链接指向 `assets/...`，音频可在页面内直接试听；gsdanmu 游戏资源的唯一内容已去重归类到六大分类与音频（197 图 + 29 音频，可搜索 `gsDanmu`） |
+| `index.html` | 网页端入口（GitHub Pages 首页），按 6 类图片 + 音频分类浏览 2503 个素材（2460 图 + 43 音频）：缩略图/播放器 + 新旧文件名 + 尺寸 + 时间（推测日期）+ 来源（原目录/项目）+ 描述；支持多关键词搜索（`/` 快捷聚焦）、分类/置信度/来源筛选、按名称/时间/大小排序、点击缩略图大图预览（←/→ 切换、Esc 关闭）、深浅色主题切换、音频互斥播放、一键折叠/展开、回到顶部；顶部与页脚带个人主页 / 工作室 / GitHub / 邮箱链接按钮；红/黄框=低/中置信度；gsdanmu 游戏资源的唯一内容已去重归类到六大分类与音频（197 图 + 29 音频，可搜索 `gsDanmu`） |
+| `make_catalog_html.py` 顶部 `SITE_LINKS` | 页面外部链接配置（个人主页 `newderfolder.github.io`、工作室 `func-range.github.io`、GitHub、邮箱），改这里后重新运行脚本即可更新 `index.html` |
 | `整理映射表.csv` | Pixel Studio 2177 张的全量映射（UTF-8 BOM，Excel 可直接打开） |
 | `整理映射表_追加.csv` | 追加收纳 86 张的映射（列相同） |
 | `整理映射表_游戏资源.csv` | gsdanmu 游戏资源归类的 197 张图片映射（编号 GM001–GM197，列同上） |
@@ -38,6 +39,6 @@ assets/
 - Pixel Studio：`build_manifest.py` → `make_sheets.py` → `classify/` → `merge_preview.py` → `fix_names.py` → `make_preview_html.py` → `apply_rename.py`
 - 其他文件夹收纳：`ingest_inventory.py`（盘点去重）→ `ingest_build_classify.py` + `ingest_sheets.py` / `ingest_zoom.py`（视觉识别）→ `ingest_apply.py`（搬迁/重命名/去重）→ `ingest_write_logs.py`（补写日志）
 - 音频整合：`ingest_audio.py`（`C:\asset\音乐\原创` 11 首 + 原 `assets/其他/音频` 3 个 → `assets/音频/`，更新 `ingest_moves.csv`、生成 `audio_mapping.json` / `整理映射表_音频.csv`）
-- 总览：`make_catalog_html.py`（合并生成 `分类总览.html`）、`make_ingest_csv.py`（生成 `整理映射表_追加.csv`）
+- 总览：`make_catalog_html.py`（合并生成网页端 `index.html`）、`make_ingest_csv.py`（生成 `整理映射表_追加.csv`）
 - gsDanmu 工程增补：`sync_gsdanmu_project.py`（从 `C:\godotProject\gsDanmu` **只读复制**新增素材到 `assets/游戏资源/gsdanmu/`，已存在的不覆盖，幂等，支持 `--dry-run`，生成 `gsdanmu_project_sync.json`；已归类/去重的文件不再复制）
 - 游戏资源归类：`gs_prep.py`（md5 去重 + 联系表 `gs_sheets/`）→ `gs_classify.py`（视觉分类 → `gs_classify.json`）→ `gs_apply.py`（移动到六大分类/音频、删除重复副本，生成 `gs_mapping.json` / `整理映射表_游戏资源.csv` / `gs_dedup.csv`，并追加音频映射 AU015–AU043）
